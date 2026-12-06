@@ -978,17 +978,19 @@ app.get('*', (req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 
-// Initialize database & start server
-db.init()
-  .then(() => {
-    app.listen(PORT, () => {
-      console.log(`================================================`);
-      console.log(`Wee Info Tech Enterprise Server running on port ${PORT}`);
-      console.log(`Public Website : http://localhost:${PORT}`);
-      console.log(`Admin Panel    : http://localhost:${PORT}/admin`);
-      console.log(`================================================`);
+// Start server immediately & initialize database asynchronously
+app.listen(PORT, () => {
+  console.log(`================================================`);
+  console.log(`Wee Info Tech Enterprise Server running on port ${PORT}`);
+  console.log(`Public Website : http://localhost:${PORT}`);
+  console.log(`Admin Panel    : http://localhost:${PORT}/admin`);
+  console.log(`================================================`);
+
+  db.init()
+    .then(() => {
+      console.log('[DB] Ready for incoming connections.');
+    })
+    .catch(err => {
+      console.error('[DB Error] Initialization failed:', err);
     });
-  })
-  .catch(err => {
-    console.error('Failed to initialize database:', err);
-  });
+});

@@ -11,7 +11,7 @@ if (process.env.DATABASE_URL) {
   const { Pool } = require('pg');
   dbDriver = new Pool({
     connectionString: process.env.DATABASE_URL,
-    ssl: process.env.NODE_ENV === 'production' ? { rejectUnauthorized: false } : false
+    ssl: { rejectUnauthorized: false }
   });
   console.log('[DB] Configured for PostgreSQL');
 } else {
