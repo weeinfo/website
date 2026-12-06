@@ -594,13 +594,58 @@ app.delete('/api/faqs/:id', authenticateToken, async (req, res) => {
 });
 
 // =========================================================================
-// 10. IMAGE UPLOADER (Local & Cloudinary fallback)
+// 10. IMAGE UPLOADER (Cloudinary Cloud Storage & Local Fallback)
 // =========================================================================
 
-app.post('/api/upload', authenticateToken, upload.single('image'), (req, res) => {
+const cloudinary = require('cloudinary').v2;
+if (process.env.CLOUDINARY_URL || process.env.CLOUDINARY_CLOUD_NAME) {
+  if (process.env.CLOUDINARY_CLOUD_NAME) {
+    cloudinary.config({
+      cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+      api_key: process.env.CLOUDINARY_API_KEY,
+      api_secret: process.env.CLOUDINARY_API_SECRET
+    });
+  }
+  console.log('[Upload] Cloudinary image storage enabled.');
+}
+
+app.post('/api/upload', authenticateToken, upload.single('image'), async (req, res) => {
   if (!req.file) {
     return res.status(400).json({ success: false, error: 'No image file uploaded.' });
   }
+
+  // If Cloudinary is configured, upload to Cloudinary for permanent storage on Render
+  if (process.env.CLOUDINARY_URL || process.env.CLOUDINARY_CLOUD_NAME) {
+    try {
+      const result = await new Promise((resolve, reject) => {
+        const uploadStream = cloudinary.uploader.upload_stream(
+          { folder: 'weeinfo_assets' },
+          (error, result) => {
+            if (error) reject(error);
+            else resolve(result);
+          }
+        );
+        fs.createReadStream(req.file.path).pipe(uploadStream);
+      });
+
+      // Cleanup local temp file after cloud upload
+      if (fs.existsSync(req.file.path)) {
+        fs.unlinkSync(req.file.path);
+      }
+
+      return res.json({
+        success: true,
+        url: result.secure_url,
+        filename: result.public_id,
+        originalName: req.file.originalname
+      });
+    } catch (err) {
+      console.error('Cloudinary upload error:', err);
+      // Fallback to local url if Cloudinary error occurs
+    }
+  }
+
+  // Default Local file storage
   const fileUrl = '/assets/uploads/' + req.file.filename;
   res.json({
     success: true,
