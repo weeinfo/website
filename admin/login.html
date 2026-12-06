@@ -35,7 +35,7 @@
       border-radius: 16px;
       padding: 2.5rem;
       width: 100%;
-      max-width: 440px;
+      max-width: 460px;
       box-shadow: 0 20px 50px rgba(0,0,0,0.5);
     }
     .login-brand {
@@ -102,11 +102,22 @@
       background: rgba(255, 75, 141, 0.15);
       border: 1px solid #FF4B8D;
       color: #FF4B8D;
-      padding: 0.75rem 1rem;
+      padding: 0.85rem 1rem;
       border-radius: 8px;
       font-size: 0.85rem;
       margin-bottom: 1.25rem;
       display: none;
+      line-height: 1.5;
+    }
+    .backend-toggle {
+      font-size: 0.8rem;
+      color: var(--accent-cyan);
+      cursor: pointer;
+      text-align: right;
+      display: block;
+      margin-top: -0.5rem;
+      margin-bottom: 1rem;
+      text-decoration: underline;
     }
   </style>
 </head>
@@ -124,12 +135,20 @@
     <form id="loginForm">
       <div class="form-group">
         <label for="email">Admin Email Address</label>
-        <input type="email" id="email" class="form-input" placeholder="admin@weeinfo.in" required autofocus>
+        <input type="email" id="email" class="form-input" placeholder="admin@weeinfo.in" value="admin@weeinfo.in" required autofocus>
       </div>
 
       <div class="form-group">
         <label for="password">Password</label>
-        <input type="password" id="password" class="form-input" placeholder="••••••••" required>
+        <input type="password" id="password" class="form-input" placeholder="••••••••" value="admin123" required>
+      </div>
+
+      <span class="backend-toggle" onclick="toggleBackendInput()"><i class="fa-solid fa-gear"></i> Render Backend Settings</span>
+
+      <div id="backendGroup" class="form-group" style="display:none; background:rgba(255,255,255,0.03); padding:0.85rem; border-radius:8px; border:1px dashed var(--border-color);">
+        <label for="apiUrl" style="color:var(--accent-cyan);">Render Backend Server URL (Optional)</label>
+        <input type="url" id="apiUrl" class="form-input" placeholder="e.g. https://website-xxxx.onrender.com" style="font-size:0.85rem;">
+        <small style="color:var(--text-muted); display:block; margin-top:0.35rem; font-size:0.75rem;">Only set this if frontend is hosted on GitHub Pages and backend is on Render.</small>
       </div>
 
       <button type="submit" id="loginBtn" class="btn-login">
@@ -144,19 +163,45 @@
       window.location.href = '/admin/';
     }
 
+    const savedApiUrl = localStorage.getItem('weeinfo_api_url') || '';
+    if (savedApiUrl) {
+      document.getElementById('apiUrl').value = savedApiUrl;
+      document.getElementById('backendGroup').style.display = 'block';
+    }
+
+    function toggleBackendInput() {
+      const el = document.getElementById('backendGroup');
+      el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    }
+
+    function getTargetUrl(path) {
+      const customUrl = document.getElementById('apiUrl').value.trim() || localStorage.getItem('weeinfo_api_url') || '';
+      if (customUrl) {
+        return customUrl.replace(/\/$/, '') + path;
+      }
+      return path;
+    }
+
     document.getElementById('loginForm').addEventListener('submit', async (e) => {
       e.preventDefault();
       const email = document.getElementById('email').value.trim();
       const password = document.getElementById('password').value.trim();
+      const customApiUrl = document.getElementById('apiUrl').value.trim();
       const errorBox = document.getElementById('errorBox');
       const loginBtn = document.getElementById('loginBtn');
+
+      if (customApiUrl) {
+        localStorage.setItem('weeinfo_api_url', customApiUrl);
+      }
 
       errorBox.style.display = 'none';
       loginBtn.disabled = true;
       loginBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Authenticating...';
 
+      const targetEndpoint = getTargetUrl('/api/auth/login');
+
       try {
-        const res = await fetch('/api/auth/login', {
+        const res = await fetch(targetEndpoint, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email, password })
@@ -164,8 +209,9 @@
 
         const contentType = res.headers.get('content-type') || '';
         if (!contentType.includes('application/json')) {
-          errorBox.textContent = `Server response error (${res.status}). Please ensure your Render Web Service is deployed and running server.js.`;
+          errorBox.innerHTML = `<strong>Static host detected.</strong><br>The server returned HTML instead of API response.<br><br>If your backend is running on Render, click <strong>"Render Backend Settings"</strong> above and enter your Render URL (e.g. <code>https://your-app.onrender.com</code>).`;
           errorBox.style.display = 'block';
+          document.getElementById('backendGroup').style.display = 'block';
           return;
         }
 
@@ -180,8 +226,9 @@
           errorBox.style.display = 'block';
         }
       } catch (err) {
-        errorBox.textContent = 'Login error: ' + (err.message || 'Connection failed.');
+        errorBox.innerHTML = `<strong>Connection Failed:</strong> ${err.message}<br><small>Check if Render Web Service is active or enter your Render URL under "Render Backend Settings".</small>`;
         errorBox.style.display = 'block';
+        document.getElementById('backendGroup').style.display = 'block';
       } finally {
         loginBtn.disabled = false;
         loginBtn.innerHTML = '<i class="fa-solid fa-lock"></i> Authenticate & Sign In';

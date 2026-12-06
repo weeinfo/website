@@ -96,11 +96,20 @@ function switchToTab(tabId) {
   if (tabId === 'tab-faqs') loadFaqs();
 }
 
+function getApiUrl(endpoint) {
+  const customBackend = localStorage.getItem('weeinfo_api_url') || '';
+  if (customBackend && endpoint.startsWith('/api/')) {
+    return customBackend.replace(/\/$/, '') + endpoint;
+  }
+  return endpoint;
+}
+
 // API Fetch Helper with Auth Header
 async function fetchAuth(url, options = {}) {
   options.headers = options.headers || {};
   options.headers['Authorization'] = `Bearer ${token}`;
-  const res = await fetch(url, options);
+  const fullUrl = getApiUrl(url);
+  const res = await fetch(fullUrl, options);
   if (res.status === 401 || res.status === 403) {
     localStorage.removeItem('weeinfo_admin_token');
     window.location.href = '/admin/login.html';
@@ -114,7 +123,8 @@ async function uploadFile(fileInputEl) {
   const formData = new FormData();
   formData.append('image', fileInputEl.files[0]);
 
-  const res = await fetch('/api/upload', {
+  const targetUrl = getApiUrl('/api/upload');
+  const res = await fetch(targetUrl, {
     method: 'POST',
     headers: { 'Authorization': `Bearer ${token}` },
     body: formData
