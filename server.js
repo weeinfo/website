@@ -961,7 +961,13 @@ app.get('/news', async (req, res) => {
   }
 });
 
-// Admin Static Route
+// Admin Explicit Routes
+app.get('/admin', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'admin', 'index.html'));
+});
+app.get('/admin/login', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'admin', 'login.html'));
+});
 app.use('/admin', express.static(path.join(__dirname, 'public', 'admin')));
 
 // Serve main website static files

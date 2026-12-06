@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wee Info Tech | Admin Control Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Quill Rich Text Editor CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.snow.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #080821;
+      --bg-card: #0F102B;
+      --bg-sidebar: #0B0C24;
+      --accent-cyan: #00D4FF;
+      --accent-purple: #9D4EDD;
+      --accent-pink: #FF4B8D;
+      --accent-green: #00E676;
+      --text-main: #F1F5F9;
+      --text-muted: #94A3B8;
+      --border-color: rgba(255, 255, 255, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-main);
+      display: flex;
+      min-height: 100vh;
+    }
+    /* Layout */
+    .admin-container {
+      display: flex;
+      width: 100%;
+    }
+    .sidebar {
+      width: 260px;
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 100;
+    }
+    .sidebar-brand {
+      padding: 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .sidebar-brand img {
+      height: 36px;
+    }
+    .nav-menu {
+      list-style: none;
+      padding: 1rem 0.75rem;
+      flex: 1;
+    }
+    .nav-item {
+      margin-bottom: 0.25rem;
+    }
+    .nav-link {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.8rem 1rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: #FFF;
+      background: rgba(0, 212, 255, 0.1);
+      border-left: 3px solid var(--accent-cyan);
+    }
+    .nav-link i {
+      font-size: 1.1rem;
+      width: 20px;
+      text-align: center;
+    }
+    .sidebar-footer {
+      padding: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.85rem;
+    }
+    .main-content {
+      margin-left: 260px;
+      flex: 1;
+      padding: 2rem;
+      max-width: calc(100vw - 260px);
+    }
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .page-title h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+    }
+    .user-profile {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .btn-logout {
+      background: rgba(255, 75, 141, 0.15);
+      color: #FF4B8D;
+      border: 1px solid #FF4B8D;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .btn-logout:hover {
+      background: #FF4B8D;
+      color: #FFF;
+    }
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+    .stat-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+    }
+    .stat-val {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #FFF;
+    }
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    /* Tables & Cards */
+    .content-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.25rem;
+    }
+    .panel-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+    .table-container {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      padding: 0.9rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border-color);
+    }
+    th {
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      letter-spacing: 0.5px;
+    }
+    tr:hover td {
+      background: rgba(255,255,255,0.02);
+    }
+    /* Badges & Buttons */
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    .badge-new { background: rgba(0, 212, 255, 0.15); color: #00D4FF; }
+    .badge-contacted { background: rgba(255, 193, 7, 0.15); color: #FFC107; }
+    .badge-converted { background: rgba(0, 230, 118, 0.15); color: #00E676; }
+    .badge-draft { background: rgba(148, 163, 184, 0.2); color: #94A3B8; }
+    .badge-published { background: rgba(0, 230, 118, 0.15); color: #00E676; }
+
+    .btn-action {
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border-color);
+      background: rgba(255,255,255,0.05);
+      color: #FFF;
+      transition: all 0.2s;
+    }
+    .btn-action:hover {
+      background: var(--accent-cyan);
+      color: #000;
+      border-color: var(--accent-cyan);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+      color: #FFF;
+      border: none;
+      padding: 0.6rem 1.25rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .btn-primary:hover { opacity: 0.9; }
+
+    /* Modals */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.75);
+      backdrop-filter: blur(5px);
+      z-index: 1000;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+    }
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      width: 100%;
+      max-width: 800px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 2rem;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .modal-close {
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+      font-weight: 600;
+    }
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 0.75rem;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      color: #FFF;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--accent-cyan);
+    }
+    .form-select option {
+      background: var(--bg-card);
+      color: #FFF;
+    }
+    .img-preview-box {
+      margin-top: 0.5rem;
+      width: 100%;
+      max-height: 180px;
+      border-radius: 8px;
+      border: 1px dashed var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: rgba(0,0,0,0.3);
+    }
+    .img-preview-box img {
+      max-width: 100%;
+      max-height: 180px;
+      object-fit: contain;
+    }
+    .ql-toolbar {
+      background: #FFF !important;
+      border-radius: 8px 8px 0 0 !important;
+    }
+    .ql-container {
+      background: rgba(255,255,255,0.05) !important;
+      color: #FFF !important;
+      border-radius: 0 0 8px 8px !important;
+      min-height: 200px;
+    }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+  </style>
+</head>
+<body>
+
+  <div class="admin-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <img src="/assets/logo/wee-info-tech-horizontal-tagline-reversed.svg" alt="Wee Info Tech">
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a class="nav-link active" data-tab="tab-dashboard">
+            <i class="fa-solid fa-chart-line"></i> Dashboard
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-tab="tab-seo">
+            <i class="fa-solid fa-magnifying-glass"></i> SEO &amp; OG Images
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-tab="tab-leads">
+            <i class="fa-solid fa-users"></i> Lead Management
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-tab="tab-blogs">
+            <i class="fa-solid fa-newspaper"></i> General Blogs
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-tab="tab-service-blogs">
+            <i class="fa-solid fa-briefcase"></i> Service Blogs
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-tab="tab-news">
+            <i class="fa-solid fa-bullhorn"></i> News Articles
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-tab="tab-faqs">
+            <i class="fa-solid fa-circle-question"></i> FAQ Manager
+          </a>
+        </li>
+      </ul>
+      <div class="sidebar-footer">
+        <span style="color:var(--text-muted);">Signed in as <strong id="adminName" style="color:#FFF;">Admin</strong></span>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <header class="top-header">
+        <div class="page-title">
+          <h1 id="currentTabTitle">Dashboard Overview</h1>
+        </div>
+        <div class="user-profile">
+          <button id="logoutBtn" class="btn-logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </div>
+      </header>
+
+      <!-- TAB 1: DASHBOARD -->
+      <section id="tab-dashboard" class="tab-content active">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon" style="background:rgba(0,212,255,0.15); color:#00D4FF;"><i class="fa-solid fa-users"></i></div>
+            <div>
+              <div id="statTotalLeads" class="stat-val">0</div>
+              <div class="stat-label">Total Leads Received</div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon" style="background:rgba(0,230,118,0.15); color:#00E676;"><i class="fa-solid fa-calendar-day"></i></div>
+            <div>
+              <div id="statTodayLeads" class="stat-val">0</div>
+              <div class="stat-label">Today's Leads</div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon" style="background:rgba(157,78,221,0.15); color:#9D4EDD;"><i class="fa-solid fa-newspaper"></i></div>
+            <div>
+              <div id="statBlogs" class="stat-val">0</div>
+              <div class="stat-label">Published General Blogs</div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon" style="background:rgba(255,193,7,0.15); color:#FFC107;"><i class="fa-solid fa-briefcase"></i></div>
+            <div>
+              <div id="statServiceBlogs" class="stat-val">0</div>
+              <div class="stat-label">Published Service Blogs</div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon" style="background:rgba(255,75,141,0.15); color:#FF4B8D;"><i class="fa-solid fa-bullhorn"></i></div>
+            <div>
+              <div id="statNews" class="stat-val">0</div>
+              <div class="stat-label">Published News Articles</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-panel">
+          <div class="panel-header">
+            <h3 class="panel-title"><i class="fa-solid fa-clock-rotate-left"></i> Recent Enquiries</h3>
+            <button class="btn-action" onclick="switchToTab('tab-leads')">View All Leads</button>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Phone</th>
+                  <th>Service Requested</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="recentLeadsTableBody">
+                <tr><td colspan="6" style="text-align:center; color:var(--text-muted);">Loading enquiries...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: SEO & WEBSITE MANAGEMENT -->
+      <section id="tab-seo" class="tab-content">
+        <div class="content-panel" style="margin-bottom:1.5rem;">
+          <div class="panel-header">
+            <h3 class="panel-title"><i class="fa-solid fa-image"></i> Global Open Graph (OG) Image</h3>
+          </div>
+          <div class="form-row">
+            <div>
+              <label style="font-size:0.85rem; color:var(--text-muted);">Default Website OG Image (Recommended: 1200 × 630 px)</label>
+              <input type="file" id="defaultOgFile" accept="image/*" class="form-input" style="margin-top:0.5rem;">
+              <input type="text" id="defaultOgAlt" class="form-input" placeholder="Default OG Image Alt Text" style="margin-top:0.5rem;">
+              <button id="saveDefaultOgBtn" class="btn-primary" style="margin-top:0.75rem;">Save Default OG Image</button>
+            </div>
+            <div>
+              <div class="img-preview-box" id="defaultOgPreviewBox">
+                <img id="defaultOgPreviewImg" src="/assets/wee_infotech_logo.png" alt="Default OG Preview">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-panel">
+          <div class="panel-header">
+            <h3 class="panel-title"><i class="fa-solid fa-magnifying-glass"></i> Page SEO &amp; Meta Manager</h3>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Page Name</th>
+                  <th>Path</th>
+                  <th>Meta Title</th>
+                  <th>Meta Description</th>
+                  <th>Canonical URL</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="seoPagesTableBody">
+                <tr><td colspan="6" style="text-align:center;">Loading SEO records...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: LEAD MANAGEMENT -->
+      <section id="tab-leads" class="tab-content">
+        <div class="content-panel">
+          <div class="panel-header" style="flex-wrap:wrap; gap:1rem;">
+            <h3 class="panel-title"><i class="fa-solid fa-users"></i> Received Website Leads</h3>
+            <div style="display:flex; gap:0.75rem; align-items:center;">
+              <input type="text" id="leadSearchInput" class="form-input" placeholder="Search by name, email, phone..." style="width:220px;">
+              <select id="leadStatusFilter" class="form-select" style="width:140px;">
+                <option value="All">All Statuses</option>
+                <option value="New">New</option>
+                <option value="Contacted">Contacted</option>
+                <option value="Converted">Converted</option>
+              </select>
+              <button id="exportLeadsCsvBtn" class="btn-primary" style="background:#00E676; color:#000;"><i class="fa-solid fa-file-csv"></i> Export CSV</button>
+            </div>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Name</th>
+                  <th>Contact Info</th>
+                  <th>Service</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="leadsTableBody">
+                <tr><td colspan="6" style="text-align:center;">Loading leads dataset...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: GENERAL BLOGS -->
+      <section id="tab-blogs" class="tab-content">
+        <div class="content-panel">
+          <div class="panel-header">
+            <h3 class="panel-title"><i class="fa-solid fa-newspaper"></i> General Blog Posts</h3>
+            <button class="btn-primary" onclick="openBlogModal()"><i class="fa-solid fa-plus"></i> Create Blog Post</button>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Author</th>
+                  <th>Read Time</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="blogsTableBody">
+                <tr><td colspan="6" style="text-align:center;">Loading blog posts...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: SERVICE BLOGS -->
+      <section id="tab-service-blogs" class="tab-content">
+        <div class="content-panel">
+          <div class="panel-header">
+            <h3 class="panel-title"><i class="fa-solid fa-briefcase"></i> Service Blogs</h3>
+            <button class="btn-primary" onclick="openServiceBlogModal()"><i class="fa-solid fa-plus"></i> Create Service Blog</button>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Service Category</th>
+                  <th>Duration</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="serviceBlogsTableBody">
+                <tr><td colspan="5" style="text-align:center;">Loading service blogs...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 6: NEWS ARTICLES -->
+      <section id="tab-news" class="tab-content">
+        <div class="content-panel">
+          <div class="panel-header">
+            <h3 class="panel-title"><i class="fa-solid fa-bullhorn"></i> Company News &amp; Announcements</h3>
+            <button class="btn-primary" onclick="openNewsModal()"><i class="fa-solid fa-plus"></i> Create News Article</button>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Published Date</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="newsTableBody">
+                <tr><td colspan="5" style="text-align:center;">Loading news articles...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 7: FAQ MANAGER -->
+      <section id="tab-faqs" class="tab-content">
+        <div class="content-panel">
+          <div class="panel-header">
+            <h3 class="panel-title"><i class="fa-solid fa-circle-question"></i> Frequently Asked Questions</h3>
+            <button class="btn-primary" onclick="openFaqModal()"><i class="fa-solid fa-plus"></i> Add New FAQ</button>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order</th>
+                  <th>Question</th>
+                  <th>Service</th>
+                  <th>Active</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="faqsTableBody">
+                <tr><td colspan="5" style="text-align:center;">Loading FAQs...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- MODAL: SEO EDIT -->
+  <div id="seoModal" class="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="seoModalTitle">Edit Page SEO</h3>
+        <span class="modal-close" onclick="closeModal('seoModal')">&times;</span>
+      </div>
+      <form id="seoForm">
+        <input type="hidden" id="seoId">
+        <div class="form-group">
+          <label>Meta Title</label>
+          <input type="text" id="seoMetaTitle" class="form-input" required>
+        </div>
+        <div class="form-group">
+          <label>Meta Description</label>
+          <textarea id="seoMetaDesc" class="form-textarea" rows="3" required></textarea>
+        </div>
+        <div class="form-group">
+          <label>Meta Keywords</label>
+          <input type="text" id="seoMetaKeywords" class="form-input">
+        </div>
+        <div class="form-group">
+          <label>Canonical URL</label>
+          <input type="text" id="seoCanonical" class="form-input">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Page Specific OG Image (Recommended: 1200 x 630 px)</label>
+            <input type="file" id="seoOgFile" accept="image/*" class="form-input">
+            <input type="hidden" id="seoOgImage">
+            <input type="text" id="seoOgAlt" class="form-input" placeholder="OG Image Alt Text" style="margin-top:0.5rem;">
+          </div>
+          <div class="img-preview-box">
+            <img id="seoOgPreview" src="/assets/wee_infotech_logo.png" alt="OG Preview">
+          </div>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%; margin-top:1rem;">Save SEO Settings</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: GENERAL BLOG -->
+  <div id="blogModal" class="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="blogModalTitle">Create General Blog Post</h3>
+        <span class="modal-close" onclick="closeModal('blogModal')">&times;</span>
+      </div>
+      <form id="blogForm">
+        <input type="hidden" id="blogId">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Blog Title *</label>
+            <input type="text" id="blogTitle" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label>URL Slug (auto-generated if empty)</label>
+            <input type="text" id="blogSlug" class="form-input" placeholder="e.g. flutter-app-development-guide">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Category</label>
+            <input type="text" id="blogCategory" class="form-input" value="General">
+          </div>
+          <div class="form-group">
+            <label>Author</label>
+            <input type="text" id="blogAuthor" class="form-input" value="Wee Info Tech Team">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Short Description</label>
+          <textarea id="blogDesc" class="form-textarea" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Full Content *</label>
+          <div id="blogEditor"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Featured Image Upload</label>
+            <input type="file" id="blogFeaturedFile" accept="image/*" class="form-input">
+            <input type="hidden" id="blogFeaturedImage">
+          </div>
+          <div class="form-group">
+            <label>OG Image (Fallback: Featured Image)</label>
+            <input type="file" id="blogOgFile" accept="image/*" class="form-input">
+            <input type="hidden" id="blogOgImage">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Status</label>
+            <select id="blogStatus" class="form-select">
+              <option value="Published">Published</option>
+              <option value="Draft">Draft</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>OG Image Alt Text</label>
+            <input type="text" id="blogOgAlt" class="form-input">
+          </div>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%; margin-top:1rem;">Save Blog Post</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: SERVICE BLOG -->
+  <div id="serviceBlogModal" class="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="serviceBlogModalTitle">Create Service Blog</h3>
+        <span class="modal-close" onclick="closeModal('serviceBlogModal')">&times;</span>
+      </div>
+      <form id="serviceBlogForm">
+        <input type="hidden" id="sbId">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Title *</label>
+            <input type="text" id="sbTitle" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label>URL Slug</label>
+            <input type="text" id="sbSlug" class="form-input">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Service Category</label>
+            <input type="text" id="sbCategory" class="form-input" value="Mobile Apps">
+          </div>
+          <div class="form-group">
+            <label>Duration / Read Time</label>
+            <input type="text" id="sbDuration" class="form-input" value="6 min read">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Service Overview / Short Intro</label>
+          <textarea id="sbIntro" class="form-textarea" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Full Service Content *</label>
+          <div id="sbEditor"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Related Service Target</label>
+            <input type="text" id="sbRelatedService" class="form-input" placeholder="e.g. Turnkey SaaS / Flutter Mobile App">
+          </div>
+          <div class="form-group">
+            <label>CTA Button Text</label>
+            <input type="text" id="sbCtaText" class="form-input" value="Schedule Technical Discovery Call">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Featured Image Upload</label>
+            <input type="file" id="sbFeaturedFile" accept="image/*" class="form-input">
+            <input type="hidden" id="sbFeaturedImage">
+          </div>
+          <div class="form-group">
+            <label>Status</label>
+            <select id="sbStatus" class="form-select">
+              <option value="Published">Published</option>
+              <option value="Draft">Draft</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%; margin-top:1rem;">Save Service Blog</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: NEWS ARTICLE -->
+  <div id="newsModal" class="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="newsModalTitle">Create News Article</h3>
+        <span class="modal-close" onclick="closeModal('newsModal')">&times;</span>
+      </div>
+      <form id="newsForm">
+        <input type="hidden" id="newsId">
+        <div class="form-row">
+          <div class="form-group">
+            <label>News Title *</label>
+            <input type="text" id="newsTitle" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label>News Category</label>
+            <select id="newsCategory" class="form-select">
+              <option value="Company News">Company News</option>
+              <option value="Announcements">Announcements</option>
+              <option value="Product Updates">Product Updates</option>
+              <option value="Events">Events</option>
+              <option value="Partnerships">Partnerships</option>
+              <option value="Industry News">Industry News</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>News Summary</label>
+          <textarea id="newsSummary" class="form-textarea" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Full News Content *</label>
+          <div id="newsEditor"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Reference / Source URL (Optional)</label>
+            <input type="url" id="newsSourceUrl" class="form-input" placeholder="https://example.com/press-release">
+          </div>
+          <div class="form-group">
+            <label>Featured Image Upload</label>
+            <input type="file" id="newsFeaturedFile" accept="image/*" class="form-input">
+            <input type="hidden" id="newsFeaturedImage">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Status</label>
+          <select id="newsStatus" class="form-select">
+            <option value="Published">Published</option>
+            <option value="Draft">Draft</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%; margin-top:1rem;">Save News Article</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: FAQ -->
+  <div id="faqModal" class="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="faqModalTitle">Add New FAQ</h3>
+        <span class="modal-close" onclick="closeModal('faqModal')">&times;</span>
+      </div>
+      <form id="faqForm">
+        <input type="hidden" id="faqId">
+        <div class="form-group">
+          <label>Question *</label>
+          <input type="text" id="faqQuestion" class="form-input" required>
+        </div>
+        <div class="form-group">
+          <label>Answer *</label>
+          <textarea id="faqAnswer" class="form-textarea" rows="4" required></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Associated Service</label>
+            <input type="text" id="faqService" class="form-input" value="General">
+          </div>
+          <div class="form-group">
+            <label>Display Order</label>
+            <input type="number" id="faqOrder" class="form-input" value="0">
+          </div>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%; margin-top:1rem;">Save FAQ</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Quill JS -->
+  <script src="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.js"></script>
+  <!-- Admin Script -->
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
