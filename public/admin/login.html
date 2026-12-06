@@ -163,10 +163,9 @@
       window.location.href = '/admin/';
     }
 
-    const savedApiUrl = localStorage.getItem('weeinfo_api_url') || '';
+    const savedApiUrl = localStorage.getItem('weeinfo_api_url') || 'https://weeinfo.onrender.com';
     if (savedApiUrl) {
       document.getElementById('apiUrl').value = savedApiUrl;
-      document.getElementById('backendGroup').style.display = 'block';
     }
 
     function toggleBackendInput() {
@@ -175,7 +174,10 @@
     }
 
     function getTargetUrl(path) {
-      const customUrl = document.getElementById('apiUrl').value.trim() || localStorage.getItem('weeinfo_api_url') || '';
+      let customUrl = document.getElementById('apiUrl').value.trim() || localStorage.getItem('weeinfo_api_url') || '';
+      if (!customUrl && (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io'))) {
+        customUrl = 'https://weeinfo.onrender.com';
+      }
       if (customUrl) {
         return customUrl.replace(/\/$/, '') + path;
       }

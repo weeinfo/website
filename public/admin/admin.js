@@ -97,7 +97,10 @@ function switchToTab(tabId) {
 }
 
 function getApiUrl(endpoint) {
-  const customBackend = localStorage.getItem('weeinfo_api_url') || '';
+  let customBackend = localStorage.getItem('weeinfo_api_url') || '';
+  if (!customBackend && (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io'))) {
+    customBackend = 'https://weeinfo.onrender.com';
+  }
   if (customBackend && endpoint.startsWith('/api/')) {
     return customBackend.replace(/\/$/, '') + endpoint;
   }

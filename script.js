@@ -397,8 +397,15 @@ document.addEventListener('DOMContentLoaded', () => {
         submitBtn.disabled = true;
         submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Submitting Request...';
 
+        // Determine API endpoint (use live Render backend if on static host)
+        let leadsApiEndpoint = '/api/leads';
+        if (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io')) {
+          const customUrl = localStorage.getItem('weeinfo_api_url') || 'https://weeinfo.onrender.com';
+          leadsApiEndpoint = customUrl.replace(/\/$/, '') + '/api/leads';
+        }
+
         // Submit lead to backend API
-        const response = await fetch('/api/leads', {
+        const response = await fetch(leadsApiEndpoint, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ name, email, phone, service, message })
