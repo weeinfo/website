@@ -161,6 +161,14 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email, password })
         });
+
+        const contentType = res.headers.get('content-type') || '';
+        if (!contentType.includes('application/json')) {
+          errorBox.textContent = `Server response error (${res.status}). Please ensure your Render Web Service is deployed and running server.js.`;
+          errorBox.style.display = 'block';
+          return;
+        }
+
         const data = await res.json();
 
         if (data.success) {
@@ -172,7 +180,7 @@
           errorBox.style.display = 'block';
         }
       } catch (err) {
-        errorBox.textContent = 'Server error during login. Please try again.';
+        errorBox.textContent = 'Login error: ' + (err.message || 'Connection failed.');
         errorBox.style.display = 'block';
       } finally {
         loginBtn.disabled = false;
