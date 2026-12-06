@@ -66,13 +66,13 @@ async function get(sql, params = []) {
 async function run(sql, params = []) {
   if (isPg) {
     let formattedSql = convertPlaceholders(sql);
-    // Add RETURNING id if INSERT for postgres
+    // Add RETURNING * if INSERT for postgres
     if (/^\s*INSERT/i.test(formattedSql) && !/RETURNING/i.test(formattedSql)) {
-      formattedSql += ' RETURNING id';
+      formattedSql += ' RETURNING *';
     }
     const res = await dbDriver.query(formattedSql, params);
     return {
-      id: res.rows && res.rows[0] ? res.rows[0].id : null,
+      id: res.rows && res.rows[0] && res.rows[0].id ? res.rows[0].id : null,
       changes: res.rowCount
     };
   } else {

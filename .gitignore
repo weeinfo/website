@@ -5,3 +5,5 @@ data/
 .idea/
 assets/uploads/*
 !assets/uploads/.gitkeep
+.env.local
+.neon/
