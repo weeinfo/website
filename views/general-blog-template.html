@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ META_TITLE }}</title>
+  <meta name="description" content="{{ META_DESC }}">
+  <meta name="keywords" content="{{ META_KEYWORDS }}">
+  <link rel="canonical" href="{{ CANONICAL }}">
+
+  <!-- Open Graph / Social Media Tags -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="{{ CANONICAL }}">
+  <meta property="og:title" content="{{ META_TITLE }}">
+  <meta property="og:description" content="{{ META_DESC }}">
+  <meta property="og:image" content="{{ OG_IMAGE }}">
+  <meta property="og:image:alt" content="{{ OG_IMAGE_ALT }}">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ META_TITLE }}">
+  <meta name="twitter:description" content="{{ META_DESC }}">
+  <meta name="twitter:image" content="{{ OG_IMAGE }}">
+
+  <!-- Favicons & Styling -->
+  <link rel="icon" href="/assets/logo/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/styles.css">
+
+  <style>
+    .blog-header-section {
+      padding: 8rem 0 3rem 0;
+      background: radial-gradient(circle at top center, rgba(0,212,255,0.08) 0%, transparent 70%);
+      text-align: center;
+    }
+    .blog-meta-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+    .blog-content-body {
+      color: var(--text-main);
+      font-size: 1.1rem;
+      line-height: 1.8;
+
+    }
+    .blog-content-body p { margin-bottom: 1.5rem; }
+    .blog-content-body h1, .blog-content-body h2, .blog-content-body h3 {
+      font-family: 'Outfit', sans-serif;
+      color: #FFF;
+      margin: 2rem 0 1rem 0;
+    }
+    .blog-content-body img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin: 1.5rem 0;
+    }
+    .blog-content-body ul, .blog-content-body ol {
+      margin-left: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled">
+    <div class="container header-content">
+      <a href="/" class="brand-logo">
+        <img src="/assets/logo/wee-info-tech-horizontal-tagline-reversed.svg" alt="Wee Info Tech" style="height:44px;">
+      </a>
+      <nav class="desktop-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/#solutions" class="nav-link">Turnkey Platforms</a>
+        <a href="/#services" class="nav-link">Engineering Services</a>
+        <a href="/blog" class="nav-link active">Blog</a>
+        <a href="/service-blog" class="nav-link">Service Articles</a>
+        <a href="/news" class="nav-link">News</a>
+        <a href="/#contact" class="btn btn-primary nav-cta">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Article Container -->
+  <main>
+    <section class="blog-header-section">
+      <div class="container" style="max-width:850px;">
+        <span style="background:rgba(0,212,255,0.15); color:#00D4FF; font-size:0.85rem; font-weight:700; padding:0.3rem 0.8rem; border-radius:6px; text-transform:uppercase;">
+          {{ CATEGORY }}
+        </span>
+        <h1 style="font-family:'Outfit',sans-serif; font-size:2.5rem; font-weight:800; color:#FFF; margin-top:1rem; line-height:1.2;">
+          {{ TITLE }}
+        </h1>
+        <div class="blog-meta-bar">
+          <span><i class="fa-regular fa-user"></i> {{ AUTHOR }}</span>
+          <span><i class="fa-regular fa-calendar"></i> {{ DATE }}</span>
+          <span><i class="fa-regular fa-clock"></i> {{ READ_TIME }}</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container" style="max-width:850px; padding:2rem 1.5rem 5rem 1.5rem;">
+      <div style="margin-bottom:2.5rem; border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.1);">
+        <img src="{{ FEATURED_IMAGE }}" alt="{{ TITLE }}" style="width:100%; max-height:450px; object-fit:cover;">
+      </div>
+
+      <!-- Article Rich Text Body -->
+      <article class="blog-content-body">
+        {{ CONTENT }}
+      </article>
+
+      <!-- Related General Blogs -->
+      <div style="margin-top:4rem; padding-top:3rem; border-top:1px solid rgba(255,255,255,0.1);">
+        <h3 style="font-family:'Outfit',sans-serif; font-size:1.75rem; color:#FFF; margin-bottom:1.5rem;">
+          <i class="fa-solid fa-layer-group" style="color:#00D4FF;"></i> Related Articles
+        </h3>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.5rem;">
+          {{ RELATED_BLOGS }}
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container" style="text-align:center; padding:2rem 0; border-top:1px solid rgba(255,255,255,0.08); color:var(--text-muted); font-size:0.875rem;">
+      <p>&copy; 2025 Wee Info Tech (weeinfo.in). All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

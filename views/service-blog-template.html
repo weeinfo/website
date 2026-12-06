@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ META_TITLE }}</title>
+  <meta name="description" content="{{ META_DESC }}">
+  <meta name="keywords" content="{{ META_KEYWORDS }}">
+  <link rel="canonical" href="{{ CANONICAL }}">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="{{ CANONICAL }}">
+  <meta property="og:title" content="{{ META_TITLE }}">
+  <meta property="og:description" content="{{ META_DESC }}">
+  <meta property="og:image" content="{{ OG_IMAGE }}">
+  <meta property="og:image:alt" content="{{ OG_IMAGE_ALT }}">
+
+  <link rel="icon" href="/assets/logo/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/styles.css">
+
+  <style>
+    .service-hero {
+      padding: 8rem 0 3.5rem 0;
+      background: linear-gradient(180deg, rgba(157,78,221,0.12) 0%, transparent 100%);
+    }
+    .service-badge {
+      background: rgba(157,78,221,0.2);
+      color: #9D4EDD;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.35rem 0.9rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .service-body {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-main);
+    }
+    .service-body p { margin-bottom: 1.5rem; }
+    .service-body h2, .service-body h3 {
+      font-family: 'Outfit', sans-serif;
+      color: #FFF;
+      margin: 2rem 0 1rem 0;
+    }
+    .cta-banner {
+      background: linear-gradient(135deg, rgba(0,212,255,0.15), rgba(157,78,221,0.2));
+      border: 1px solid rgba(0,212,255,0.3);
+      border-radius: 16px;
+      padding: 2.5rem;
+      text-align: center;
+      margin-top: 3.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled">
+    <div class="container header-content">
+      <a href="/" class="brand-logo">
+        <img src="/assets/logo/wee-info-tech-horizontal-tagline-reversed.svg" alt="Wee Info Tech" style="height:44px;">
+      </a>
+      <nav class="desktop-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/#solutions" class="nav-link">Turnkey Platforms</a>
+        <a href="/#services" class="nav-link">Services</a>
+        <a href="/blog" class="nav-link">Blog</a>
+        <a href="/service-blog" class="nav-link active">Service Articles</a>
+        <a href="/news" class="nav-link">News</a>
+        <a href="/#contact" class="btn btn-primary nav-cta">Get Discovery Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="service-hero">
+      <div class="container" style="max-width:900px;">
+        <span class="service-badge"><i class="fa-solid fa-briefcase"></i> {{ SERVICE_CATEGORY }}</span>
+        <h1 style="font-family:'Outfit',sans-serif; font-size:2.5rem; font-weight:800; color:#FFF; margin:1rem 0 1rem 0; line-height:1.2;">
+          {{ TITLE }}
+        </h1>
+        <p style="font-size:1.2rem; color:var(--text-muted); line-height:1.6; margin-bottom:1.5rem;">
+          {{ INTRO }}
+        </p>
+        <div style="display:flex; gap:1.5rem; font-size:0.9rem; color:var(--text-muted);">
+          <span><i class="fa-regular fa-user"></i> {{ AUTHOR }}</span>
+          <span><i class="fa-regular fa-clock"></i> {{ DURATION }}</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container" style="max-width:900px; padding:2rem 1.5rem 5rem 1.5rem;">
+      <div style="margin-bottom:2.5rem; border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.1);">
+        <img src="{{ FEATURED_IMAGE }}" alt="{{ TITLE }}" style="width:100%; max-height:480px; object-fit:cover;">
+      </div>
+
+      {{ RELATED_SERVICE }}
+
+      <article class="service-body">
+        {{ CONTENT }}
+      </article>
+
+      <!-- Prominent Service CTA Section -->
+      <div class="cta-banner">
+        <h3 style="font-family:'Outfit',sans-serif; font-size:1.8rem; color:#FFF; margin-bottom:0.75rem;">
+          Ready to Build Your Turnkey Solution?
+        </h3>
+        <p style="color:var(--text-muted); font-size:1rem; margin-bottom:1.5rem; max-width:600px; margin-left:auto; margin-right:auto;">
+          Speak with Wee Info Tech solutions engineering team to receive a tailored architecture demo and cost proposal.
+        </p>
+        <a href="{{ CTA_LINK }}" class="btn btn-primary" style="padding:0.9rem 2rem; font-size:1.05rem;">
+          <i class="fa-solid fa-paper-plane"></i> {{ CTA_TEXT }}
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container" style="text-align:center; padding:2rem 0; border-top:1px solid rgba(255,255,255,0.08); color:var(--text-muted); font-size:0.875rem;">
+      <p>&copy; 2025 Wee Info Tech (weeinfo.in). All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ META_TITLE }}</title>
+  <meta name="description" content="{{ META_DESC }}">
+  <meta name="keywords" content="{{ META_KEYWORDS }}">
+  <link rel="canonical" href="{{ CANONICAL }}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="{{ CANONICAL }}">
+  <meta property="og:title" content="{{ META_TITLE }}">
+  <meta property="og:description" content="{{ META_DESC }}">
+  <meta property="og:image" content="{{ OG_IMAGE }}">
+  <meta property="og:image:alt" content="{{ OG_IMAGE_ALT }}">
+
+  <link rel="icon" href="/assets/logo/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/styles.css">
+
+  <style>
+    .news-hero {
+      padding: 8rem 0 3rem 0;
+      background: radial-gradient(circle at top center, rgba(255,75,141,0.08) 0%, transparent 70%);
+    }
+    .news-badge {
+      background: rgba(255,75,141,0.2);
+      color: #FF4B8D;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.35rem 0.9rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .news-body {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-main);
+    }
+    .news-body p { margin-bottom: 1.5rem; }
+    .news-body h2, .news-body h3 {
+      font-family: 'Outfit', sans-serif;
+      color: #FFF;
+      margin: 2rem 0 1rem 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled">
+    <div class="container header-content">
+      <a href="/" class="brand-logo">
+        <img src="/assets/logo/wee-info-tech-horizontal-tagline-reversed.svg" alt="Wee Info Tech" style="height:44px;">
+      </a>
+      <nav class="desktop-nav">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/#solutions" class="nav-link">Turnkey Platforms</a>
+        <a href="/#services" class="nav-link">Services</a>
+        <a href="/blog" class="nav-link">Blog</a>
+        <a href="/service-blog" class="nav-link">Service Articles</a>
+        <a href="/news" class="nav-link active">News</a>
+        <a href="/#contact" class="btn btn-primary nav-cta">Get Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="news-hero">
+      <div class="container" style="max-width:850px;">
+        <span class="news-badge"><i class="fa-solid fa-bullhorn"></i> {{ CATEGORY }}</span>
+        <h1 style="font-family:'Outfit',sans-serif; font-size:2.5rem; font-weight:800; color:#FFF; margin:1rem 0 1rem 0; line-height:1.2;">
+          {{ TITLE }}
+        </h1>
+        <p style="font-size:1.15rem; color:var(--text-muted); line-height:1.6; margin-bottom:1.5rem;">
+          {{ SUMMARY }}
+        </p>
+        <div style="display:flex; gap:1.5rem; font-size:0.9rem; color:var(--text-muted);">
+          <span><i class="fa-regular fa-user"></i> {{ AUTHOR }}</span>
+          <span><i class="fa-regular fa-calendar-check"></i> Published: {{ DATE }}</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container" style="max-width:850px; padding:2rem 1.5rem 5rem 1.5rem;">
+      <div style="margin-bottom:2.5rem; border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.1);">
+        <img src="{{ FEATURED_IMAGE }}" alt="{{ TITLE }}" style="width:100%; max-height:450px; object-fit:cover;">
+      </div>
+
+      <article class="news-body">
+        {{ CONTENT }}
+      </article>
+
+      {{ SOURCE_URL }}
+
+      <!-- Related News Articles -->
+      <div style="margin-top:4rem; padding-top:3rem; border-top:1px solid rgba(255,255,255,0.1);">
+        <h3 style="font-family:'Outfit',sans-serif; font-size:1.75rem; color:#FFF; margin-bottom:1.5rem;">
+          <i class="fa-solid fa-bullhorn" style="color:#FF4B8D;"></i> Related Announcements &amp; News
+        </h3>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:1.5rem;">
+          {{ RELATED_NEWS }}
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container" style="text-align:center; padding:2rem 0; border-top:1px solid rgba(255,255,255,0.08); color:var(--text-muted); font-size:0.875rem;">
+      <p>&copy; 2025 Wee Info Tech (weeinfo.in). All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

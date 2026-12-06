@@ -379,30 +379,69 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 8. Contact Form Submission
+  // 8. Contact Form Submission with API & Database Integration
   const contactForm = document.getElementById('contactForm');
   if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const name = document.getElementById('cName').value;
-      const email = document.getElementById('cEmail').value;
-      const phone = document.getElementById('cPhone').value;
-      const project = document.getElementById('cProduct').value;
-      const message = document.getElementById('cMessage').value;
+      const name = document.getElementById('cName').value.trim();
+      const email = document.getElementById('cEmail').value.trim();
+      const phone = document.getElementById('cPhone').value.trim();
+      const service = document.getElementById('cProduct').value.trim();
+      const message = document.getElementById('cMessage').value.trim();
 
-      const whatsappText = `Hi WeeInfo Team, my name is ${name} (${email}, ${phone}). I am interested in: ${project}. Message: ${message}`;
-      const url = `https://wa.me/919003610835?text=${encodeURIComponent(whatsappText)}`;
-      
       const submitBtn = contactForm.querySelector('button[type="submit"]');
-      submitBtn.innerHTML = '<i class="fa-solid fa-check"></i> Redirecting to WhatsApp...';
-      submitBtn.style.background = '#25D366';
+      const originalBtnText = submitBtn.innerHTML;
 
-      setTimeout(() => {
-        window.open(url, '_blank');
-        contactForm.reset();
-        submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Submit Project Discovery Request';
-        submitBtn.style.background = '';
-      }, 1000);
+      try {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Submitting Request...';
+
+        // Submit lead to backend API
+        const response = await fetch('/api/leads', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, phone, service, message })
+        });
+        const result = await response.json();
+
+        if (result.success) {
+          submitBtn.innerHTML = '<i class="fa-solid fa-check-circle"></i> Enquiry Submitted Successfully!';
+          submitBtn.style.background = '#00E676';
+          submitBtn.style.color = '#000';
+
+          // Show confirmation message in form container
+          let successBox = document.getElementById('contactSuccessMsg');
+          if (!successBox) {
+            successBox = document.createElement('div');
+            successBox.id = 'contactSuccessMsg';
+            successBox.style.cssText = 'margin-top:1rem; padding:1rem; background:rgba(0,230,118,0.15); border:1px solid #00E676; border-radius:8px; color:#FFF; font-size:0.95rem; text-align:center;';
+            contactForm.appendChild(successBox);
+          }
+          successBox.innerHTML = `<strong><i class="fa-solid fa-circle-check" style="color:#00E676;"></i> Thank you, ${name}!</strong><br>Your discovery request has been received. Our solutions architect will contact you shortly.`;
+
+          contactForm.reset();
+
+          // Optional WhatsApp dispatch
+          const whatsappText = `Hi WeeInfo Team, my name is ${name} (${email}, ${phone}). I am interested in: ${service}. Message: ${message}`;
+          const whatsappUrl = `https://wa.me/919003610835?text=${encodeURIComponent(whatsappText)}`;
+          setTimeout(() => {
+            window.open(whatsappUrl, '_blank');
+          }, 1500);
+        } else {
+          alert('Failed to submit enquiry: ' + (result.error || 'Unknown error'));
+        }
+      } catch (err) {
+        console.error('Submission error:', err);
+        alert('Network error submitting request. Please try again.');
+      } finally {
+        setTimeout(() => {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalBtnText;
+          submitBtn.style.background = '';
+          submitBtn.style.color = '';
+        }, 4000);
+      }
     });
   }
 });
