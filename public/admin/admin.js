@@ -333,6 +333,10 @@ async function editBlog(id) {
     document.getElementById('blogOgAlt').value = b.og_image_alt || '';
     document.getElementById('blogFeaturedImage').value = b.featured_image || '';
     document.getElementById('blogOgImage').value = b.og_image || '';
+    document.getElementById('blogMetaTitle').value = b.meta_title || '';
+    document.getElementById('blogMetaDesc').value = b.meta_description || '';
+    document.getElementById('blogMetaKeywords').value = b.meta_keywords || '';
+    document.getElementById('blogBreadcrumb').value = b.breadcrumb || '';
     if (quillBlog) quillBlog.root.innerHTML = b.content || '';
     openModal('blogModal');
   }
@@ -395,6 +399,10 @@ async function editServiceBlog(id) {
       document.getElementById('sbCtaText').value = b.cta_text || '';
       document.getElementById('sbStatus').value = b.status;
       document.getElementById('sbFeaturedImage').value = b.featured_image || '';
+      document.getElementById('sbMetaTitle').value = b.meta_title || '';
+      document.getElementById('sbMetaDesc').value = b.meta_description || '';
+      document.getElementById('sbMetaKeywords').value = b.meta_keywords || '';
+      document.getElementById('sbBreadcrumb').value = b.breadcrumb || '';
       if (quillServiceBlog) quillServiceBlog.root.innerHTML = b.content || '';
       openModal('serviceBlogModal');
     }
@@ -608,6 +616,10 @@ function setupFormListeners() {
       const body = {
         title: document.getElementById('blogTitle').value,
         slug: document.getElementById('blogSlug').value,
+        meta_title: document.getElementById('blogMetaTitle').value,
+        meta_description: document.getElementById('blogMetaDesc').value,
+        meta_keywords: document.getElementById('blogMetaKeywords').value,
+        breadcrumb: document.getElementById('blogBreadcrumb').value,
         category: document.getElementById('blogCategory').value,
         author: document.getElementById('blogAuthor').value,
         description: document.getElementById('blogDesc').value,
@@ -648,6 +660,10 @@ function setupFormListeners() {
       const body = {
         title: document.getElementById('sbTitle').value,
         slug: document.getElementById('sbSlug').value,
+        meta_title: document.getElementById('sbMetaTitle').value,
+        meta_description: document.getElementById('sbMetaDesc').value,
+        meta_keywords: document.getElementById('sbMetaKeywords').value,
+        breadcrumb: document.getElementById('sbBreadcrumb').value,
         service_category: document.getElementById('sbCategory').value,
         duration: document.getElementById('sbDuration').value,
         intro: document.getElementById('sbIntro').value,

@@ -777,6 +777,27 @@
             <input type="text" id="blogOgAlt" class="form-input">
           </div>
         </div>
+        <div style="border-top:1px solid var(--border-color); margin:1.25rem 0 1rem; padding-top:1rem;">
+          <h4 style="font-family:'Outfit',sans-serif; font-size:0.95rem; color:var(--accent-cyan); margin-bottom:1rem;"><i class="fa-solid fa-magnifying-glass"></i> SEO &amp; Breadcrumb Settings</h4>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Meta Title</label>
+              <input type="text" id="blogMetaTitle" class="form-input" placeholder="SEO title (defaults to Blog Title)">
+            </div>
+            <div class="form-group">
+              <label>Breadcrumb</label>
+              <input type="text" id="blogBreadcrumb" class="form-input" placeholder="e.g. Home / Blog / Post Title">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Meta Description</label>
+            <textarea id="blogMetaDesc" class="form-textarea" rows="2" placeholder="Concise SEO summary (150-160 characters recommended)"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Meta Keywords</label>
+            <input type="text" id="blogMetaKeywords" class="form-input" placeholder="Comma-separated keywords (e.g. flutter, mobile apps, saas)">
+          </div>
+        </div>
         <button type="submit" class="btn-primary" style="width:100%; margin-top:1rem;">Save Blog Post</button>
       </form>
     </div>
@@ -841,6 +862,27 @@
               <option value="Published">Published</option>
               <option value="Draft">Draft</option>
             </select>
+          </div>
+        </div>
+        <div style="border-top:1px solid var(--border-color); margin:1.25rem 0 1rem; padding-top:1rem;">
+          <h4 style="font-family:'Outfit',sans-serif; font-size:0.95rem; color:var(--accent-cyan); margin-bottom:1rem;"><i class="fa-solid fa-magnifying-glass"></i> SEO &amp; Breadcrumb Settings</h4>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Meta Title</label>
+              <input type="text" id="sbMetaTitle" class="form-input" placeholder="SEO title (defaults to Service Blog Title)">
+            </div>
+            <div class="form-group">
+              <label>Breadcrumb</label>
+              <input type="text" id="sbBreadcrumb" class="form-input" placeholder="e.g. Home / Services / Service Title">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Meta Description</label>
+            <textarea id="sbMetaDesc" class="form-textarea" rows="2" placeholder="Concise SEO summary (150-160 characters recommended)"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Meta Keywords</label>
+            <input type="text" id="sbMetaKeywords" class="form-input" placeholder="Comma-separated keywords (e.g. erp, crm, mobile app development)">
           </div>
         </div>
         <button type="submit" class="btn-primary" style="width:100%; margin-top:1rem;">Save Service Blog</button>
