@@ -98,8 +98,12 @@ function switchToTab(tabId) {
 
 function getApiUrl(endpoint) {
   let customBackend = localStorage.getItem('weeinfo_api_url') || '';
+  if (customBackend.includes('weeinfo.onrender.com')) {
+    customBackend = 'https://website-dup1.onrender.com';
+    localStorage.setItem('weeinfo_api_url', customBackend);
+  }
   if (!customBackend && (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io'))) {
-    customBackend = 'https://weeinfo.onrender.com';
+    customBackend = 'https://website-dup1.onrender.com';
   }
   if (customBackend && endpoint.startsWith('/api/')) {
     return customBackend.replace(/\/$/, '') + endpoint;

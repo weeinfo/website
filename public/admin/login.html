@@ -163,7 +163,11 @@
       window.location.href = '/admin/';
     }
 
-    const savedApiUrl = localStorage.getItem('weeinfo_api_url') || 'https://weeinfo.onrender.com';
+    let savedApiUrl = localStorage.getItem('weeinfo_api_url') || 'https://website-dup1.onrender.com';
+    if (savedApiUrl.includes('weeinfo.onrender.com')) {
+      savedApiUrl = 'https://website-dup1.onrender.com';
+      localStorage.setItem('weeinfo_api_url', savedApiUrl);
+    }
     if (savedApiUrl) {
       document.getElementById('apiUrl').value = savedApiUrl;
     }
@@ -176,7 +180,7 @@
     function getTargetUrl(path) {
       let customUrl = document.getElementById('apiUrl').value.trim() || localStorage.getItem('weeinfo_api_url') || '';
       if (!customUrl && (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io'))) {
-        customUrl = 'https://weeinfo.onrender.com';
+        customUrl = 'https://website-dup1.onrender.com';
       }
       if (customUrl) {
         return customUrl.replace(/\/$/, '') + path;

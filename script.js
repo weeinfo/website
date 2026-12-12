@@ -400,7 +400,10 @@ document.addEventListener('DOMContentLoaded', () => {
         // Determine API endpoint (use live Render backend if on static host)
         let leadsApiEndpoint = '/api/leads';
         if (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io')) {
-          const customUrl = localStorage.getItem('weeinfo_api_url') || 'https://weeinfo.onrender.com';
+          let customUrl = localStorage.getItem('weeinfo_api_url') || '';
+          if (!customUrl || customUrl.includes('weeinfo.onrender.com')) {
+            customUrl = 'https://website-dup1.onrender.com';
+          }
           leadsApiEndpoint = customUrl.replace(/\/$/, '') + '/api/leads';
         }
 
