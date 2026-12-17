@@ -672,6 +672,7 @@ app.get('/sitemap.xml', async (req, res) => {
     // Static Pages
     const staticPages = [
       { url: '/', priority: '1.0', changefreq: 'daily' },
+      { url: '/turfmate.html', priority: '0.9', changefreq: 'weekly' },
       { url: '/blog', priority: '0.8', changefreq: 'daily' },
       { url: '/service-blog', priority: '0.8', changefreq: 'daily' },
       { url: '/news', priority: '0.8', changefreq: 'daily' },
@@ -959,6 +960,11 @@ app.get('/news', async (req, res) => {
   } catch (err) {
     res.status(500).send('Error loading news list');
   }
+});
+
+// TurfMate Product Landing Page Route
+app.get('/turfmate', (req, res) => {
+  res.sendFile(path.join(__dirname, 'turfmate.html'));
 });
 
 // Admin Explicit Routes
