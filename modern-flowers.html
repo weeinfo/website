@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) & Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQETMDN8E5"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P9V5XCDT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PQETMDN8E5');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Flowers™ – Florist E-Commerce, Custom Garland Designer &amp; Vendor Platform | Wee Info Tech</title>
+  <meta name="description" content="Modern Flowers™ is a turnkey florist e-commerce and gifting platform with a customer mobile app, React web storefront, interactive custom garland designer, scheduled delivery slots, and vendor dashboard.">
+  <meta name="keywords" content="Modern Flowers, florist e-commerce software, flower delivery app development, custom wedding garland designer app, white-label florist platform, bridal floral marketplace, Wee Info Tech">
+  <meta name="author" content="Wee Info Tech">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://weeinfo.in/modern-flowers.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://weeinfo.in/modern-flowers.html">
+  <meta property="og:site_name" content="Wee Info Tech">
+  <meta property="og:title" content="Modern Flowers™ – Florist E-Commerce &amp; Custom Garland Platform">
+  <meta property="og:description" content="Complete flower delivery &amp; bespoke garland ordering suite with Flutter Mobile/Web app, React storefront, custom garland studio, and vendor portal.">
+  <meta property="og:image" content="https://weeinfo.in/assets/modern_flowers_banner.jpg">
+  <meta property="og:image:alt" content="Modern Flowers Florist E-Commerce and Custom Garland Platform by Wee Info Tech">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Modern Flowers™ – Florist E-Commerce Software | Wee Info Tech">
+  <meta name="twitter:description" content="Launch a branded flower delivery, wedding garland, and gifting business with Modern Flowers™.">
+  <meta name="twitter:image" content="https://weeinfo.in/assets/modern_flowers_banner.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon-180.png">
+  <meta name="theme-color" content="#080821">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Modern Flowers™ – Florist E-Commerce & Custom Garland Platform",
+        "applicationCategory": "ShoppingApplication",
+        "operatingSystem": "Android, iOS, Web",
+        "url": "https://weeinfo.in/modern-flowers.html",
+        "image": "https://weeinfo.in/assets/modern_flowers_banner.jpg",
+        "description": "Multi-flavor florist e-commerce platform with Flutter mobile/web apps, React storefront, custom garland designer, scheduled delivery preferences, and vendor dashboard.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Wee Info Tech",
+          "url": "https://weeinfo.in/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://weeinfo.in/" },
+          { "@type": "ListItem", "position": 2, "name": "Turnkey Platforms", "item": "https://weeinfo.in/#solutions" },
+          { "@type": "ListItem", "position": 3, "name": "Modern Flowers™", "item": "https://weeinfo.in/modern-flowers.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --mf-rose: #EC4899;
+      --mf-rose-bright: #F472B6;
+      --mf-rose-bg: rgba(236, 72, 153, 0.12);
+      --mf-gold: #F59E0B;
+    }
+    .mf-hero {
+      padding: 8.5rem 0 4.5rem;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 70% 50% at 50% 0%, rgba(236, 72, 153, 0.16), transparent 70%),
+        radial-gradient(ellipse 50% 40% at 85% 25%, rgba(245, 158, 11, 0.11), transparent 65%);
+    }
+    .mf-breadcrumb { display:inline-flex; align-items:center; gap:0.5rem; font-size:0.85rem; color:var(--text-muted); margin-bottom:1.5rem; }
+    .mf-breadcrumb a:hover { color:var(--mf-rose-bright); }
+    .mf-hero-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:3rem; align-items:center; }
+    .mf-badge { display:inline-flex; align-items:center; gap:0.5rem; padding:0.4rem 1rem; border-radius:999px; background:var(--mf-rose-bg); border:1px solid rgba(244,114,182,0.35); color:var(--mf-rose-bright); font-size:0.82rem; font-weight:700; letter-spacing:0.4px; text-transform:uppercase; margin-bottom:1.25rem; }
+    .mf-hero h1 { font-size:clamp(2.2rem, 4vw, 3.3rem); font-weight:900; line-height:1.12; margin-bottom:1rem; letter-spacing:-0.02em; }
+    .mf-hero-sub { font-size:1.18rem; font-weight:600; color:var(--mf-rose-bright); line-height:1.45; margin-bottom:1rem; }
+    .mf-hero-desc { font-size:1.02rem; color:var(--text-muted); line-height:1.7; margin-bottom:1.75rem; max-width:600px; }
+    .mf-cta-row { display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:2rem; }
+    .btn-rose { background:linear-gradient(135deg, #EC4899 0%, #DB2777 100%); color:#FFF; padding:0.85rem 1.7rem; border-radius:10px; font-weight:700; font-size:0.95rem; display:inline-flex; align-items:center; gap:0.6rem; box-shadow:0 10px 30px rgba(236,72,153,0.28); transition:var(--transition); }
+    .btn-rose:hover { transform:translateY(-2px); box-shadow:0 14px 36px rgba(236,72,153,0.42); color:#FFF; }
+    .mf-feature-pills { display:flex; flex-wrap:wrap; gap:0.65rem; }
+    .mf-pill { display:inline-flex; align-items:center; gap:0.45rem; padding:0.45rem 0.9rem; background:rgba(255,255,255,0.04); border:1px solid var(--border-subtle); border-radius:999px; font-size:0.82rem; color:var(--text-bright); font-weight:500; }
+    .mf-pill i { color:var(--mf-rose-bright); }
+
+    .mf-hero-visual { background:linear-gradient(145deg, rgba(236,72,153,0.1), rgba(18,22,51,0.94)); border:1px solid rgba(244,114,182,0.28); border-radius:22px; padding:1.5rem; box-shadow:0 28px 65px rgba(0,0,0,0.45); }
+    .mf-visual-top { display:flex; align-items:center; justify-content:space-between; padding-bottom:1rem; margin-bottom:1.1rem; border-bottom:1px solid var(--border-subtle); }
+    .mf-visual-brand { display:flex; align-items:center; gap:0.75rem; }
+    .mf-visual-brand img { width:44px; height:44px; border-radius:10px; background:#1B0D18; padding:4px; object-fit:contain; }
+    .mf-status-live { display:inline-flex; align-items:center; gap:0.4rem; font-size:0.75rem; font-weight:700; color:var(--mf-rose-bright); background:var(--mf-rose-bg); padding:0.3rem 0.7rem; border-radius:999px; }
+    .mf-banner-thumb { width:100%; height:175px; object-fit:cover; border-radius:14px; border:1px solid rgba(255,255,255,0.1); margin-bottom:1rem; }
+    .mf-mini-grid { display:grid; grid-template-columns:1fr 1fr; gap:0.85rem; }
+    .mf-mini-card { background:rgba(8,8,33,0.85); border:1px solid var(--border-subtle); border-radius:12px; padding:0.9rem; font-size:0.8rem; }
+
+    .mf-section { padding:4.5rem 0; border-top:1px solid rgba(255,255,255,0.05); }
+    .mf-section-alt { background:rgba(15,16,43,0.55); }
+    .mf-section-head { max-width:780px; margin:0 auto 3rem; text-align:center; }
+    .mf-section-tag { display:inline-block; font-size:0.78rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--mf-rose-bright); margin-bottom:0.65rem; }
+    .mf-section-head h2 { font-size:clamp(1.75rem, 3vw, 2.45rem); font-weight:800; margin-bottom:0.85rem; }
+    .mf-section-head p { color:var(--text-muted); font-size:1.02rem; }
+
+    .mf-grid-2 { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.5rem; }
+    .mf-grid-3 { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.5rem; }
+    .mf-grid-4 { display:grid; grid-template-columns:repeat(4, 1fr); gap:1.25rem; }
+    .mf-card { background:var(--grad-dark-card); border:1px solid var(--border-subtle); border-radius:16px; padding:1.75rem; transition:var(--transition); display:flex; flex-direction:column; }
+    .mf-card:hover { border-color:rgba(244,114,182,0.45); transform:translateY(-4px); }
+    .mf-icon { width:48px; height:48px; border-radius:12px; background:var(--mf-rose-bg); border:1px solid rgba(244,114,182,0.3); color:var(--mf-rose-bright); display:flex; align-items:center; justify-content:center; font-size:1.25rem; margin-bottom:1.1rem; }
+    .mf-icon.cyan { background:rgba(12,195,228,0.12); border-color:rgba(12,195,228,0.3); color:var(--brand-cyan); }
+    .mf-icon.gold { background:rgba(245,158,11,0.12); border-color:rgba(245,158,11,0.3); color:#FBBF24; }
+    .mf-card h3 { font-size:1.2rem; margin-bottom:0.65rem; }
+    .mf-card p { color:var(--text-muted); font-size:0.94rem; line-height:1.65; }
+
+    .mf-tabs { display:flex; justify-content:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:2rem; }
+    .mf-tab-btn { padding:0.7rem 1.35rem; border-radius:999px; border:1px solid var(--border-subtle); background:rgba(255,255,255,0.03); color:var(--text-muted); font-weight:600; font-size:0.9rem; transition:var(--transition); }
+    .mf-tab-btn.active, .mf-tab-btn:hover { background:var(--mf-rose-bg); border-color:var(--mf-rose); color:#FFF; }
+    .mf-showcase-panel { display:none; }
+    .mf-showcase-panel.active { display:block; }
+    .mf-screen-strip { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:1rem; margin-top:1.25rem; }
+    .mf-screen-frame { background:#080A1F; border:1px solid rgba(255,255,255,0.1); border-radius:14px; padding:1.25rem; text-align:center; }
+    .mf-screen-badge { display:inline-block; font-size:0.72rem; font-family:var(--font-mono); color:var(--mf-rose-bright); background:var(--mf-rose-bg); padding:0.25rem 0.6rem; border-radius:6px; margin-bottom:0.85rem; }
+    .mf-screen-icon { font-size:2rem; color:var(--mf-rose-bright); margin-bottom:0.75rem; }
+
+    .mf-chart-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:1.5rem; align-items:stretch; margin-bottom:2rem; }
+    .mf-chart-card { background:var(--grad-dark-card); border:1px solid var(--border-subtle); border-radius:16px; padding:1.75rem; }
+    .mf-chart-wrap { position:relative; height:310px; margin:1rem 0; }
+    .mf-source-note { font-size:0.78rem; color:var(--text-dim); border-top:1px solid var(--border-subtle); padding-top:0.75rem; line-height:1.5; }
+
+    .mf-list { list-style:none; margin:1rem 0 1.25rem; padding:0; }
+    .mf-list li { display:flex; align-items:flex-start; gap:0.6rem; font-size:0.9rem; color:var(--text-bright); margin-bottom:0.55rem; }
+    .mf-list li i { color:var(--mf-rose-bright); margin-top:0.25rem; font-size:0.85rem; }
+    .mf-scope-tags { display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:1.5rem; }
+    .mf-scope-tags span { font-size:0.76rem; padding:0.3rem 0.65rem; border-radius:6px; background:rgba(255,255,255,0.05); border:1px solid var(--border-subtle); color:var(--text-muted); }
+
+    .mf-challenge-row { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+    .mf-challenge-card { border-radius:16px; padding:1.75rem; }
+    .mf-challenge-card.before { background:rgba(239,68,68,0.06); border:1px solid rgba(239,68,68,0.25); }
+    .mf-challenge-card.after { background:rgba(236,72,153,0.07); border:1px solid rgba(244,114,182,0.3); }
+
+    .mf-step { display:flex; gap:1rem; padding:1rem; background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); border-radius:12px; margin-bottom:0.85rem; }
+    .mf-step-num { width:34px; height:34px; border-radius:50%; background:var(--mf-rose-bg); border:1px solid var(--mf-rose); color:var(--mf-rose-bright); font-family:var(--font-mono); font-weight:700; font-size:0.85rem; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+
+    .mf-tech-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:1.25rem; }
+    .mf-tech-card { background:var(--grad-dark-card); border:1px solid var(--border-subtle); border-radius:14px; padding:1.4rem; text-align:center; }
+    .mf-tech-card i { font-size:1.85rem; color:var(--mf-rose-bright); margin-bottom:0.75rem; }
+
+    .mf-faq-list { max-width:880px; margin:0 auto; display:flex; flex-direction:column; gap:0.85rem; }
+    .mf-faq-item { background:var(--grad-dark-card); border:1px solid var(--border-subtle); border-radius:14px; overflow:hidden; }
+    .mf-faq-trigger { width:100%; padding:1.2rem 1.5rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; text-align:left; color:#FFF; }
+    .mf-faq-trigger h3 { font-size:1.03rem; font-weight:600; margin:0; }
+    .mf-faq-trigger i { color:var(--mf-rose-bright); transition:transform 0.25s ease; }
+    .mf-faq-item.open .mf-faq-trigger i { transform:rotate(180deg); }
+    .mf-faq-body { max-height:0; overflow:hidden; transition:max-height 0.3s ease; padding:0 1.5rem; color:var(--text-muted); font-size:0.95rem; line-height:1.7; }
+    .mf-faq-item.open .mf-faq-body { max-height:300px; padding:0 1.5rem 1.25rem; }
+
+    .mf-final-cta { background:linear-gradient(135deg, rgba(236,72,153,0.14), rgba(245,158,11,0.1), rgba(18,22,51,0.95)); border:1px solid rgba(244,114,182,0.35); border-radius:22px; padding:3rem; display:grid; grid-template-columns:1.05fr 0.95fr; gap:2.5rem; align-items:center; }
+    .mf-lead-form { background:rgba(8,8,33,0.82); border:1px solid var(--border-subtle); border-radius:16px; padding:1.75rem; }
+    .mf-form-row { display:grid; grid-template-columns:1fr 1fr; gap:0.85rem; }
+    .mf-form-group { margin-bottom:0.9rem; }
+    .mf-form-group label { display:block; font-size:0.82rem; color:var(--text-muted); margin-bottom:0.35rem; font-weight:600; }
+
+    @media (max-width:960px) { .mf-hero-grid, .mf-chart-grid, .mf-grid-3, .mf-grid-4, .mf-final-cta, .mf-challenge-row, .mf-grid-2 { grid-template-columns:1fr; } }
+    @media (max-width:640px) { .mf-hero { padding-top:6.5rem; } .mf-mini-grid, .mf-form-row { grid-template-columns:1fr; } .mf-final-cta { padding:1.75rem; } }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9V5XCDT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled">
+    <div class="container nav-wrap">
+      <a href="index.html" class="nav-brand" aria-label="Wee Info Tech Homepage">
+        <img src="assets/logo/wee-info-tech-mark-reversed.svg" alt="Wee Info Tech Logo" width="72" height="44">
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">WEE<span>INFO</span></span>
+          <span class="nav-brand-tagline">Digital Transformation</span>
+        </div>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#solutions" class="nav-link">Solutions</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#faq" class="nav-link">FAQs</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://wa.me/919003610835?text=Hello%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20Modern%20Flowers" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="#demo-enquiry" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-paper-plane"></i> Request Demo
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 01 – HERO -->
+    <section class="mf-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="mf-breadcrumb">
+          <a href="index.html">Home</a><span>/</span>
+          <a href="index.html#solutions">Turnkey Platforms</a><span>/</span>
+          <span style="color:#FFF;">Modern Flowers™</span>
+        </nav>
+
+        <div class="mf-hero-grid">
+          <div>
+            <span class="mf-badge"><i class="fa-solid fa-spa"></i> Floral &amp; Gifting Commerce</span>
+            <h1>Modern Flowers™ – Florist E-Commerce &amp; Garland Platform</h1>
+            <p class="mf-hero-sub">
+              A Complete Flower Delivery, Custom Wedding Garland Designer &amp; Multi-Brand Florist Commerce Suite.
+            </p>
+            <p class="mf-hero-desc">
+              Launch and scale a digital florist and gifting business with a Flutter customer mobile &amp; web app, React web storefront, interactive custom garland designer, scheduled delivery preferences, and a dedicated vendor dashboard.
+            </p>
+            <div class="mf-cta-row">
+              <a href="#demo-enquiry" class="btn-rose"><i class="fa-solid fa-play-circle"></i> Request a Live Demo</a>
+              <a href="#features" class="btn btn-secondary">Explore Features <i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+            <div class="mf-feature-pills">
+              <span class="mf-pill"><i class="fa-solid fa-wand-magic-sparkles"></i> Custom Garland Designer</span>
+              <span class="mf-pill"><i class="fa-solid fa-mobile-screen-button"></i> Flutter App + React Web</span>
+              <span class="mf-pill"><i class="fa-solid fa-store"></i> Florist Vendor Dashboard</span>
+              <span class="mf-pill"><i class="fa-solid fa-layer-group"></i> Multi-Flavor White-Label</span>
+            </div>
+          </div>
+
+          <div class="mf-hero-visual">
+            <div class="mf-visual-top">
+              <div class="mf-visual-brand">
+                <img src="assets/modern_flowers_logo.png" alt="Modern Flowers App Logo">
+                <div>
+                  <div style="font-family:'Outfit',sans-serif; font-weight:800; color:#FFF; font-size:1.05rem;">Modern Flowers™ Suite</div>
+                  <div style="font-size:0.78rem; color:var(--text-muted);">Customer App + Storefront + Vendor Portal</div>
+                </div>
+              </div>
+              <span class="mf-status-live">Multi-Flavor Ready</span>
+            </div>
+            <img src="assets/modern_flowers_banner.jpg" alt="Modern Flowers Storefront and Floral Arrangements" class="mf-banner-thumb">
+            <div class="mf-mini-grid">
+              <div class="mf-mini-card">
+                <strong style="color:var(--mf-rose-bright); display:block; margin-bottom:0.25rem;"><i class="fa-solid fa-palette"></i> Custom Garland Studio</strong>
+                <span style="color:var(--text-muted);">Bridal jasmine, lotus, rose garlands, floral jewellery &amp; car decor.</span>
+              </div>
+              <div class="mf-mini-card">
+                <strong style="color:var(--brand-cyan); display:block; margin-bottom:0.25rem;"><i class="fa-solid fa-truck-fast"></i> Scheduled Delivery</strong>
+                <span style="color:var(--text-muted);">Same-day, dawn pooja slots, wedding venue timing &amp; live tracking.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 – PRODUCT INTRODUCTION -->
+    <section class="mf-section mf-section-alt">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Product Overview</span>
+          <h2>An All-in-One Floral Commerce &amp; Custom Garland Platform</h2>
+          <p>
+            Modern Flowers™ connects customers shopping for wedding garlands, bouquets, floral jewellery, car decorations, and pooja flowers with a structured florist vendor management dashboard — ready to deploy across multiple white-label flavors.
+          </p>
+        </div>
+        <div class="mf-grid-2">
+          <div class="mf-card">
+            <div class="mf-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3>Customer App &amp; React Storefront</h3>
+            <p>Browse curated floral categories, design bespoke wedding garlands, choose delivery slots, manage wishlists, and track orders across Android, iOS, and Web.</p>
+          </div>
+          <div class="mf-card">
+            <div class="mf-icon cyan"><i class="fa-solid fa-store"></i></div>
+            <h3>Florist Vendor Dashboard</h3>
+            <p>Manage seasonal catalogs, SKU pricing, custom garland specifications, incoming event orders, and daily dispatch schedules from one portal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 – PRODUCT SHOWCASE -->
+    <section class="mf-section" id="showcase">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Interactive Walkthrough</span>
+          <h2>Explore the Customer App, Garland Designer &amp; Vendor Portal</h2>
+          <p>See how shoppers customize floral orders and how florists fulfill daily and wedding deliveries smoothly.</p>
+        </div>
+
+        <div class="mf-tabs" role="tablist">
+          <button class="mf-tab-btn active" data-showcase="mf-customer" type="button"><i class="fa-solid fa-bag-shopping"></i> Customer App &amp; Web</button>
+          <button class="mf-tab-btn" data-showcase="mf-designer" type="button"><i class="fa-solid fa-wand-magic-sparkles"></i> Custom Garland Designer</button>
+          <button class="mf-tab-btn" data-showcase="mf-vendor" type="button"><i class="fa-solid fa-chart-pie"></i> Vendor Dashboard</button>
+        </div>
+
+        <div id="mf-customer" class="mf-showcase-panel active">
+          <div class="mf-card">
+            <h3>Customer Shopping &amp; Gifting Experience</h3>
+            <p>Purpose-built for high-converting floral browsing, event discovery, and frictionless checkout.</p>
+            <div class="mf-screen-strip">
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Screen 01</span><div class="mf-screen-icon"><i class="fa-solid fa-spa"></i></div><strong style="color:#FFF; display:block;">Occasion Catalog</strong><span style="font-size:0.82rem; color:var(--text-muted);">Wedding garlands, bouquets, bridal jasmine &amp; car decor</span></div>
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Screen 02</span><div class="mf-screen-icon"><i class="fa-solid fa-magnifying-glass"></i></div><strong style="color:#FFF; display:block;">Smart Search &amp; Filters</strong><span style="font-size:0.82rem; color:var(--text-muted);">Filter by flower type, occasion, price &amp; availability</span></div>
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Screen 03</span><div class="mf-screen-icon"><i class="fa-solid fa-clock"></i></div><strong style="color:#FFF; display:block;">Delivery Preferences</strong><span style="font-size:0.82rem; color:var(--text-muted);">Choose muhurtham/event time slots &amp; gift notes</span></div>
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Screen 04</span><div class="mf-screen-icon"><i class="fa-solid fa-box-open"></i></div><strong style="color:#FFF; display:block;">Order Tracking</strong><span style="font-size:0.82rem; color:var(--text-muted);">Live order status, wishlists &amp; instant notifications</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mf-designer" class="mf-showcase-panel">
+          <div class="mf-card">
+            <h3>Interactive Custom Garland Designer</h3>
+            <p>Let brides, families, and event planners build tailored wedding and pooja garlands directly inside the app.</p>
+            <div class="mf-screen-strip">
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Step 01</span><div class="mf-screen-icon"><i class="fa-solid fa-seedling"></i></div><strong style="color:#FFF; display:block;">Select Flowers</strong><span style="font-size:0.82rem; color:var(--text-muted);">Pink lotus, red rose, jasmine, orchids &amp; foliage</span></div>
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Step 02</span><div class="mf-screen-icon"><i class="fa-solid fa-ruler"></i></div><strong style="color:#FFF; display:block;">Length &amp; Style</strong><span style="font-size:0.82rem; color:var(--text-muted);">Configure garland length, thickness &amp; couple pair</span></div>
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Step 03</span><div class="mf-screen-icon"><i class="fa-solid fa-calendar-day"></i></div><strong style="color:#FFF; display:block;">Event Scheduling</strong><span style="font-size:0.82rem; color:var(--text-muted);">Pin venue address &amp; exact fresh-delivery window</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mf-vendor" class="mf-showcase-panel">
+          <div class="mf-card">
+            <h3>Florist Vendor &amp; Multi-Flavor Control</h3>
+            <p>Streamline store inventory, seasonal pricing, and multi-brand deployments from a unified codebase.</p>
+            <div class="mf-screen-strip">
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Module 01</span><div class="mf-screen-icon"><i class="fa-solid fa-list-check"></i></div><strong style="color:#FFF; display:block;">Order Queue</strong><span style="font-size:0.82rem; color:var(--text-muted);">Accept, craft, and dispatch standard &amp; custom orders</span></div>
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Module 02</span><div class="mf-screen-icon"><i class="fa-solid fa-tags"></i></div><strong style="color:#FFF; display:block;">Catalog &amp; SKUs</strong><span style="font-size:0.82rem; color:var(--text-muted);">Manage product variants, seasonal rates &amp; stock</span></div>
+              <div class="mf-screen-frame"><span class="mf-screen-badge">Module 03</span><div class="mf-screen-icon"><i class="fa-solid fa-swatchbook"></i></div><strong style="color:#FFF; display:block;">Brand Flavors</strong><span style="font-size:0.82rem; color:var(--text-muted);">Ship separate branded apps &amp; websites via JSON flavors</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top:2.25rem;">
+          <a href="#demo-enquiry" class="btn-rose"><i class="fa-solid fa-desktop"></i> Request a Live Product Demo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 – INDUSTRY OPPORTUNITY -->
+    <section class="mf-section mf-section-alt">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Market Opportunity</span>
+          <h2>Explore the Growing Online Floriculture &amp; Gifting Market</h2>
+          <p>Weddings, festivals, daily pooja subscriptions, and express gifting are shifting rapidly to mobile-first floral brands.</p>
+        </div>
+        <div class="mf-chart-grid">
+          <div class="mf-chart-card">
+            <h3 style="margin-bottom:0.35rem;">Indian Floriculture &amp; Online Gifting – Projection</h3>
+            <p style="font-size:0.85rem; color:var(--text-muted);">Estimated Market Growth Trajectory (INR Thousand Crores – Illustrative)</p>
+            <div class="mf-chart-wrap"><canvas id="flowersMarketChart"></canvas></div>
+            <p class="mf-source-note"><strong>Note:</strong> Illustrative market growth trajectory for India's organized floriculture, wedding garlands, and online gifting segment.</p>
+          </div>
+          <div class="mf-card" style="justify-content:space-between;">
+            <div>
+              <div class="mf-icon gold"><i class="fa-solid fa-gift"></i></div>
+              <h3>Multi-Brand White-Label Ready</h3>
+              <div style="font-family:'Outfit',sans-serif; font-size:2.1rem; font-weight:800; color:var(--mf-rose-bright); margin:0.75rem 0;">1 Codebase</div>
+              <p>Already proven across multiple brand flavors (Modern Flowers &amp; Trending Flowers) with Android APK, Flutter Web, and React/Vite storefront builds.</p>
+            </div>
+            <a href="#demo-enquiry" class="btn btn-primary" style="width:100%; justify-content:center; margin-top:1.25rem;">Launch Your Floral Brand</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05 – BUSINESS SOLUTIONS -->
+    <section class="mf-section" id="solutions">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Deployment Models</span>
+          <h2>Floral E-Commerce Solutions for Different Business Goals</h2>
+          <p>Launch a single flagship flower shop, a regional multi-vendor floral marketplace, or a custom gifting brand.</p>
+        </div>
+        <div class="mf-grid-3">
+          <article class="mf-card">
+            <div class="mf-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Ready-to-Deploy Florist Storefront</h3>
+            <p>Launch quickly with your shop's branding, catalog, custom garland designer, and scheduled delivery checkout.</p>
+            <ul class="mf-list">
+              <li><i class="fa-solid fa-check"></i> Established flower shops &amp; garland studios</li>
+              <li><i class="fa-solid fa-check"></i> Wedding &amp; event decor businesses</li>
+              <li><i class="fa-solid fa-check"></i> Daily pooja flower delivery services</li>
+            </ul>
+            <div class="mf-scope-tags"><span>Flutter App</span><span>React Web</span><span>Garland Designer</span><span>Vendor Portal</span></div>
+            <a href="#demo-enquiry" class="btn-rose" style="margin-top:auto; justify-content:center;">Request Platform Demo</a>
+          </article>
+          <article class="mf-card" style="border-color:rgba(244,114,182,0.4);">
+            <div class="mf-icon cyan"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>White-Label Multi-Flavor Floral SaaS</h3>
+            <p>Deploy multiple distinct floral brands from a single flavor-driven codebase with isolated themes, logos, and SKUs.</p>
+            <ul class="mf-list">
+              <li><i class="fa-solid fa-check"></i> Franchise flower &amp; gifting networks</li>
+              <li><i class="fa-solid fa-check"></i> City-wide multi-vendor floral marketplaces</li>
+              <li><i class="fa-solid fa-check"></i> Entrepreneurs launching D2C gifting brands</li>
+            </ul>
+            <div class="mf-scope-tags"><span>JSON Brand Flavors</span><span>Custom Launcher Icons</span><span>Multi-Vendor</span><span>Cloud Hosting</span></div>
+            <a href="#demo-enquiry" class="btn btn-primary" style="margin-top:auto; justify-content:center;">Discuss White-Label Options</a>
+          </article>
+          <article class="mf-card">
+            <div class="mf-icon gold"><i class="fa-solid fa-code"></i></div>
+            <h3>Custom Floral &amp; Gifting App Development</h3>
+            <p>Extend the platform with subscription boxes, WhatsApp order bots, ERP inventory sync, and rider tracking.</p>
+            <ul class="mf-list">
+              <li><i class="fa-solid fa-check"></i> National gifting &amp; bakery+flower chains</li>
+              <li><i class="fa-solid fa-check"></i> Cold-chain floriculture exporters</li>
+              <li><i class="fa-solid fa-check"></i> Custom subscription &amp; loyalty workflows</li>
+            </ul>
+            <div class="mf-scope-tags"><span>Subscriptions</span><span>WhatsApp Alerts</span><span>Custom Payments</span><span>ERP Integration</span></div>
+            <a href="#demo-enquiry" class="btn btn-secondary" style="margin-top:auto; justify-content:center;">Discuss Custom Development</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 – BUSINESS CHALLENGES -->
+    <section class="mf-section mf-section-alt">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Operational Clarity</span>
+          <h2>Simplify Custom Garland Orders and Fresh Flower Deliveries</h2>
+        </div>
+        <div class="mf-challenge-row">
+          <div class="mf-challenge-card before">
+            <h3 style="color:#FCA5A5; margin-bottom:1rem;"><i class="fa-solid fa-triangle-exclamation"></i> Manual Shop Ordering</h3>
+            <ul class="mf-list" style="margin-bottom:0;">
+              <li><i class="fa-solid fa-xmark" style="color:#F87171;"></i> Endless WhatsApp back-and-forth for custom wedding garland specs</li>
+              <li><i class="fa-solid fa-xmark" style="color:#F87171;"></i> Missed early-morning or muhurtham delivery timings</li>
+              <li><i class="fa-solid fa-xmark" style="color:#F87171;"></i> No structured catalog for bridal jewellery, car decor, and bouquets</li>
+              <li><i class="fa-solid fa-xmark" style="color:#F87171;"></i> Difficult to track pending vendor orders during peak wedding seasons</li>
+            </ul>
+          </div>
+          <div class="mf-challenge-card after">
+            <h3 style="color:var(--mf-rose-bright); margin-bottom:1rem;"><i class="fa-solid fa-circle-check"></i> With Modern Flowers™</h3>
+            <ul class="mf-list" style="margin-bottom:0;">
+              <li><i class="fa-solid fa-check"></i> Guided Custom Garland Designer captures exact flower &amp; size specs</li>
+              <li><i class="fa-solid fa-check"></i> Built-in delivery slot preferences and gift note scheduling</li>
+              <li><i class="fa-solid fa-check"></i> Rich visual storefront across mobile app and React website</li>
+              <li><i class="fa-solid fa-check"></i> Dedicated Vendor Dashboard keeps daily &amp; event orders organized</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 – PLATFORM FEATURES -->
+    <section class="mf-section" id="features">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Core Capabilities</span>
+          <h2>Powerful Features of Modern Flowers Commerce Software</h2>
+        </div>
+        <div class="mf-grid-4">
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h3>Custom Garland Designer</h3><p>Interactive builder for bespoke wedding, reception, and pooja garlands.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-spa"></i></div><h3>Curated Floral Categories</h3><p>Organize bouquets, bridal jasmine, floral jewellery, car decor, and temple garlands.</p></div>
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-clock"></i></div><h3>Delivery Preferences</h3><p>Let customers select exact delivery dates, time windows, and greeting messages.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-store"></i></div><h3>Vendor Dashboard</h3><p>Dedicated vendor login to manage incoming orders, catalog items, and fulfillment.</p></div>
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-layer-group"></i></div><h3>Multi-Flavor White-Label</h3><p>Switch app name, theme, icons, splash screen, and SKU prefixes via flavor configs.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-heart"></i></div><h3>Wishlist &amp; Smart Cart</h3><p>Save favorite arrangements, compare options, and check out seamlessly.</p></div>
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-bell"></i></div><h3>Order Tracking &amp; Alerts</h3><p>Keep buyers updated from order confirmation through crafting and delivery.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-globe"></i></div><h3>Companion Web Storefront</h3><p>High-speed React + Vite storefront synced with the Flutter mobile experience.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08 – HOW IT WORKS -->
+    <section class="mf-section mf-section-alt" id="how-it-works">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">End-to-End Flow</span>
+          <h2>How the Modern Flowers Platform Works</h2>
+        </div>
+        <div class="mf-grid-2">
+          <div class="mf-card">
+            <h3 style="margin-bottom:1.25rem; color:var(--mf-rose-bright);"><i class="fa-solid fa-user"></i> Customer Ordering Journey</h3>
+            <div class="mf-step"><div class="mf-step-num">01</div><div><strong style="color:#FFF;">Browse or Design</strong><p style="margin:0;">Explore ready bouquets or customize a garland in the Designer.</p></div></div>
+            <div class="mf-step"><div class="mf-step-num">02</div><div><strong style="color:#FFF;">Set Delivery Slot</strong><p style="margin:0;">Pick date, event timing, delivery address, and gift message.</p></div></div>
+            <div class="mf-step"><div class="mf-step-num">03</div><div><strong style="color:#FFF;">Confirm &amp; Pay</strong><p style="margin:0;">Complete checkout and receive instant order confirmation.</p></div></div>
+            <div class="mf-step" style="margin-bottom:0;"><div class="mf-step-num">04</div><div><strong style="color:#FFF;">Track Fresh Delivery</strong><p style="margin:0;">Follow crafting and dispatch status in My Orders.</p></div></div>
+          </div>
+          <div class="mf-card">
+            <h3 style="margin-bottom:1.25rem; color:var(--brand-cyan);"><i class="fa-solid fa-store"></i> Florist Vendor Journey</h3>
+            <div class="mf-step"><div class="mf-step-num" style="border-color:var(--brand-cyan); color:var(--brand-cyan); background:rgba(12,195,228,0.12);">01</div><div><strong style="color:#FFF;">Manage Catalog</strong><p style="margin:0;">Update seasonal flowers, wedding combos, and pricing.</p></div></div>
+            <div class="mf-step"><div class="mf-step-num" style="border-color:var(--brand-cyan); color:var(--brand-cyan); background:rgba(12,195,228,0.12);">02</div><div><strong style="color:#FFF;">Review Custom Specs</strong><p style="margin:0;">Receive exact garland dimensions and flower combinations.</p></div></div>
+            <div class="mf-step"><div class="mf-step-num" style="border-color:var(--brand-cyan); color:var(--brand-cyan); background:rgba(12,195,228,0.12);">03</div><div><strong style="color:#FFF;">Prepare &amp; Dispatch</strong><p style="margin:0;">Fulfill orders on schedule with status updates to buyers.</p></div></div>
+            <div class="mf-step" style="margin-bottom:0;"><div class="mf-step-num" style="border-color:var(--brand-cyan); color:var(--brand-cyan); background:rgba(12,195,228,0.12);">04</div><div><strong style="color:#FFF;">Scale Multi-Brand</strong><p style="margin:0;">Launch additional regional brands using flavor configs.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 – BUSINESS BENEFITS -->
+    <section class="mf-section">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Business Value</span>
+          <h2>Grow Your Floral &amp; Gifting Brand Online</h2>
+        </div>
+        <div class="mf-grid-3">
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-chart-line"></i></div><h3>Higher Order Value</h3><p>Upsell bridal jewellery, car decor, and custom wedding garland combos effortlessly.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-bolt"></i></div><h3>Rapid Brand Launch</h3><p>Flavor architecture lets you launch branded Android, iOS, and Web apps in days.</p></div>
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-clock"></i></div><h3>Zero Missed Slots</h3><p>Structured delivery preferences ensure fresh flowers arrive on time for every ceremony.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-repeat"></i></div><h3>Repeat Gifting Customers</h3><p>Wishlists, notifications, and saved addresses drive recurring festival and anniversary orders.</p></div>
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-mobile-screen"></i></div><h3>Omnichannel Presence</h3><p>Reach shoppers on both native mobile apps and SEO-friendly web storefronts.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-cubes"></i></div><h3>Organized Fulfillment</h3><p>Vendor dashboard eliminates lost paper slips and misread chat orders.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10 – CUSTOMISATION -->
+    <section class="mf-section mf-section-alt">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Tailored to Your Brand</span>
+          <h2>Customisable Florist Software for Your Business</h2>
+        </div>
+        <div class="mf-grid-3">
+          <div class="mf-card"><h3>Brand Identity &amp; Flavors</h3><p>Custom logos, color palettes, splash screens, and SKU prefixes per store brand.</p></div>
+          <div class="mf-card"><h3>Garland &amp; Decor Options</h3><p>Tailor flower varieties, pricing rules, and custom add-on fields for your region.</p></div>
+          <div class="mf-card"><h3>Payments &amp; Subscriptions</h3><p>Integrate UPI, Razorpay, Stripe, or recurring daily pooja flower plans.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 11 – TECHNOLOGY STACK -->
+    <section class="mf-section">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Architecture</span>
+          <h2>Technology Stack Behind Modern Flowers</h2>
+        </div>
+        <div class="mf-tech-grid">
+          <div class="mf-tech-card"><i class="fa-solid fa-mobile-screen-button"></i><h3 style="font-size:1.05rem;">Flutter</h3><p style="font-size:0.85rem; color:var(--text-muted);">Cross-platform Android, iOS &amp; Web app with multi-flavor builds</p></div>
+          <div class="mf-tech-card"><i class="fa-brands fa-react"></i><h3 style="font-size:1.05rem;">React + Vite</h3><p style="font-size:0.85rem; color:var(--text-muted);">Fast, SEO-ready web storefront companion</p></div>
+          <div class="mf-tech-card"><i class="fa-solid fa-swatchbook"></i><h3 style="font-size:1.05rem;">Flavor Config</h3><p style="font-size:0.85rem; color:var(--text-muted);">JSON-driven white-label theming &amp; launcher asset generation</p></div>
+          <div class="mf-tech-card"><i class="fa-solid fa-server"></i><h3 style="font-size:1.05rem;">REST API &amp; Cloud</h3><p style="font-size:0.85rem; color:var(--text-muted);">Extensible backend ready for UPI/Razorpay &amp; WhatsApp alerts</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 12 – WHY WEE INFO TECH -->
+    <section class="mf-section mf-section-alt">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Engineering Partner</span>
+          <h2>Build Your Floral Commerce Platform with Wee Info Tech</h2>
+          <p>Based in Madurai, Tamil Nadu, India — Wee Info Tech builds turnkey mobile apps, web storefronts, and scalable commerce ecosystems.</p>
+        </div>
+        <div class="mf-grid-4">
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-layer-group"></i></div><h3>Full-Stack Delivery</h3><p>Customer apps, web storefronts, and vendor portals built together.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-bullseye"></i></div><h3>Retail Focus</h3><p>Designed around real wedding, pooja, and gifting customer journeys.</p></div>
+          <div class="mf-card"><div class="mf-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h3>White-Label Speed</h3><p>Rebrand and deploy rapidly with flavor-based architecture.</p></div>
+          <div class="mf-card"><div class="mf-icon cyan"><i class="fa-solid fa-headset"></i></div><h3>Dedicated Support</h3><p>Play Store, App Store, and web deployment guidance from our team.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 13 – FAQS -->
+    <section class="mf-section" id="faq">
+      <div class="container">
+        <div class="mf-section-head">
+          <span class="mf-section-tag">Common Questions</span>
+          <h2>Frequently Asked Questions About Modern Flowers</h2>
+        </div>
+        <div class="mf-faq-list">
+          <div class="mf-faq-item open"><button class="mf-faq-trigger" type="button"><h3>What is Modern Flowers™?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mf-faq-body">Modern Flowers™ is a turnkey florist e-commerce and custom garland ordering platform with a Flutter mobile/web app, React storefront website, and vendor dashboard.</div></div>
+          <div class="mf-faq-item"><button class="mf-faq-trigger" type="button"><h3>Does it include a Custom Garland Designer?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mf-faq-body">Yes. Customers can customize wedding and pooja garlands by choosing flower types, styles, and delivery preferences directly in the app.</div></div>
+          <div class="mf-faq-item"><button class="mf-faq-trigger" type="button"><h3>Can I launch it under my own brand name?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mf-faq-body">Yes. The platform uses a multi-flavor white-label architecture so your logo, colors, app name, and SKU prefix can be configured rapidly.</div></div>
+          <div class="mf-faq-item"><button class="mf-faq-trigger" type="button"><h3>Is a web storefront included alongside the mobile app?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mf-faq-body">Yes. Modern Flowers includes both the Flutter Android/iOS/Web application and a dedicated React + Vite storefront website.</div></div>
+          <div class="mf-faq-item"><button class="mf-faq-trigger" type="button"><h3>How do florists manage incoming orders?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mf-faq-body">Through the built-in Vendor Dashboard, florists can review standard and custom garland orders, manage catalogs, and track fulfillment.</div></div>
+          <div class="mf-faq-item"><button class="mf-faq-trigger" type="button"><h3>How can I request a live demo or APK preview?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mf-faq-body">Submit the enquiry form below or message Wee Info Tech on WhatsApp to receive a live demo walkthrough.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 14 – FINAL CTA -->
+    <section class="mf-section mf-section-alt" id="demo-enquiry">
+      <div class="container">
+        <div class="mf-final-cta">
+          <div>
+            <span class="mf-section-tag">Get Started</span>
+            <h2 style="font-size:clamp(1.8rem, 3vw, 2.4rem); margin-bottom:1rem;">Ready to Launch Your Floral &amp; Gifting Platform?</h2>
+            <p style="color:var(--text-muted); font-size:1.02rem; line-height:1.7; margin-bottom:1.75rem;">Request a live demo of Modern Flowers™ and see how quickly we can brand and deploy it for your flower business.</p>
+            <div class="mf-cta-row" style="margin-bottom:1.75rem;">
+              <a href="https://wa.me/919003610835?text=Hello%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20Modern%20Flowers" target="_blank" rel="noopener noreferrer" class="btn-rose"><i class="fa-brands fa-whatsapp"></i> Request a Live Demo</a>
+              <a href="index.html#contact" class="btn btn-secondary">Discuss Your Project</a>
+            </div>
+            <div style="font-size:0.92rem; color:var(--text-bright); line-height:1.8;">
+              <div><i class="fa-solid fa-envelope" style="color:var(--brand-cyan); width:20px;"></i> <a href="mailto:weeinfo2@gmail.com" style="color:var(--brand-cyan);">weeinfo2@gmail.com</a></div>
+              <div><i class="fa-solid fa-phone" style="color:var(--mf-rose-bright); width:20px;"></i> <a href="tel:+919003610835" style="color:#FFF;">+91 90036 10835</a> / <a href="tel:+918015581405" style="color:#FFF;">+91 80155 81405</a></div>
+            </div>
+          </div>
+
+          <form id="mfLeadForm" class="mf-lead-form">
+            <h3 style="margin-bottom:0.35rem;">Request a Modern Flowers™ Demo</h3>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1.25rem;">Share your requirements and our team will schedule a walkthrough.</p>
+            <div class="mf-form-row">
+              <div class="mf-form-group"><label for="mfName">Your Name *</label><input type="text" id="mfName" class="form-input" placeholder="Full name" required></div>
+              <div class="mf-form-group"><label for="mfPhone">Phone / WhatsApp *</label><input type="tel" id="mfPhone" class="form-input" placeholder="+91 98765 43210" required></div>
+            </div>
+            <div class="mf-form-row">
+              <div class="mf-form-group"><label for="mfEmail">Email Address *</label><input type="email" id="mfEmail" class="form-input" placeholder="you@company.com" required></div>
+              <div class="mf-form-group">
+                <label for="mfModel">Solution Interest</label>
+                <select id="mfModel" class="form-input">
+                  <option value="Modern Flowers – Ready-to-Deploy Storefront">Ready-to-Deploy Storefront</option>
+                  <option value="Modern Flowers – White-Label Multi-Flavor">White-Label Multi-Flavor</option>
+                  <option value="Modern Flowers – Custom Florist App">Custom Florist App</option>
+                </select>
+              </div>
+            </div>
+            <div class="mf-form-group"><label for="mfMessage">Project Details</label><textarea id="mfMessage" class="form-input" rows="3" placeholder="Tell us about your flower shop, city, or catalog..."></textarea></div>
+            <button type="submit" id="mfSubmitBtn" class="btn-rose" style="width:100%; justify-content:center;"><i class="fa-solid fa-paper-plane"></i> Request a Live Demo</button>
+            <div id="mfFormFeedback" style="display:none; margin-top:0.85rem; padding:0.75rem; border-radius:8px; font-size:0.88rem; text-align:center;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="padding:2.5rem 0;">
+    <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; font-size:0.88rem; color:var(--text-muted);">
+      <p>&copy; 2026 Wee Info Tech (weeinfo.in). All rights reserved.</p>
+      <div style="display:flex; gap:1.5rem;">
+        <a href="index.html">Home</a>
+        <a href="turfmate.html">TurfMate™</a>
+        <a href="ominigo.html">Ominigo™</a>
+        <a href="motobazaar.html">MotoBazaar™</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.mf-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.mf-tab-btn').forEach(b => b.classList.remove('active'));
+          document.querySelectorAll('.mf-showcase-panel').forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          const el = document.getElementById(btn.dataset.showcase);
+          if (el) el.classList.add('active');
+        });
+      });
+
+      document.querySelectorAll('.mf-faq-trigger').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.mf-faq-item');
+          const isOpen = item.classList.contains('open');
+          document.querySelectorAll('.mf-faq-item').forEach(i => i.classList.remove('open'));
+          if (!isOpen) item.classList.add('open');
+        });
+      });
+
+      const ctx = document.getElementById('flowersMarketChart');
+      if (ctx && typeof Chart !== 'undefined') {
+        new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: ['FY26', 'FY27', 'FY28', 'FY29', 'FY30', 'FY31'],
+            datasets: [{
+              label: 'Floriculture & Gifting Market (INR ₹000 Cr)',
+              data: [31.5, 36.8, 43.2, 50.9, 59.8, 70.4],
+              backgroundColor: 'rgba(236, 72, 153, 0.72)',
+              borderColor: '#F472B6',
+              borderWidth: 1,
+              borderRadius: 8
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { labels: { color: '#CBD5E1' } } },
+            scales: {
+              x: { ticks: { color: '#CBD5E1' }, grid: { color: 'rgba(255,255,255,0.06)' } },
+              y: { beginAtZero: true, ticks: { color: '#94A3B8' }, grid: { color: 'rgba(255,255,255,0.06)' } }
+            }
+          }
+        });
+      }
+
+      const form = document.getElementById('mfLeadForm');
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const btn = document.getElementById('mfSubmitBtn');
+          const fb = document.getElementById('mfFormFeedback');
+          const payload = {
+            name: document.getElementById('mfName').value.trim(),
+            email: document.getElementById('mfEmail').value.trim(),
+            phone: document.getElementById('mfPhone').value.trim(),
+            service: document.getElementById('mfModel').value,
+            message: document.getElementById('mfMessage').value.trim() || 'Modern Flowers demo enquiry'
+          };
+          btn.disabled = true;
+          btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Submitting...';
+          let endpoint = '/api/leads';
+          if (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io')) {
+            endpoint = 'https://website-dup1.onrender.com/api/leads';
+          }
+          try {
+            const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+            const data = await res.json();
+            if (data.success) {
+              fb.style.display = 'block';
+              fb.style.background = 'rgba(16,185,129,0.16)';
+              fb.style.border = '1px solid #10B981';
+              fb.style.color = '#FFF';
+              fb.innerHTML = `<strong>Thank you, ${payload.name}!</strong> Your Modern Flowers™ demo request has been received.`;
+              form.reset();
+            } else throw new Error(data.error || 'Error');
+          } catch (err) {
+            fb.style.display = 'block';
+            fb.style.background = 'rgba(239,68,68,0.16)';
+            fb.style.border = '1px solid #EF4444';
+            fb.style.color = '#FCA5A5';
+            fb.textContent = 'Could not submit right now. Please try WhatsApp or call +91 90036 10835.';
+          } finally {
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Request a Live Demo';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -18,6 +18,21 @@
 
 ## 2. Core Turnkey Platforms
 
+### 0. Ominigo™ – AI Logistics, Customs Clearance & Fleet ERP Suite
+- **Category:** Freight Forwarding, Customs Clearance, Fleet Dispatch & Enterprise Logistics ERP
+- **Key Modules:** Shipping & customs clearance bookings, AI/RAG document & WhatsApp/email booking extraction, real-time SignalR + Redis GIS fleet dispatch & Proof of Delivery (POD), multi-currency VAT invoicing & Zoho Books sync, purchase bills/payables, general ledger, HR/payroll, attendance capture, dynamic forms, and multi-branch RBAC governance.
+- **Tech Stack:** .NET 8.0 (`OminigoCoreMobAPI`), Flutter (Web & Mobile), SignalR + Redis, SQL Server (EF Core 8), Elasticsearch, gRPC, Docker & Kubernetes.
+
+### 0b. Modern Flowers™ – Florist E-Commerce & Custom Garland Platform
+- **Category:** Floral Commerce, Wedding Garlands & Gifting SaaS
+- **Key Modules:** Multi-flavor Flutter Android/iOS/Web app, React + Vite web storefront, interactive Custom Garland Designer (wedding, pooja, bridal jasmine, lotus, rose), scheduled delivery slots, wishlists, order tracking, and Florist Vendor Dashboard.
+- **Tech Stack:** Flutter, React, Vite, JSON Multi-Flavor White-Label Config.
+
+### 0c. MotoBazaar™ – Pre-Owned Bike Showroom & Live Showcase Platform
+- **Category:** Pre-Owned Two-Wheeler Dealership & Live Video Commerce
+- **Key Modules:** Verified pre-owned two-wheeler catalog, live host video showcases & 24/7 replays, optional modular monthly Group Savings Schemes with winner celebrations, customer profiles, and BrandConfig white-label theming.
+- **Tech Stack:** Flutter (Mobile & Web), Riverpod, Lottie Animations, BrandConfig.
+
 ### 1. MotoSaaS™ – Two-Wheeler Dealership & 3D Showroom Platform
 - **Category:** Automotive SaaS & Dealership ERP
 - **Key Modules:** 3D GLB vehicle visualizer (Draco compression, 360° orbital presets), dynamic on-road quotation engine (RTO, state taxes, insurance, EMI), sales CRM pipeline with test-ride license verification, digital workshop job cards (`JC-...`), chassis inventory allocation, cashier billing.

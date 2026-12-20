@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) & Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQETMDN8E5"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P9V5XCDT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PQETMDN8E5');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotoBazaar™ – Pre-Owned Bike Showroom, Live Showcase &amp; Group Scheme App | Wee Info Tech</title>
+  <meta name="description" content="MotoBazaar™ is a turnkey pre-owned two-wheeler showroom mobile and web platform featuring verified used-bike inventory, live video showcases & replays, monthly group savings schemes, and white-label multi-brand configuration.">
+  <meta name="keywords" content="MotoBazaar, pre-owned bike showroom app, used bike dealership software, two-wheeler live showcase app, bike showroom group scheme app, white-label used bike marketplace, Wee Info Tech">
+  <meta name="author" content="Wee Info Tech">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://weeinfo.in/motobazaar.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://weeinfo.in/motobazaar.html">
+  <meta property="og:site_name" content="Wee Info Tech">
+  <meta property="og:title" content="MotoBazaar™ – Pre-Owned Bike Showroom &amp; Live Showcase Platform">
+  <meta property="og:description" content="Launch a branded pre-owned two-wheeler showroom app with verified bike listings, live video showcases & replays, group savings schemes, and instant booking.">
+  <meta property="og:image" content="https://weeinfo.in/assets/motobazaar_showroom.jpg">
+  <meta property="og:image:alt" content="MotoBazaar Pre-Owned Bike Showroom Platform by Wee Info Tech">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MotoBazaar™ – Pre-Owned Bike Showroom Software | Wee Info Tech">
+  <meta name="twitter:description" content="Digitize your pre-owned two-wheeler showroom with Flutter mobile & web apps, live showcases, and group schemes.">
+  <meta name="twitter:image" content="https://weeinfo.in/assets/motobazaar_showroom.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon-180.png">
+  <meta name="theme-color" content="#080821">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "MotoBazaar™ – Pre-Owned Bike Showroom & Live Showcase Platform",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android, iOS, Web",
+        "url": "https://weeinfo.in/motobazaar.html",
+        "image": "https://weeinfo.in/assets/motobazaar_showroom.jpg",
+        "description": "Turnkey pre-owned two-wheeler showroom platform with verified used-bike inventory, live video showcases and replays, monthly group savings schemes, and white-label brand configuration.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Wee Info Tech",
+          "url": "https://weeinfo.in/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://weeinfo.in/" },
+          { "@type": "ListItem", "position": 2, "name": "Turnkey Platforms", "item": "https://weeinfo.in/#solutions" },
+          { "@type": "ListItem", "position": 3, "name": "MotoBazaar™", "item": "https://weeinfo.in/motobazaar.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --mb-red: #EF4444;
+      --mb-red-bright: #F87171;
+      --mb-red-bg: rgba(239, 68, 68, 0.12);
+      --mb-amber: #F59E0B;
+    }
+    .mb-hero {
+      padding: 8.5rem 0 4.5rem;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 70% 50% at 50% 0%, rgba(239, 68, 68, 0.16), transparent 70%),
+        radial-gradient(ellipse 50% 40% at 85% 25%, rgba(245, 158, 11, 0.12), transparent 65%);
+    }
+    .mb-breadcrumb { display:inline-flex; align-items:center; gap:0.5rem; font-size:0.85rem; color:var(--text-muted); margin-bottom:1.5rem; }
+    .mb-breadcrumb a:hover { color:var(--mb-red-bright); }
+    .mb-hero-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:3rem; align-items:center; }
+    .mb-badge { display:inline-flex; align-items:center; gap:0.5rem; padding:0.4rem 1rem; border-radius:999px; background:var(--mb-red-bg); border:1px solid rgba(248,113,113,0.35); color:var(--mb-red-bright); font-size:0.82rem; font-weight:700; letter-spacing:0.4px; text-transform:uppercase; margin-bottom:1.25rem; }
+    .mb-hero h1 { font-size:clamp(2.2rem, 4vw, 3.3rem); font-weight:900; line-height:1.12; margin-bottom:1rem; letter-spacing:-0.02em; }
+    .mb-hero-sub { font-size:1.18rem; font-weight:600; color:var(--mb-red-bright); line-height:1.45; margin-bottom:1rem; }
+    .mb-hero-desc { font-size:1.02rem; color:var(--text-muted); line-height:1.7; margin-bottom:1.75rem; max-width:600px; }
+    .mb-cta-row { display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:2rem; }
+    .btn-crimson { background:linear-gradient(135deg, #EF4444 0%, #DC2626 100%); color:#FFF; padding:0.85rem 1.7rem; border-radius:10px; font-weight:700; font-size:0.95rem; display:inline-flex; align-items:center; gap:0.6rem; box-shadow:0 10px 30px rgba(239,68,68,0.28); transition:var(--transition); }
+    .btn-crimson:hover { transform:translateY(-2px); box-shadow:0 14px 36px rgba(239,68,68,0.42); color:#FFF; }
+    .mb-feature-pills { display:flex; flex-wrap:wrap; gap:0.65rem; }
+    .mb-pill { display:inline-flex; align-items:center; gap:0.45rem; padding:0.45rem 0.9rem; background:rgba(255,255,255,0.04); border:1px solid var(--border-subtle); border-radius:999px; font-size:0.82rem; color:var(--text-bright); font-weight:500; }
+    .mb-pill i { color:var(--mb-red-bright); }
+
+    .mb-hero-visual { background:linear-gradient(145deg, rgba(239,68,68,0.1), rgba(18,22,51,0.94)); border:1px solid rgba(248,113,113,0.28); border-radius:22px; padding:1.5rem; box-shadow:0 28px 65px rgba(0,0,0,0.45); }
+    .mb-visual-top { display:flex; align-items:center; justify-content:space-between; padding-bottom:1rem; margin-bottom:1.1rem; border-bottom:1px solid var(--border-subtle); }
+    .mb-status-live { display:inline-flex; align-items:center; gap:0.4rem; font-size:0.75rem; font-weight:700; color:var(--mb-red-bright); background:var(--mb-red-bg); padding:0.3rem 0.7rem; border-radius:999px; }
+    .mb-status-live::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--mb-red); }
+    .mb-banner-thumb { width:100%; height:175px; object-fit:cover; border-radius:14px; border:1px solid rgba(255,255,255,0.1); margin-bottom:1rem; }
+    .mb-mini-grid { display:grid; grid-template-columns:1fr 1fr; gap:0.85rem; }
+    .mb-mini-card { background:rgba(8,8,33,0.85); border:1px solid var(--border-subtle); border-radius:12px; padding:0.9rem; font-size:0.8rem; }
+
+    .mb-section { padding:4.5rem 0; border-top:1px solid rgba(255,255,255,0.05); }
+    .mb-section-alt { background:rgba(15,16,43,0.55); }
+    .mb-section-head { max-width:780px; margin:0 auto 3rem; text-align:center; }
+    .mb-section-tag { display:inline-block; font-size:0.78rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--mb-red-bright); margin-bottom:0.65rem; }
+    .mb-section-head h2 { font-size:clamp(1.75rem, 3vw, 2.45rem); font-weight:800; margin-bottom:0.85rem; }
+    .mb-section-head p { color:var(--text-muted); font-size:1.02rem; }
+
+    .mb-grid-2 { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.5rem; }
+    .mb-grid-3 { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.5rem; }
+    .mb-grid-4 { display:grid; grid-template-columns:repeat(4, 1fr); gap:1.25rem; }
+    .mb-card { background:var(--grad-dark-card); border:1px solid var(--border-subtle); border-radius:16px; padding:1.75rem; transition:var(--transition); display:flex; flex-direction:column; }
+    .mb-card:hover { border-color:rgba(248,113,113,0.45); transform:translateY(-4px); }
+    .mb-icon { width:48px; height:48px; border-radius:12px; background:var(--mb-red-bg); border:1px solid rgba(248,113,113,0.3); color:var(--mb-red-bright); display:flex; align-items:center; justify-content:center; font-size:1.25rem; margin-bottom:1.1rem; }
+    .mb-icon.cyan { background:rgba(12,195,228,0.12); border-color:rgba(12,195,228,0.3); color:var(--brand-cyan); }
+    .mb-icon.amber { background:rgba(245,158,11,0.12); border-color:rgba(245,158,11,0.3); color:#FBBF24; }
+    .mb-card h3 { font-size:1.2rem; margin-bottom:0.65rem; }
+    .mb-card p { color:var(--text-muted); font-size:0.94rem; line-height:1.65; }
+
+    .mb-tabs { display:flex; justify-content:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:2rem; }
+    .mb-tab-btn { padding:0.7rem 1.35rem; border-radius:999px; border:1px solid var(--border-subtle); background:rgba(255,255,255,0.03); color:var(--text-muted); font-weight:600; font-size:0.9rem; transition:var(--transition); }
+    .mb-tab-btn.active, .mb-tab-btn:hover { background:var(--mb-red-bg); border-color:var(--mb-red); color:#FFF; }
+    .mb-showcase-panel { display:none; }
+    .mb-showcase-panel.active { display:block; }
+    .mb-screen-strip { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:1rem; margin-top:1.25rem; }
+    .mb-screen-frame { background:#080A1F; border:1px solid rgba(255,255,255,0.1); border-radius:14px; padding:1.25rem; text-align:center; }
+    .mb-screen-badge { display:inline-block; font-size:0.72rem; font-family:var(--font-mono); color:var(--mb-red-bright); background:var(--mb-red-bg); padding:0.25rem 0.6rem; border-radius:6px; margin-bottom:0.85rem; }
+    .mb-screen-icon { font-size:2rem; color:var(--mb-red-bright); margin-bottom:0.75rem; }
+
+    .mb-chart-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:1.5rem; align-items:stretch; margin-bottom:2rem; }
+    .mb-chart-card { background:var(--grad-dark-card); border:1px solid var(--border-subtle); border-radius:16px; padding:1.75rem; }
+    .mb-chart-wrap { position:relative; height:310px; margin:1rem 0; }
+    .mb-source-note { font-size:0.78rem; color:var(--text-dim); border-top:1px solid var(--border-subtle); padding-top:0.75rem; line-height:1.5; }
+
+    .mb-list { list-style:none; margin:1rem 0 1.25rem; padding:0; }
+    .mb-list li { display:flex; align-items:flex-start; gap:0.6rem; font-size:0.9rem; color:var(--text-bright); margin-bottom:0.55rem; }
+    .mb-list li i { color:var(--mb-red-bright); margin-top:0.25rem; font-size:0.85rem; }
+    .mb-scope-tags { display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:1.5rem; }
+    .mb-scope-tags span { font-size:0.76rem; padding:0.3rem 0.65rem; border-radius:6px; background:rgba(255,255,255,0.05); border:1px solid var(--border-subtle); color:var(--text-muted); }
+
+    .mb-challenge-row { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+    .mb-challenge-card { border-radius:16px; padding:1.75rem; }
+    .mb-challenge-card.before { background:rgba(239,68,68,0.06); border:1px solid rgba(239,68,68,0.25); }
+    .mb-challenge-card.after { background:rgba(16,185,129,0.07); border:1px solid rgba(16,185,129,0.3); }
+
+    .mb-step { display:flex; gap:1rem; padding:1rem; background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); border-radius:12px; margin-bottom:0.85rem; }
+    .mb-step-num { width:34px; height:34px; border-radius:50%; background:var(--mb-red-bg); border:1px solid var(--mb-red); color:var(--mb-red-bright); font-family:var(--font-mono); font-weight:700; font-size:0.85rem; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+
+    .mb-tech-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:1.25rem; }
+    .mb-tech-card { background:var(--grad-dark-card); border:1px solid var(--border-subtle); border-radius:14px; padding:1.4rem; text-align:center; }
+    .mb-tech-card i { font-size:1.85rem; color:var(--mb-red-bright); margin-bottom:0.75rem; }
+
+    .mb-faq-list { max-width:880px; margin:0 auto; display:flex; flex-direction:column; gap:0.85rem; }
+    .mb-faq-item { background:var(--grad-dark-card); border:1px solid var(--border-subtle); border-radius:14px; overflow:hidden; }
+    .mb-faq-trigger { width:100%; padding:1.2rem 1.5rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; text-align:left; color:#FFF; }
+    .mb-faq-trigger h3 { font-size:1.03rem; font-weight:600; margin:0; }
+    .mb-faq-trigger i { color:var(--mb-red-bright); transition:transform 0.25s ease; }
+    .mb-faq-item.open .mb-faq-trigger i { transform:rotate(180deg); }
+    .mb-faq-body { max-height:0; overflow:hidden; transition:max-height 0.3s ease; padding:0 1.5rem; color:var(--text-muted); font-size:0.95rem; line-height:1.7; }
+    .mb-faq-item.open .mb-faq-body { max-height:300px; padding:0 1.5rem 1.25rem; }
+
+    .mb-final-cta { background:linear-gradient(135deg, rgba(239,68,68,0.14), rgba(245,158,11,0.1), rgba(18,22,51,0.95)); border:1px solid rgba(248,113,113,0.35); border-radius:22px; padding:3rem; display:grid; grid-template-columns:1.05fr 0.95fr; gap:2.5rem; align-items:center; }
+    .mb-lead-form { background:rgba(8,8,33,0.82); border:1px solid var(--border-subtle); border-radius:16px; padding:1.75rem; }
+    .mb-form-row { display:grid; grid-template-columns:1fr 1fr; gap:0.85rem; }
+    .mb-form-group { margin-bottom:0.9rem; }
+    .mb-form-group label { display:block; font-size:0.82rem; color:var(--text-muted); margin-bottom:0.35rem; font-weight:600; }
+
+    @media (max-width:960px) { .mb-hero-grid, .mb-chart-grid, .mb-grid-3, .mb-grid-4, .mb-final-cta, .mb-challenge-row, .mb-grid-2 { grid-template-columns:1fr; } }
+    @media (max-width:640px) { .mb-hero { padding-top:6.5rem; } .mb-mini-grid, .mb-form-row { grid-template-columns:1fr; } .mb-final-cta { padding:1.75rem; } }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9V5XCDT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled">
+    <div class="container nav-wrap">
+      <a href="index.html" class="nav-brand" aria-label="Wee Info Tech Homepage">
+        <img src="assets/logo/wee-info-tech-mark-reversed.svg" alt="Wee Info Tech Logo" width="72" height="44">
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">WEE<span>INFO</span></span>
+          <span class="nav-brand-tagline">Digital Transformation</span>
+        </div>
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#solutions" class="nav-link">Solutions</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#faq" class="nav-link">FAQs</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://wa.me/919003610835?text=Hello%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20MotoBazaar" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="#demo-enquiry" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-paper-plane"></i> Request Demo
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 01 – HERO -->
+    <section class="mb-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="mb-breadcrumb">
+          <a href="index.html">Home</a><span>/</span>
+          <a href="index.html#solutions">Turnkey Platforms</a><span>/</span>
+          <span style="color:#FFF;">MotoBazaar™</span>
+        </nav>
+
+        <div class="mb-hero-grid">
+          <div>
+            <span class="mb-badge"><i class="fa-solid fa-motorcycle"></i> Pre-Owned Two-Wheeler SaaS</span>
+            <h1>MotoBazaar™ – Pre-Owned Bike Showroom &amp; Live Showcase App</h1>
+            <p class="mb-hero-sub">
+              A Complete Pre-Owned Two-Wheeler Showroom, Live Video Walkaround &amp; Group Savings Scheme Platform.
+            </p>
+            <p class="mb-hero-desc">
+              Digitize your pre-owned bike dealership with a Flutter mobile &amp; web customer app featuring inspected used-bike listings, live host video showcases &amp; replays, monthly group savings schemes, and white-label brand configuration.
+            </p>
+            <div class="mb-cta-row">
+              <a href="#demo-enquiry" class="btn-crimson"><i class="fa-solid fa-play-circle"></i> Request a Live Demo</a>
+              <a href="#features" class="btn btn-secondary">Explore Features <i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+            <div class="mb-feature-pills">
+              <span class="mb-pill"><i class="fa-solid fa-motorcycle"></i> Verified Used-Bike Catalog</span>
+              <span class="mb-pill"><i class="fa-solid fa-video"></i> Live Showcases &amp; Replays</span>
+              <span class="mb-pill"><i class="fa-solid fa-users"></i> Monthly Group Schemes</span>
+              <span class="mb-pill"><i class="fa-solid fa-palette"></i> White-Label Brand Config</span>
+            </div>
+          </div>
+
+          <div class="mb-hero-visual">
+            <div class="mb-visual-top">
+              <div>
+                <div style="font-family:'Outfit',sans-serif; font-weight:800; color:#FFF; font-size:1.05rem;"><i class="fa-solid fa-motorcycle" style="color:var(--mb-red-bright);"></i> MotoBazaar™ Showroom App</div>
+                <div style="font-size:0.78rem; color:var(--text-muted);">Flutter Mobile &amp; Web • Riverpod + Lottie</div>
+              </div>
+              <span class="mb-status-live">LIVE Showcase</span>
+            </div>
+            <img src="assets/motobazaar_showroom.jpg" alt="MotoBazaar Pre-Owned Bike Showroom Hero" class="mb-banner-thumb">
+            <div class="mb-mini-grid">
+              <div class="mb-mini-card">
+                <strong style="color:var(--mb-red-bright); display:block; margin-bottom:0.25rem;"><i class="fa-solid fa-tv"></i> Live Host &amp; Replays</strong>
+                <span style="color:var(--text-muted);">Showcase freshly inspected bikes live with instant buyer enquiries.</span>
+              </div>
+              <div class="mb-mini-card">
+                <strong style="color:#FBBF24; display:block; margin-bottom:0.25rem;"><i class="fa-solid fa-trophy"></i> Group Savings Schemes</strong>
+                <span style="color:var(--text-muted);">Modular group tabs, monthly instalments &amp; transparent winner draws.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 – PRODUCT INTRODUCTION -->
+    <section class="mb-section mb-section-alt">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Product Overview</span>
+          <h2>An All-in-One Pre-Owned Bike Showroom &amp; Community Platform</h2>
+          <p>
+            MotoBazaar™ transforms traditional pre-owned two-wheeler showrooms into high-trust digital marketplaces — uniting verified bike listings, live video walkarounds, optional group savings schemes, and customer profile management in one Flutter app.
+          </p>
+        </div>
+        <div class="mb-grid-2">
+          <div class="mb-card">
+            <div class="mb-icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <h3>Verified Used-Bike Discovery</h3>
+            <p>Showcase inspection grades, year, mileage, ownership history, pricing, and instant booking or test-ride enquiry options across Android, iOS, and Web.</p>
+          </div>
+          <div class="mb-card">
+            <div class="mb-icon amber"><i class="fa-solid fa-video"></i></div>
+            <h3>Live Showcases &amp; Group Schemes</h3>
+            <p>Engage buyers with live showroom broadcasts, on-demand video replays, and optional toggleable monthly group schemes with winner celebrations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 – PRODUCT SHOWCASE -->
+    <section class="mb-section" id="showcase">
+      <div class="container">
+        <div class="mf-section-head mb-section-head">
+          <span class="mb-section-tag">Interactive Walkthrough</span>
+          <h2>Explore the MotoBazaar Showroom, Live TV &amp; Groups Experience</h2>
+          <p>See how buyers discover bikes, watch live showroom walkarounds, and participate in group schemes.</p>
+        </div>
+
+        <div class="mb-tabs" role="tablist">
+          <button class="mb-tab-btn active" data-showcase="mb-catalog" type="button"><i class="fa-solid fa-motorcycle"></i> Used Bikes Showroom</button>
+          <button class="mb-tab-btn" data-showcase="mb-live" type="button"><i class="fa-solid fa-video"></i> Live Showcases &amp; Replays</button>
+          <button class="mb-tab-btn" data-showcase="mb-groups" type="button"><i class="fa-solid fa-users"></i> Group Schemes &amp; Branding</button>
+        </div>
+
+        <div id="mb-catalog" class="mb-showcase-panel active">
+          <div class="mb-card">
+            <h3>Pre-Owned Two-Wheeler Showroom</h3>
+            <p>Clean, high-trust customer journey for browsing verified pre-owned motorcycles and scooters.</p>
+            <div class="mb-screen-strip">
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Screen 01</span><div class="mb-screen-icon"><i class="fa-solid fa-house"></i></div><strong style="color:#FFF; display:block;">Showroom Home</strong><span style="font-size:0.82rem; color:var(--text-muted);">Featured banners, trending models &amp; quick filters</span></div>
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Screen 02</span><div class="mb-screen-icon"><i class="fa-solid fa-motorcycle"></i></div><strong style="color:#FFF; display:block;">Used Bikes Listing</strong><span style="font-size:0.82rem; color:var(--text-muted);">Filter by brand, budget, km driven &amp; model year</span></div>
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Screen 03</span><div class="mb-screen-icon"><i class="fa-solid fa-shield-halved"></i></div><strong style="color:#FFF; display:block;">Inspection &amp; Details</strong><span style="font-size:0.82rem; color:var(--text-muted);">Full specs, condition checklist &amp; instant enquiry</span></div>
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Screen 04</span><div class="mb-screen-icon"><i class="fa-solid fa-user-check"></i></div><strong style="color:#FFF; display:block;">Customer Profile</strong><span style="font-size:0.82rem; color:var(--text-muted);">Saved bikes, booking status &amp; payment history</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mb-live" class="mb-showcase-panel">
+          <div class="mb-card">
+            <h3>Live Showroom Broadcasts &amp; Replays</h3>
+            <p>Build buyer confidence by demonstrating engine sound, body condition, and offers live on video.</p>
+            <div class="mb-screen-strip">
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Feature 01</span><div class="mb-screen-icon"><i class="fa-solid fa-tower-broadcast"></i></div><strong style="color:#FFF; display:block;">Live Pulse Indicator</strong><span style="font-size:0.82rem; color:var(--text-muted);">Animated Lottie live status drawing buyers into broadcasts</span></div>
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Feature 02</span><div class="mb-screen-icon"><i class="fa-solid fa-film"></i></div><strong style="color:#FFF; display:block;">Replay Library</strong><span style="font-size:0.82rem; color:var(--text-muted);">Recorded walkarounds &amp; dealer Q&amp;A available 24/7</span></div>
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Feature 03</span><div class="mb-screen-icon"><i class="fa-solid fa-bolt"></i></div><strong style="color:#FFF; display:block;">Instant Booking</strong><span style="font-size:0.82rem; color:var(--text-muted);">Convert live viewers directly into showroom bookings</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mb-groups" class="mb-showcase-panel">
+          <div class="mb-card">
+            <h3>Group Savings Schemes &amp; White-Label Config</h3>
+            <p>Toggle group savings tabs per brand and launch multiple dealer apps from one Riverpod codebase.</p>
+            <div class="mb-screen-strip">
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Module 01</span><div class="mb-screen-icon"><i class="fa-solid fa-people-group"></i></div><strong style="color:#FFF; display:block;">Group Schemes Tab</strong><span style="font-size:0.82rem; color:var(--text-muted);">Organize monthly buyer groups &amp; instalment tracking</span></div>
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Module 02</span><div class="mb-screen-icon"><i class="fa-solid fa-trophy"></i></div><strong style="color:#FFF; display:block;">Winner Celebrations</strong><span style="font-size:0.82rem; color:var(--text-muted);">Animated Lottie trophy &amp; payment success confirmations</span></div>
+              <div class="mb-screen-frame"><span class="mb-screen-badge">Module 03</span><div class="mb-screen-icon"><i class="fa-solid fa-sliders"></i></div><strong style="color:#FFF; display:block;">BrandConfig Engine</strong><span style="font-size:0.82rem; color:var(--text-muted);">Toggle modules &amp; rebrand for any dealer in hours</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top:2.25rem;">
+          <a href="#demo-enquiry" class="btn-crimson"><i class="fa-solid fa-desktop"></i> Request a Live Product Demo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 – INDUSTRY OPPORTUNITY -->
+    <section class="mb-section mb-section-alt">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Market Opportunity</span>
+          <h2>Explore the Booming Pre-Owned Two-Wheeler Market in India</h2>
+          <p>Organized used-bike showrooms are rapidly outgrowing unorganized classifieds through verified inventory and video transparency.</p>
+        </div>
+        <div class="mb-chart-grid">
+          <div class="mb-chart-card">
+            <h3 style="margin-bottom:0.35rem;">Indian Pre-Owned Two-Wheeler Market – Projection</h3>
+            <p style="font-size:0.85rem; color:var(--text-muted);">Estimated Annual Volume (Million Units – Illustrative)</p>
+            <div class="mb-chart-wrap"><canvas id="bikesMarketChart"></canvas></div>
+            <p class="mb-source-note"><strong>Note:</strong> Illustrative market growth curve reflecting rapid digitization of pre-owned two-wheeler retail across Tier 1, Tier 2, and Tier 3 cities in India.</p>
+          </div>
+          <div class="mb-card" style="justify-content:space-between;">
+            <div>
+              <div class="mb-icon amber"><i class="fa-solid fa-store"></i></div>
+              <h3>Multi-Dealer White-Label Ready</h3>
+              <div style="font-family:'Outfit',sans-serif; font-size:2.1rem; font-weight:800; color:var(--mb-red-bright); margin:0.75rem 0;">Toggleable</div>
+              <p>Built with a modular `BrandConfig` architecture so individual dealers can enable or disable Group Schemes, Live Replays, and custom brand themes effortlessly.</p>
+            </div>
+            <a href="#demo-enquiry" class="btn btn-primary" style="width:100%; justify-content:center; margin-top:1.25rem;">Digitize Your Showroom</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05 – BUSINESS SOLUTIONS -->
+    <section class="mb-section" id="solutions">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Deployment Models</span>
+          <h2>Pre-Owned Bike Platform Solutions for Different Business Goals</h2>
+        </div>
+        <div class="mb-grid-3">
+          <article class="mb-card">
+            <div class="mb-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Ready-to-Deploy Dealer App</h3>
+            <p>Launch your own showroom app with verified stock listings, live video showcases, and instant WhatsApp/app enquiries.</p>
+            <ul class="mb-list">
+              <li><i class="fa-solid fa-check"></i> Multi-brand used-bike showrooms</li>
+              <li><i class="fa-solid fa-check"></i> Pre-owned bike consultants &amp; brokers</li>
+              <li><i class="fa-solid fa-check"></i> Regional two-wheeler chains</li>
+            </ul>
+            <div class="mb-scope-tags"><span>Flutter App &amp; Web</span><span>Used Bike Catalog</span><span>Live Replays</span><span>Profile Portal</span></div>
+            <a href="#demo-enquiry" class="btn-crimson" style="margin-top:auto; justify-content:center;">Request Platform Demo</a>
+          </article>
+          <article class="mb-card" style="border-color:rgba(248,113,113,0.4);">
+            <div class="mb-icon amber"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>White-Label Multi-Dealer Marketplace</h3>
+            <p>Launch a regional pre-owned bike marketplace or multi-branch dealer brand with configurable group schemes.</p>
+            <ul class="mb-list">
+              <li><i class="fa-solid fa-check"></i> Automotive marketplace startups</li>
+              <li><i class="fa-solid fa-check"></i> Dealer networks &amp; finance consultancies</li>
+              <li><i class="fa-solid fa-check"></i> Franchised used-vehicle brands</li>
+            </ul>
+            <div class="mb-scope-tags"><span>BrandConfig Engine</span><span>Group Schemes</span><span>Custom Themes</span><span>Admin Backend</span></div>
+            <a href="#demo-enquiry" class="btn btn-primary" style="margin-top:auto; justify-content:center;">Discuss White-Label Options</a>
+          </article>
+          <article class="mb-card">
+            <div class="mb-icon cyan"><i class="fa-solid fa-code"></i></div>
+            <h3>Custom Auto Retail Engineering</h3>
+            <p>Add EMI calculators, RTO transfer tracking, AI bike valuation, live bidding auctions, and CRM integrations.</p>
+            <ul class="mb-list">
+              <li><i class="fa-solid fa-check"></i> NBFC &amp; bike financing partners</li>
+              <li><i class="fa-solid fa-check"></i> Auction houses &amp; repossessed vehicle yards</li>
+              <li><i class="fa-solid fa-check"></i> Enterprise dealership groups</li>
+            </ul>
+            <div class="mb-scope-tags"><span>EMI &amp; Loan APIs</span><span>Live Auctions</span><span>RTO Tracking</span><span>CRM Sync</span></div>
+            <a href="#demo-enquiry" class="btn btn-secondary" style="margin-top:auto; justify-content:center;">Discuss Custom Development</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 – BUSINESS CHALLENGES -->
+    <section class="mb-section mb-section-alt">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Operational Clarity</span>
+          <h2>Simplify Pre-Owned Bike Sales, Live Demos &amp; Buyer Trust</h2>
+        </div>
+        <div class="mb-challenge-row">
+          <div class="mb-challenge-card before">
+            <h3 style="color:#FCA5A5; margin-bottom:1rem;"><i class="fa-solid fa-triangle-exclamation"></i> Traditional Showroom Selling</h3>
+            <ul class="mb-list" style="margin-bottom:0;">
+              <li><i class="fa-solid fa-xmark" style="color:#F87171;"></i> Buyers rely on blurry social posts without verified bike details</li>
+              <li><i class="fa-solid fa-xmark" style="color:#F87171;"></i> Out-of-town buyers hesitate without seeing live walkaround videos</li>
+              <li><i class="fa-solid fa-xmark" style="color:#F87171;"></i> Manual registers for monthly buyer savings groups &amp; draws</li>
+              <li><i class="fa-solid fa-xmark" style="color:#F87171;"></i> High dependency on third-party classifieds with paid lead fees</li>
+            </ul>
+          </div>
+          <div class="mb-challenge-card after">
+            <h3 style="color:#34D399; margin-bottom:1rem;"><i class="fa-solid fa-circle-check"></i> With MotoBazaar™</h3>
+            <ul class="mb-list" style="margin-bottom:0;">
+              <li><i class="fa-solid fa-check" style="color:#34D399;"></i> Own your branded showroom app with verified, structured bike listings</li>
+              <li><i class="fa-solid fa-check" style="color:#34D399;"></i> Live video showcases and 24/7 replays build instant buyer confidence</li>
+              <li><i class="fa-solid fa-check" style="color:#34D399;"></i> Transparent digital Group Schemes tab with winner highlights</li>
+              <li><i class="fa-solid fa-check" style="color:#34D399;"></i> Zero third-party lead commissions — direct customer relationships</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 – PLATFORM FEATURES -->
+    <section class="mb-section" id="features">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Core Capabilities</span>
+          <h2>Powerful Features of MotoBazaar Showroom Software</h2>
+        </div>
+        <div class="mb-grid-4">
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-motorcycle"></i></div><h3>Used Bikes Catalog</h3><p>Rich listings with photos, model year, km driven, ownership, and pricing.</p></div>
+          <div class="mb-card"><div class="mb-icon amber"><i class="fa-solid fa-video"></i></div><h3>Live Showcases &amp; Replays</h3><p>Host live showroom walkarounds and let buyers watch replays anytime.</p></div>
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-users"></i></div><h3>Group Savings Schemes</h3><p>Optional modular tab for monthly buyer groups, schedules, and winner draws.</p></div>
+          <div class="mb-card"><div class="mb-icon cyan"><i class="fa-solid fa-sliders"></i></div><h3>BrandConfig White-Label</h3><p>Switch brand name, logo, colors, and enabled modules without rewriting code.</p></div>
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h3>Lottie Micro-Animations</h3><p>Polished live pulse, loading, payment success, and winner trophy animations.</p></div>
+          <div class="mb-card"><div class="mb-icon cyan"><i class="fa-solid fa-magnifying-glass"></i></div><h3>Smart Discovery Filters</h3><p>Find bikes instantly by brand, price range, engine class, and availability.</p></div>
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-user"></i></div><h3>Buyer Account Portal</h3><p>Track saved bikes, enquiries, group memberships, and bookings in one profile.</p></div>
+          <div class="mb-card"><div class="mb-icon cyan"><i class="fa-solid fa-globe"></i></div><h3>Mobile + Web Ready</h3><p>Single Flutter + Riverpod codebase running on Android, iOS, and Web browsers.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08 – HOW IT WORKS -->
+    <section class="mb-section mb-section-alt" id="how-it-works">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">End-to-End Flow</span>
+          <h2>How the MotoBazaar Showroom Platform Works</h2>
+        </div>
+        <div class="mb-grid-2">
+          <div class="mb-card">
+            <h3 style="margin-bottom:1.25rem; color:var(--mb-red-bright);"><i class="fa-solid fa-user"></i> Buyer Journey</h3>
+            <div class="mb-step"><div class="mb-step-num">01</div><div><strong style="color:#FFF;">Discover Verified Stock</strong><p style="margin:0;">Browse inspected pre-owned bikes on Mobile or Web.</p></div></div>
+            <div class="mb-step"><div class="mb-step-num">02</div><div><strong style="color:#FFF;">Watch Live Walkaround</strong><p style="margin:0;">Join live host sessions or watch recorded bike replays.</p></div></div>
+            <div class="mb-step"><div class="mb-step-num">03</div><div><strong style="color:#FFF;">Join Group or Reserve</strong><p style="margin:0;">Book a bike directly or enroll in a monthly savings group.</p></div></div>
+            <div class="mb-step" style="margin-bottom:0;"><div class="mb-step-num">04</div><div><strong style="color:#FFF;">Complete Purchase</strong><p style="margin:0;">Confirm payment and track delivery from My Profile.</p></div></div>
+          </div>
+          <div class="mb-card">
+            <h3 style="margin-bottom:1.25rem; color:var(--brand-cyan);"><i class="fa-solid fa-store"></i> Showroom Owner Journey</h3>
+            <div class="mb-step"><div class="mb-step-num" style="border-color:var(--brand-cyan); color:var(--brand-cyan); background:rgba(12,195,228,0.12);">01</div><div><strong style="color:#FFF;">Configure Brand</strong><p style="margin:0;">Set showroom logo, colors, and toggle optional Group Schemes.</p></div></div>
+            <div class="mb-step"><div class="mb-step-num" style="border-color:var(--brand-cyan); color:var(--brand-cyan); background:rgba(12,195,228,0.12);">02</div><div><strong style="color:#FFF;">Publish Inventory</strong><p style="margin:0;">Upload inspected motorcycles with specs and showroom banners.</p></div></div>
+            <div class="mb-step"><div class="mb-step-num" style="border-color:var(--brand-cyan); color:var(--brand-cyan); background:rgba(12,195,228,0.12);">03</div><div><strong style="color:#FFF;">Go Live &amp; Engage</strong><p style="margin:0;">Broadcast new arrivals to boost buyer trust and reach.</p></div></div>
+            <div class="mb-step" style="margin-bottom:0;"><div class="mb-step-num" style="border-color:var(--brand-cyan); color:var(--brand-cyan); background:rgba(12,195,228,0.12);">04</div><div><strong style="color:#FFF;">Close Faster Sales</strong><p style="margin:0;">Convert app enquiries directly without classified ad fees.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 – BUSINESS BENEFITS -->
+    <section class="mb-section">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Business Value</span>
+          <h2>Accelerate Pre-Owned Two-Wheeler Sales</h2>
+        </div>
+        <div class="mb-grid-3">
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Higher Buyer Trust</h3><p>Live walkarounds and structured bike details remove hesitation.</p></div>
+          <div class="mb-card"><div class="mb-icon amber"><i class="fa-solid fa-bolt"></i></div><h3>Faster Inventory Turn</h3><p>Move newly arrived bikes quickly via live broadcasts and featured banners.</p></div>
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-wallet"></i></div><h3>Zero Lead Commissions</h3><p>Own your direct customer database instead of paying classified portals.</p></div>
+          <div class="mb-card"><div class="mb-icon cyan"><i class="fa-solid fa-users"></i></div><h3>Recurring Group Loyalty</h3><p>Optional monthly group schemes keep buyers engaged with your showroom.</p></div>
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-palette"></i></div><h3>Instant White-Labeling</h3><p>Launch new dealer brands cleanly using `BrandConfig` architecture.</p></div>
+          <div class="mb-card"><div class="mb-icon cyan"><i class="fa-solid fa-mobile-screen"></i></div><h3>Mobile &amp; Web Reach</h3><p>Serve walk-in, local, and outstation buyers from one unified app.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10 – CUSTOMISATION -->
+    <section class="mb-section mb-section-alt">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Tailored to Your Showroom</span>
+          <h2>Customisable Used-Bike Software for Your Business</h2>
+        </div>
+        <div class="mb-grid-3">
+          <div class="mb-card"><h3>Brand Identity</h3><p>Custom logos, color system, splash screens, and dealer banners.</p></div>
+          <div class="mb-card"><h3>Modular Features</h3><p>Enable or disable Group Schemes, Live Replays, EMI calculators, or trade-in valuation.</p></div>
+          <div class="mb-card"><h3>Payment &amp; CRM Sync</h3><p>Connect UPI/Razorpay token bookings, WhatsApp alerts, and dealer ERP backends.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 11 – TECHNOLOGY STACK -->
+    <section class="mb-section">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Architecture</span>
+          <h2>Technology Stack Behind MotoBazaar</h2>
+        </div>
+        <div class="mb-tech-grid">
+          <div class="mb-tech-card"><i class="fa-solid fa-mobile-screen-button"></i><h3 style="font-size:1.05rem;">Flutter</h3><p style="font-size:0.85rem; color:var(--text-muted);">Cross-platform Android, iOS &amp; Web showroom application</p></div>
+          <div class="mb-tech-card"><i class="fa-solid fa-code-branch"></i><h3 style="font-size:1.05rem;">Riverpod</h3><p style="font-size:0.85rem; color:var(--text-muted);">Clean reactive state management &amp; modular feature architecture</p></div>
+          <div class="mb-tech-card"><i class="fa-solid fa-wand-magic-sparkles"></i><h3 style="font-size:1.05rem;">Lottie Animations</h3><p style="font-size:0.85rem; color:var(--text-muted);">Smooth live pulse, payment confirmation &amp; winner celebrations</p></div>
+          <div class="mb-tech-card"><i class="fa-solid fa-sliders"></i><h3 style="font-size:1.05rem;">BrandConfig</h3><p style="font-size:0.85rem; color:var(--text-muted);">White-label multi-dealer theming and feature toggling</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 12 – WHY WEE INFO TECH -->
+    <section class="mb-section mb-section-alt">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Engineering Partner</span>
+          <h2>Build Your Auto Retail Platform with Wee Info Tech</h2>
+          <p>Based in Madurai, Tamil Nadu, India — we engineer automotive dealership platforms, mobile apps, and cloud SaaS systems.</p>
+        </div>
+        <div class="mf-grid-4 mb-grid-4">
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-layer-group"></i></div><h3>Automotive Expertise</h3><p>Proven experience across both new-vehicle (MotoSaaS™) and pre-owned (MotoBazaar™) platforms.</p></div>
+          <div class="mb-card"><div class="mb-icon cyan"><i class="fa-solid fa-bolt"></i></div><h3>Fast Go-Live</h3><p>Launch your branded showroom app in weeks instead of months.</p></div>
+          <div class="mb-card"><div class="mb-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h3>Full Customisation</h3><p>Adapt workflows to match your showroom, finance, and regional needs.</p></div>
+          <div class="mb-card"><div class="mb-icon cyan"><i class="fa-solid fa-headset"></i></div><h3>End-to-End Support</h3><p>From UI branding to Play Store / App Store publishing and cloud setup.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 13 – FAQS -->
+    <section class="mb-section" id="faq">
+      <div class="container">
+        <div class="mb-section-head">
+          <span class="mb-section-tag">Common Questions</span>
+          <h2>Frequently Asked Questions About MotoBazaar</h2>
+        </div>
+        <div class="mb-faq-list">
+          <div class="mb-faq-item open"><button class="mb-faq-trigger" type="button"><h3>What is MotoBazaar™?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mb-faq-body">MotoBazaar™ is a turnkey pre-owned two-wheeler showroom mobile and web platform featuring verified bike listings, live video showcases &amp; replays, and optional monthly group savings schemes.</div></div>
+          <div class="mb-faq-item"><button class="mb-faq-trigger" type="button"><h3>How is MotoBazaar™ different from MotoSaaS™?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mb-faq-body">MotoSaaS™ focuses on authorized new-bike dealerships with 3D GLB showrooms and workshop job cards, while MotoBazaar™ is purpose-built for pre-owned two-wheeler showrooms with live video walkarounds and group savings schemes.</div></div>
+          <div class="mb-faq-item"><button class="mb-faq-trigger" type="button"><h3>Can the Group Schemes tab be turned on or off?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mb-faq-body">Yes. Using the built-in `BrandConfig` switch (`enableGroups`), dealers can toggle the Group Schemes module on or off based on their business model.</div></div>
+          <div class="mb-faq-item"><button class="mb-faq-trigger" type="button"><h3>Does it work on both Android, iOS, and Web?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mb-faq-body">Yes. MotoBazaar™ is engineered in Flutter with Riverpod so a single codebase deploys cleanly to Android, iOS, and Web.</div></div>
+          <div class="mb-faq-item"><button class="mb-faq-trigger" type="button"><h3>Can I rebrand MotoBazaar™ for my showroom or consultancy?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mb-faq-body">Yes. It is white-label ready with configurable branding, logos, themes, and banners for any showroom or multi-dealer consultancy.</div></div>
+          <div class="mb-faq-item"><button class="mb-faq-trigger" type="button"><h3>How can I request a live demo?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="mb-faq-body">Submit the enquiry form below or message Wee Info Tech on WhatsApp to schedule a live walkthrough and APK demo.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 14 – FINAL CTA -->
+    <section class="mb-section mb-section-alt" id="demo-enquiry">
+      <div class="container">
+        <div class="mb-final-cta">
+          <div>
+            <span class="mb-section-tag">Get Started</span>
+            <h2 style="font-size:clamp(1.8rem, 3vw, 2.4rem); margin-bottom:1rem;">Ready to Launch Your Pre-Owned Bike Showroom App?</h2>
+            <p style="color:var(--text-muted); font-size:1.02rem; line-height:1.7; margin-bottom:1.75rem;">Request a live demo of MotoBazaar™ and explore how we can brand and customize it for your two-wheeler business.</p>
+            <div class="mb-cta-row" style="margin-bottom:1.75rem;">
+              <a href="https://wa.me/919003610835?text=Hello%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20MotoBazaar" target="_blank" rel="noopener noreferrer" class="btn-crimson"><i class="fa-brands fa-whatsapp"></i> Request a Live Demo</a>
+              <a href="index.html#contact" class="btn btn-secondary">Discuss Your Project</a>
+            </div>
+            <div style="font-size:0.92rem; color:var(--text-bright); line-height:1.8;">
+              <div><i class="fa-solid fa-envelope" style="color:var(--brand-cyan); width:20px;"></i> <a href="mailto:weeinfo2@gmail.com" style="color:var(--brand-cyan);">weeinfo2@gmail.com</a></div>
+              <div><i class="fa-solid fa-phone" style="color:var(--mb-red-bright); width:20px;"></i> <a href="tel:+919003610835" style="color:#FFF;">+91 90036 10835</a> / <a href="tel:+918015581405" style="color:#FFF;">+91 80155 81405</a></div>
+            </div>
+          </div>
+
+          <form id="mbLeadForm" class="mb-lead-form">
+            <h3 style="margin-bottom:0.35rem;">Request a MotoBazaar™ Demo</h3>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1.25rem;">Fill in your details to schedule a live walkthrough and APK preview.</p>
+            <div class="mb-form-row">
+              <div class="mb-form-group"><label for="mbName">Your Name *</label><input type="text" id="mbName" class="form-input" placeholder="Full name" required></div>
+              <div class="mb-form-group"><label for="mbPhone">Phone / WhatsApp *</label><input type="tel" id="mbPhone" class="form-input" placeholder="+91 98765 43210" required></div>
+            </div>
+            <div class="mb-form-row">
+              <div class="mb-form-group"><label for="mbEmail">Email Address *</label><input type="email" id="mbEmail" class="form-input" placeholder="you@company.com" required></div>
+              <div class="mb-form-group">
+                <label for="mbModel">Solution Interest</label>
+                <select id="mbModel" class="form-input">
+                  <option value="MotoBazaar – Ready-to-Deploy Dealer App">Ready-to-Deploy Dealer App</option>
+                  <option value="MotoBazaar – White-Label Marketplace">White-Label Marketplace</option>
+                  <option value="MotoBazaar – Custom Auto Retail App">Custom Auto Retail App</option>
+                </select>
+              </div>
+            </div>
+            <div class="mb-form-group"><label for="mbMessage">Project Details</label><textarea id="mbMessage" class="form-input" rows="3" placeholder="Tell us about your showroom, bike inventory, or group schemes..."></textarea></div>
+            <button type="submit" id="mbSubmitBtn" class="btn-crimson" style="width:100%; justify-content:center;"><i class="fa-solid fa-paper-plane"></i> Request a Live Demo</button>
+            <div id="mbFormFeedback" style="display:none; margin-top:0.85rem; padding:0.75rem; border-radius:8px; font-size:0.88rem; text-align:center;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="padding:2.5rem 0;">
+    <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; font-size:0.88rem; color:var(--text-muted);">
+      <p>&copy; 2026 Wee Info Tech (weeinfo.in). All rights reserved.</p>
+      <div style="display:flex; gap:1.5rem;">
+        <a href="index.html">Home</a>
+        <a href="turfmate.html">TurfMate™</a>
+        <a href="ominigo.html">Ominigo™</a>
+        <a href="modern-flowers.html">Modern Flowers™</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.mb-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.mb-tab-btn').forEach(b => b.classList.remove('active'));
+          document.querySelectorAll('.mb-showcase-panel').forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          const el = document.getElementById(btn.dataset.showcase);
+          if (el) el.classList.add('active');
+        });
+      });
+
+      document.querySelectorAll('.mb-faq-trigger').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.mb-faq-item');
+          const isOpen = item.classList.contains('open');
+          document.querySelectorAll('.mb-faq-item').forEach(i => i.classList.remove('open'));
+          if (!isOpen) item.classList.add('open');
+        });
+      });
+
+      const ctx = document.getElementById('bikesMarketChart');
+      if (ctx && typeof Chart !== 'undefined') {
+        new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: ['FY26', 'FY27', 'FY28', 'FY29', 'FY30', 'FY31'],
+            datasets: [{
+              label: 'Pre-Owned Two-Wheelers (Million Units)',
+              data: [22.4, 24.9, 27.8, 31.1, 34.8, 39.0],
+              backgroundColor: 'rgba(239, 68, 68, 0.72)',
+              borderColor: '#F87171',
+              borderWidth: 1,
+              borderRadius: 8
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { labels: { color: '#CBD5E1' } } },
+            scales: {
+              x: { ticks: { color: '#CBD5E1' }, grid: { color: 'rgba(255,255,255,0.06)' } },
+              y: { beginAtZero: true, ticks: { color: '#94A3B8' }, grid: { color: 'rgba(255,255,255,0.06)' } }
+            }
+          }
+        });
+      }
+
+      const form = document.getElementById('mbLeadForm');
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const btn = document.getElementById('mbSubmitBtn');
+          const fb = document.getElementById('mbFormFeedback');
+          const payload = {
+            name: document.getElementById('mbName').value.trim(),
+            email: document.getElementById('mbEmail').value.trim(),
+            phone: document.getElementById('mbPhone').value.trim(),
+            service: document.getElementById('mbModel').value,
+            message: document.getElementById('mbMessage').value.trim() || 'MotoBazaar demo enquiry'
+          };
+          btn.disabled = true;
+          btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Submitting...';
+          let endpoint = '/api/leads';
+          if (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io')) {
+            endpoint = 'https://website-dup1.onrender.com/api/leads';
+          }
+          try {
+            const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+            const data = await res.json();
+            if (data.success) {
+              fb.style.display = 'block';
+              fb.style.background = 'rgba(16,185,129,0.16)';
+              fb.style.border = '1px solid #10B981';
+              fb.style.color = '#FFF';
+              fb.innerHTML = `<strong>Thank you, ${payload.name}!</strong> Your MotoBazaar™ demo request has been received.`;
+              form.reset();
+            } else throw new Error(data.error || 'Error');
+          } catch (err) {
+            fb.style.display = 'block';
+            fb.style.background = 'rgba(239,68,68,0.16)';
+            fb.style.border = '1px solid #EF4444';
+            fb.style.color = '#FCA5A5';
+            fb.textContent = 'Could not submit right now. Please try WhatsApp or call +91 90036 10835.';
+          } finally {
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Request a Live Demo';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

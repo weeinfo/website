@@ -209,6 +209,36 @@
               "@type": "Offer",
               "itemOffered": {
                 "@type": "SoftwareApplication",
+                "name": "Modern Flowers™ – Florist E-Commerce & Custom Garland Platform",
+                "applicationCategory": "ShoppingApplication",
+                "operatingSystem": "Android, iOS, Web",
+                "description": "Multi-flavor florist e-commerce platform with Flutter mobile/web app, React storefront, interactive custom garland designer, scheduled delivery preferences, and vendor dashboard."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "SoftwareApplication",
+                "name": "MotoBazaar™ – Pre-Owned Bike Showroom & Live Showcase Platform",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Android, iOS, Web",
+                "description": "Turnkey pre-owned two-wheeler showroom platform featuring verified used-bike listings, live video showcases & replays, optional monthly group savings schemes, and white-label brand configuration."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "SoftwareApplication",
+                "name": "Ominigo™ – AI Logistics, Customs Clearance & Fleet ERP Suite",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web, Android, iOS",
+                "description": "End-to-end freight, customs clearance, live fleet dispatch, WhatsApp/Email AI booking automation, Zoho Books accounting sync, VAT invoicing, Proof of Delivery (POD), and HR/payroll ERP built on .NET 8 and Flutter."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "SoftwareApplication",
                 "name": "Enterprise ERP & Operations Management Suite",
                 "applicationCategory": "BusinessApplication",
                 "operatingSystem": "Web, Mobile",
@@ -471,7 +501,7 @@
 
         <!-- Filter Bar -->
         <div class="products-filter-bar">
-          <button class="filter-pill active" data-filter="all" type="button">All Platforms (9)</button>
+          <button class="filter-pill active" data-filter="all" type="button">All Platforms (12)</button>
           <button class="filter-pill" data-filter="mobility" type="button">Mobility &amp; Logistics</button>
           <button class="filter-pill" data-filter="ai" type="button">AI &amp; WhatsApp</button>
           <button class="filter-pill" data-filter="saas" type="button">SaaS &amp; Bookings</button>
@@ -480,6 +510,109 @@
         </div>
 
         <div class="products-grid" id="productsGrid">
+
+          <!-- 0. Ominigo -->
+          <article class="product-card" data-category="mobility enterprise ai">
+            <div class="product-image-box">
+              <img src="assets/ominigo_logo.png" alt="Ominigo AI Logistics, Customs Clearance and Fleet ERP Suite" loading="lazy" style="object-fit:contain; background:#0A1324; padding:1.25rem;">
+              <span class="product-badge-overlay" style="color:#38BDF8; border-color:rgba(56,189,248,0.35);"><i class="fa-solid fa-truck-fast"></i> Logistics &amp; Customs ERP</span>
+            </div>
+            <div class="product-body">
+              <span class="product-category-tag">Freight, Customs AI &amp; Fleet Dispatch</span>
+              <h3 class="product-title">Ominigo™ Logistics &amp; Customs ERP</h3>
+              <p class="product-desc">
+                Full-stack enterprise logistics, freight forwarding, customs clearance, and real-time fleet dispatch suite with WhatsApp/Email AI booking extraction, Zoho Books sync, VAT invoicing, and HR/payroll.
+              </p>
+              <ul class="product-features-list">
+                <li><i class="fa-solid fa-check"></i> Shipping, customs clearance &amp; AI document extraction (RAG)</li>
+                <li><i class="fa-solid fa-check"></i> Real-time SignalR fleet dispatch, GIS tracking &amp; digital POD</li>
+                <li><i class="fa-solid fa-check"></i> Multi-currency billing, VAT compliance, Zoho sync &amp; HR payroll</li>
+              </ul>
+              <div class="product-tech-stack">
+                <span class="tech-tag">.NET 8 API</span>
+                <span class="tech-tag">Flutter Web/App</span>
+                <span class="tech-tag">SignalR + Redis</span>
+                <span class="tech-tag">SQL Server</span>
+                <span class="tech-tag">Kubernetes</span>
+              </div>
+              <div class="product-footer">
+                <a href="ominigo.html" class="btn btn-secondary btn-sm">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Explore Ominigo
+                </a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20Ominigo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  Live Demo <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 0b. Modern Flowers -->
+          <article class="product-card" data-category="ecommerce saas">
+            <div class="product-image-box">
+              <img src="assets/modern_flowers_banner.jpg" alt="Modern Flowers Florist E-Commerce and Custom Garland Designer Platform" loading="lazy">
+              <span class="product-badge-overlay" style="color:#F472B6; border-color:rgba(244,114,182,0.35);"><i class="fa-solid fa-spa"></i> Floral Commerce</span>
+            </div>
+            <div class="product-body">
+              <span class="product-category-tag">Florist E-Commerce &amp; Custom Garlands</span>
+              <h3 class="product-title">Modern Flowers™ Floral Suite</h3>
+              <p class="product-desc">
+                Multi-flavor florist e-commerce &amp; gifting platform with a Flutter mobile/web app, React storefront, interactive Custom Garland Designer, scheduled delivery slots, and vendor dashboard.
+              </p>
+              <ul class="product-features-list">
+                <li><i class="fa-solid fa-check"></i> Interactive Custom Wedding &amp; Pooja Garland Designer</li>
+                <li><i class="fa-solid fa-check"></i> Scheduled delivery slots, wishlists &amp; vendor portal</li>
+                <li><i class="fa-solid fa-check"></i> Multi-flavor white-label Flutter app + React/Vite web</li>
+              </ul>
+              <div class="product-tech-stack">
+                <span class="tech-tag">Flutter App/Web</span>
+                <span class="tech-tag">React + Vite</span>
+                <span class="tech-tag">Multi-Flavor</span>
+                <span class="tech-tag">Vendor Portal</span>
+              </div>
+              <div class="product-footer">
+                <a href="modern-flowers.html" class="btn btn-secondary btn-sm">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Explore Modern Flowers
+                </a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20Modern%20Flowers" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  Live Demo <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 0c. MotoBazaar (Renamed from Sasi Bikes) -->
+          <article class="product-card" data-category="mobility saas">
+            <div class="product-image-box">
+              <img src="assets/motobazaar_showroom.jpg" alt="MotoBazaar Pre-Owned Two-Wheeler Showroom and Live Showcase Platform" loading="lazy">
+              <span class="product-badge-overlay" style="color:#F87171; border-color:rgba(248,113,113,0.35);"><i class="fa-solid fa-motorcycle"></i> Used-Bike SaaS</span>
+            </div>
+            <div class="product-body">
+              <span class="product-category-tag">Pre-Owned Showroom &amp; Live Video</span>
+              <h3 class="product-title">MotoBazaar™ Bike Showroom</h3>
+              <p class="product-desc">
+                Turnkey pre-owned two-wheeler showroom app for Mobile &amp; Web featuring verified used-bike listings, live host video walkarounds &amp; replays, and optional monthly group savings schemes.
+              </p>
+              <ul class="product-features-list">
+                <li><i class="fa-solid fa-check"></i> Inspected pre-owned bike catalog with instant enquiries</li>
+                <li><i class="fa-solid fa-check"></i> Live showroom video showcases &amp; 24/7 replay library</li>
+                <li><i class="fa-solid fa-check"></i> Toggleable monthly group schemes &amp; BrandConfig engine</li>
+              </ul>
+              <div class="product-tech-stack">
+                <span class="tech-tag">Flutter Mobile/Web</span>
+                <span class="tech-tag">Riverpod</span>
+                <span class="tech-tag">Lottie UI</span>
+                <span class="tech-tag">White-Label</span>
+              </div>
+              <div class="product-footer">
+                <a href="motobazaar.html" class="btn btn-secondary btn-sm">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Explore MotoBazaar
+                </a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20MotoBazaar" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  Live Demo <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
 
           <!-- 1. MotoSaaS -->
           <article class="product-card" data-category="enterprise saas">
@@ -1256,9 +1389,12 @@
         <div>
           <h4 class="footer-col-title">Turnkey Platforms</h4>
           <ul class="footer-links">
+            <li><a href="ominigo.html">Ominigo™ Logistics &amp; Customs ERP</a></li>
+            <li><a href="turfmate.html">TurfMate™ Arena Booking</a></li>
+            <li><a href="modern-flowers.html">Modern Flowers™ Floral Suite</a></li>
+            <li><a href="motobazaar.html">MotoBazaar™ Bike Showroom</a></li>
             <li><a href="#solutions" class="view-product-btn" data-product="motosaas">MotoSaaS™ Auto Dealership</a></li>
             <li><a href="#solutions" class="view-product-btn" data-product="connectai">ConnectAI™ WhatsApp Suite</a></li>
-            <li><a href="turfmate.html">TurfMate™ Arena Booking</a></li>
             <li><a href="#solutions" class="view-product-btn" data-product="urbanassure">UrbanAssure™ Field Services</a></li>
             <li><a href="#solutions" class="view-product-btn" data-product="freshgo">FreshGo™ Quick-Commerce</a></li>
             <li><a href="#solutions" class="view-product-btn" data-product="electconnect">ElectConnect™ Civic Tech</a></li>

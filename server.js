@@ -673,6 +673,9 @@ app.get('/sitemap.xml', async (req, res) => {
     const staticPages = [
       { url: '/', priority: '1.0', changefreq: 'daily' },
       { url: '/turfmate.html', priority: '0.9', changefreq: 'weekly' },
+      { url: '/ominigo.html', priority: '0.9', changefreq: 'weekly' },
+      { url: '/modern-flowers.html', priority: '0.9', changefreq: 'weekly' },
+      { url: '/motobazaar.html', priority: '0.9', changefreq: 'weekly' },
       { url: '/blog', priority: '0.8', changefreq: 'daily' },
       { url: '/service-blog', priority: '0.8', changefreq: 'daily' },
       { url: '/news', priority: '0.8', changefreq: 'daily' },
@@ -962,9 +965,18 @@ app.get('/news', async (req, res) => {
   }
 });
 
-// TurfMate Product Landing Page Route
+// Product Landing Page Routes
 app.get('/turfmate', (req, res) => {
   res.sendFile(path.join(__dirname, 'turfmate.html'));
+});
+app.get(['/ominigo', '/omnaigo'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'ominigo.html'));
+});
+app.get(['/modern-flowers', '/modernflowers'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'modern-flowers.html'));
+});
+app.get(['/motobazaar', '/sasi-bikes'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'motobazaar.html'));
 });
 
 // Admin Explicit Routes

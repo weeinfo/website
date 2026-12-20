@@ -205,6 +205,57 @@ document.addEventListener('DOMContentLoaded', () => {
       techStack: ["Python", "YOLO ONNX", "Gemini Nano SDK", "Dify AI", "FastAPI", "Docker", "OpenCV"],
       deliverables: ["Edge Vision Pipeline", "Android Gemini Nano App", "Dify RAG Workflow Engine", "Inspection Console"]
     },
+    modernflowers: {
+      title: "Modern Flowers™ – Florist E-Commerce & Custom Garland Platform",
+      badge: "Floral Commerce & Gifting",
+      client: "Florists, Wedding Decorators & Gifting Brands",
+      image: "assets/modern_flowers_banner.jpg",
+      tagline: "Multi-Flavor Flutter App + React Storefront with Interactive Custom Garland Designer & Vendor Dashboard",
+      overview: "Modern Flowers™ is a white-label florist and floral gifting platform uniting a Flutter Android/iOS/Web customer app, a React + Vite storefront website, an interactive Custom Garland Designer, scheduled delivery preferences, and a dedicated florist vendor dashboard.",
+      highlights: [
+        "Interactive Custom Garland Designer for bridal jasmine, lotus, rose garlands, and pooja arrangements.",
+        "Curated floral categories covering bouquets, wedding garlands, floral jewellery, and car decor.",
+        "Delivery slot preferences, gift notes, wishlists, smart cart, and live order tracking.",
+        "Dedicated Florist Vendor Dashboard for catalog, SKU pricing, and event order fulfillment.",
+        "JSON multi-flavor white-label system supporting multiple branded floral apps from one codebase."
+      ],
+      techStack: ["Flutter (Mobile & Web)", "React + Vite", "Multi-Flavor JSON", "Vendor Portal", "REST API"],
+      deliverables: ["Customer Mobile & Web App", "React Storefront Website", "Custom Garland Designer", "Florist Vendor Dashboard"]
+    },
+    motobazaar: {
+      title: "MotoBazaar™ – Pre-Owned Bike Showroom & Live Showcase Platform",
+      badge: "Pre-Owned Two-Wheeler SaaS",
+      client: "Used-Bike Showrooms, Auto Consultants & Dealer Networks",
+      image: "assets/motobazaar_showroom.jpg",
+      tagline: "Verified Pre-Owned Bike Inventory, Live Host Video Walkarounds, Replays & Toggleable Group Schemes",
+      overview: "MotoBazaar™ is a turnkey Flutter + Riverpod mobile and web platform built for pre-owned two-wheeler showrooms. It combines inspected bike catalogs with live showroom video showcases, on-demand replays, optional monthly group savings schemes, and a modular BrandConfig white-label engine.",
+      highlights: [
+        "Verified pre-owned two-wheeler catalog with brand, budget, mileage, and year filters.",
+        "Live video showroom walkarounds with animated live pulse and 24/7 replay library.",
+        "Optional modular Group Schemes tab for monthly buyer savings groups and winner draws.",
+        "BrandConfig white-label architecture to rebrand themes, logos, and feature flags per dealer.",
+        "Polished Lottie animations for live broadcasts, payment confirmations, and winner celebrations."
+      ],
+      techStack: ["Flutter (Android, iOS, Web)", "Riverpod", "Lottie Animations", "BrandConfig White-Label"],
+      deliverables: ["Showroom Mobile & Web App", "Live Showcase & Replay Module", "Group Schemes Module", "BrandConfig Setup"]
+    },
+    ominigo: {
+      title: "Ominigo™ – AI Logistics, Customs Clearance & Fleet ERP Suite",
+      badge: "Logistics, Customs & Fleet ERP",
+      client: "Freight Forwarders, Customs Brokers & Fleet Operators",
+      image: "assets/ominigo_logo.png",
+      tagline: "Unified .NET 8 + Flutter Platform for Shipping Bookings, Customs AI Extraction, Live Fleet Dispatch & Accounting",
+      overview: "Ominigo™ is an enterprise-grade logistics and operations ERP uniting OminigoCoreMobAPI (.NET 8, SignalR + Redis, SQL Server, Elasticsearch, gRPC, Kubernetes) with a cross-platform Flutter Web & Mobile Admin/Dispatch application. It automates freight & customs clearance bookings from WhatsApp and inbound email using AI/RAG, dispatches vehicles with live GIS telemetry and Proof of Delivery (POD), and synchronizes multi-currency VAT invoices, payables, and general ledger reports with Zoho Books.",
+      highlights: [
+        "Freight, Shipping & Customs Clearance: End-to-end cargo bookings, customs duty mappings, port workflows, AI document extraction, and digital Proof of Delivery (POD).",
+        "Omnichannel AI Booking Automation: Meta WhatsApp Business webhook & inbound email ingestion with AI/RAG field extraction and automated customer notifications.",
+        "Real-Time Fleet Dispatch & GIS Monitor: SignalR + Redis live vehicle/driver tracking, dynamic fare configuration, damage report templates, and multi-vehicle catalog (cargo, recovery, refrigerated, ambulance).",
+        "Enterprise Finance & Tax Compliance: Multi-currency sales quotes, VAT invoicing, purchase bills/payables, banking, general ledger, accounting reports, and Zoho Books sync.",
+        "HR, Payroll & Multi-Branch Governance: Attendance capture, leave/payroll management, dynamic forms, granular RBAC access control, and multi-branch operations."
+      ],
+      techStack: [".NET 8.0", "Flutter (Web & Mobile)", "SignalR + Redis", "SQL Server / EF Core", "Elasticsearch", "gRPC", "Docker & Kubernetes", "AI / RAG", "Meta WhatsApp API", "Zoho Books"],
+      deliverables: ["OminigoCoreMobAPI (.NET 8)", "Flutter Admin & Dispatch App", "AI & WhatsApp Booking Engine", "Accounting & VAT Suite", "Kubernetes Deployment"]
+    },
     emailworkers: {
       title: "High-Throughput Microservice Worker Pipeline",
       badge: "Cloud Microservices",
