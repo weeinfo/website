@@ -48,6 +48,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="light-theme.css">
 
   <!-- Chart.js -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
@@ -191,7 +192,7 @@
     @media (max-width:640px) { .mf-hero { padding-top:6.5rem; } .mf-mini-grid, .mf-form-row { grid-template-columns:1fr; } .mf-final-cta { padding:1.75rem; } }
   </style>
 </head>
-<body>
+<body class="light-template">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9V5XCDT"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -693,8 +694,8 @@
             datasets: [{
               label: 'Floriculture & Gifting Market (INR ₹000 Cr)',
               data: [31.5, 36.8, 43.2, 50.9, 59.8, 70.4],
-              backgroundColor: 'rgba(236, 72, 153, 0.72)',
-              borderColor: '#F472B6',
+              backgroundColor: 'rgba(0, 102, 250, 0.78)',
+              borderColor: '#0066FA',
               borderWidth: 1,
               borderRadius: 8
             }]
@@ -702,10 +703,10 @@
           options: {
             responsive: true,
             maintainAspectRatio: false,
-            plugins: { legend: { labels: { color: '#CBD5E1' } } },
+            plugins: { legend: { labels: { color: '#334155' } } },
             scales: {
-              x: { ticks: { color: '#CBD5E1' }, grid: { color: 'rgba(255,255,255,0.06)' } },
-              y: { beginAtZero: true, ticks: { color: '#94A3B8' }, grid: { color: 'rgba(255,255,255,0.06)' } }
+              x: { ticks: { color: '#334155' }, grid: { color: 'rgba(15,23,42,0.06)' } },
+              y: { beginAtZero: true, ticks: { color: '#475569' }, grid: { color: 'rgba(15,23,42,0.06)' } }
             }
           }
         });

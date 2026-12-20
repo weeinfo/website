@@ -48,6 +48,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="light-theme.css">
 
   <!-- Chart.js for Native Editable Industry Projection Chart -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
@@ -693,7 +694,7 @@
     }
   </style>
 </head>
-<body>
+<body class="light-template">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9V5XCDT"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -1720,14 +1721,14 @@
               label: 'Projected Market Value (USD Billion)',
               data: [21.28, 24.25, 27.65, 31.80, 36.89, 42.42],
               backgroundColor: [
-                'rgba(16, 185, 129, 0.55)',
-                'rgba(16, 185, 129, 0.65)',
-                'rgba(16, 185, 129, 0.75)',
-                'rgba(12, 195, 228, 0.75)',
-                'rgba(12, 195, 228, 0.85)',
-                'rgba(16, 185, 129, 0.95)'
+                'rgba(0, 102, 250, 0.55)',
+                'rgba(0, 102, 250, 0.65)',
+                'rgba(7, 144, 250, 0.75)',
+                'rgba(7, 144, 250, 0.85)',
+                'rgba(20, 212, 251, 0.85)',
+                'rgba(0, 102, 250, 0.95)'
               ],
-              borderColor: '#34D399',
+              borderColor: '#0066FA',
               borderWidth: 1,
               borderRadius: 8
             }]
@@ -1736,7 +1737,7 @@
             responsive: true,
             maintainAspectRatio: false,
             plugins: {
-              legend: { labels: { color: '#CBD5E1', font: { family: 'Plus Jakarta Sans' } } },
+              legend: { labels: { color: '#334155', font: { family: 'Plus Jakarta Sans' } } },
               tooltip: {
                 callbacks: {
                   label: ctx => ` $${ctx.parsed.y.toFixed(2)} Billion`
@@ -1744,11 +1745,11 @@
               }
             },
             scales: {
-              x: { ticks: { color: '#CBD5E1' }, grid: { color: 'rgba(255,255,255,0.06)' } },
+              x: { ticks: { color: '#334155' }, grid: { color: 'rgba(15,23,42,0.06)' } },
               y: {
                 beginAtZero: true,
-                ticks: { color: '#94A3B8', callback: v => '$' + v + 'B' },
-                grid: { color: 'rgba(255,255,255,0.06)' }
+                ticks: { color: '#475569', callback: v => '$' + v + 'B' },
+                grid: { color: 'rgba(15,23,42,0.06)' }
               }
             }
           }

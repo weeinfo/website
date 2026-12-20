@@ -792,3 +792,407 @@ body.light-template .modal-container {
     text-align: center;
   }
 }
+
+/* ==========================================================================
+   UNIFIED LIGHT LOGO-BLUE THEME FOR ALL INNER PAGES
+   Applies to: turfmate.html, ominigo.html, modern-flowers.html, motobazaar.html,
+               privacy.html, terms.html, and views/*.html
+   ========================================================================== */
+
+body.light-template .btn-primary {
+  background: var(--logo-blue) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--logo-blue) !important;
+  box-shadow: none !important;
+}
+body.light-template .btn-primary:hover {
+  background: var(--logo-blue-hover) !important;
+  border-color: var(--logo-blue-hover) !important;
+}
+body.light-template .btn-secondary {
+  background: #FFFFFF !important;
+  color: var(--ink-dark) !important;
+  border: 1px solid #CBD5E1 !important;
+}
+body.light-template .btn-secondary:hover {
+  border-color: var(--logo-blue) !important;
+  color: var(--logo-blue) !important;
+  background: var(--surface-tint) !important;
+}
+
+/* Product Landing Page Heroes */
+body.light-template .tm-hero,
+body.light-template .om-hero,
+body.light-template .mf-hero,
+body.light-template .mb-hero,
+body.light-template .blog-header-section,
+body.light-template .service-hero,
+body.light-template .news-hero {
+  background:
+    radial-gradient(ellipse 65% 55% at 85% 25%, rgba(20, 212, 251, 0.14), transparent 70%),
+    linear-gradient(125deg, #F0F7FF 0%, #FFFFFF 55%, #EBF5FF 100%) !important;
+  border-bottom: 1px solid var(--surface-border);
+}
+
+body.light-template .tm-breadcrumb,
+body.light-template .om-breadcrumb,
+body.light-template .mf-breadcrumb,
+body.light-template .mb-breadcrumb {
+  color: var(--ink-muted) !important;
+}
+body.light-template .tm-breadcrumb span[style*="color:#FFF"],
+body.light-template .om-breadcrumb span[style*="color:#FFF"],
+body.light-template .mf-breadcrumb span[style*="color:#FFF"],
+body.light-template .mb-breadcrumb span[style*="color:#FFF"] {
+  color: var(--logo-blue) !important;
+  font-weight: 700;
+}
+
+/* Badges, Subtitles, Tags & Primary CTAs -> Wee Info Tech Logo Blue */
+body.light-template .tm-badge,
+body.light-template .om-badge,
+body.light-template .mf-badge,
+body.light-template .mb-badge,
+body.light-template .service-badge,
+body.light-template .news-badge {
+  background: var(--surface-tint) !important;
+  border: 1px solid rgba(0, 102, 250, 0.25) !important;
+  color: var(--logo-blue) !important;
+}
+
+body.light-template .tm-hero-sub,
+body.light-template .om-hero-sub,
+body.light-template .mf-hero-sub,
+body.light-template .mb-hero-sub,
+body.light-template .tm-section-tag,
+body.light-template .om-section-tag,
+body.light-template .mf-section-tag,
+body.light-template .mb-section-tag {
+  color: var(--logo-blue) !important;
+}
+
+body.light-template .btn-emerald,
+body.light-template .btn-sky,
+body.light-template .btn-rose,
+body.light-template .btn-crimson {
+  background: var(--logo-blue) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 26px rgba(0, 102, 250, 0.25) !important;
+}
+body.light-template .btn-emerald:hover,
+body.light-template .btn-sky:hover,
+body.light-template .btn-rose:hover,
+body.light-template .btn-crimson:hover {
+  background: var(--logo-blue-hover) !important;
+}
+
+body.light-template .tm-pill,
+body.light-template .om-pill,
+body.light-template .mf-pill,
+body.light-template .mb-pill {
+  background: #FFFFFF !important;
+  border: 1px solid var(--surface-border) !important;
+  color: var(--ink-dark) !important;
+}
+body.light-template .tm-pill i,
+body.light-template .om-pill i,
+body.light-template .mf-pill i,
+body.light-template .mb-pill i {
+  color: var(--logo-blue) !important;
+}
+
+/* Hero Visual Composition Cards */
+body.light-template .tm-hero-visual,
+body.light-template .om-hero-visual,
+body.light-template .mf-hero-visual,
+body.light-template .mb-hero-visual {
+  background: #FFFFFF !important;
+  border: 2px solid var(--logo-blue) !important;
+  box-shadow: 0 22px 50px rgba(0, 102, 250, 0.12) !important;
+}
+body.light-template .tm-visual-top,
+body.light-template .om-visual-top,
+body.light-template .mf-visual-top,
+body.light-template .mb-visual-top {
+  border-bottom-color: var(--surface-border) !important;
+}
+body.light-template .tm-mini-card,
+body.light-template .om-mini-card,
+body.light-template .mf-mini-card,
+body.light-template .mb-mini-card,
+body.light-template .tm-kpi,
+body.light-template .om-kpi,
+body.light-template .tm-slot,
+body.light-template .om-job-row {
+  background: var(--surface-soft) !important;
+  border: 1px solid var(--surface-border) !important;
+  color: var(--ink-dark) !important;
+}
+body.light-template .tm-slot.selected {
+  background: var(--logo-blue) !important;
+  border-color: var(--logo-blue) !important;
+  color: #FFFFFF !important;
+}
+body.light-template .tm-kpi-val,
+body.light-template .om-kpi-val {
+  color: var(--logo-blue) !important;
+}
+
+/* Sections & Surface Alternation */
+body.light-template .tm-section,
+body.light-template .om-section,
+body.light-template .mf-section,
+body.light-template .mb-section {
+  background: #FFFFFF !important;
+  border-top: 1px solid var(--surface-border) !important;
+}
+body.light-template .tm-section-alt,
+body.light-template .om-section-alt,
+body.light-template .mf-section-alt,
+body.light-template .mb-section-alt {
+  background: var(--surface-soft) !important;
+}
+
+/* Cards, Icons, Tabs, Showcase Frames, Tech Cards, Steps */
+body.light-template .tm-card,
+body.light-template .om-card,
+body.light-template .mf-card,
+body.light-template .mb-card,
+body.light-template .tm-chart-card,
+body.light-template .om-chart-card,
+body.light-template .mf-chart-card,
+body.light-template .mb-chart-card,
+body.light-template .tm-tech-card,
+body.light-template .om-tech-card,
+body.light-template .mf-tech-card,
+body.light-template .mb-tech-card,
+body.light-template .tm-faq-item,
+body.light-template .om-faq-item,
+body.light-template .mf-faq-item,
+body.light-template .mb-faq-item {
+  background: #FFFFFF !important;
+  border: 1px solid var(--surface-border) !important;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+body.light-template .tm-card:hover,
+body.light-template .om-card:hover,
+body.light-template .mf-card:hover,
+body.light-template .mb-card:hover {
+  border-color: var(--logo-blue) !important;
+  box-shadow: 0 16px 36px rgba(0, 102, 250, 0.09);
+}
+
+body.light-template .tm-icon,
+body.light-template .om-icon,
+body.light-template .mf-icon,
+body.light-template .mb-icon {
+  background: var(--surface-tint) !important;
+  border-color: rgba(0, 102, 250, 0.2) !important;
+  color: var(--logo-blue) !important;
+}
+body.light-template .tm-tech-card i,
+body.light-template .om-tech-card i,
+body.light-template .mf-tech-card i,
+body.light-template .mb-tech-card i,
+body.light-template .tm-screen-icon,
+body.light-template .om-screen-icon,
+body.light-template .mf-screen-icon,
+body.light-template .mb-screen-icon,
+body.light-template .tm-list li i,
+body.light-template .om-list li i,
+body.light-template .mf-list li i,
+body.light-template .mb-list li i,
+body.light-template .tm-faq-trigger i,
+body.light-template .om-faq-trigger i,
+body.light-template .mf-faq-trigger i,
+body.light-template .mb-faq-trigger i {
+  color: var(--logo-blue) !important;
+}
+
+body.light-template .tm-tab-btn,
+body.light-template .om-tab-btn,
+body.light-template .mf-tab-btn,
+body.light-template .mb-tab-btn {
+  background: #FFFFFF !important;
+  border: 1px solid #CBD5E1 !important;
+  color: #334155 !important;
+}
+body.light-template .tm-tab-btn.active,
+body.light-template .om-tab-btn.active,
+body.light-template .mf-tab-btn.active,
+body.light-template .mb-tab-btn.active {
+  background: var(--logo-blue) !important;
+  border-color: var(--logo-blue) !important;
+  color: #FFFFFF !important;
+}
+
+body.light-template .tm-screen-frame,
+body.light-template .om-screen-frame,
+body.light-template .mf-screen-frame,
+body.light-template .mb-screen-frame,
+body.light-template .tm-step,
+body.light-template .om-step,
+body.light-template .mf-step,
+body.light-template .mb-step {
+  background: var(--surface-soft) !important;
+  border: 1px solid var(--surface-border) !important;
+}
+body.light-template .tm-screen-badge,
+body.light-template .om-screen-badge,
+body.light-template .mf-screen-badge,
+body.light-template .mb-screen-badge,
+body.light-template .tm-scope-tags span,
+body.light-template .om-scope-tags span,
+body.light-template .mf-scope-tags span,
+body.light-template .mb-scope-tags span {
+  background: var(--surface-tint) !important;
+  color: var(--logo-royal) !important;
+  border: 1px solid rgba(0, 102, 250, 0.16) !important;
+}
+body.light-template .tm-step-num,
+body.light-template .om-step-num,
+body.light-template .mf-step-num,
+body.light-template .mb-step-num {
+  background: var(--logo-blue) !important;
+  border-color: var(--logo-blue) !important;
+  color: #FFFFFF !important;
+}
+
+/* Before / After Challenge Cards */
+body.light-template .tm-challenge-card.before,
+body.light-template .om-challenge-card.before,
+body.light-template .mf-challenge-card.before,
+body.light-template .mb-challenge-card.before {
+  background: #FEF2F2 !important;
+  border: 1px solid #FECACA !important;
+}
+body.light-template .tm-challenge-card.before h3,
+body.light-template .om-challenge-card.before h3,
+body.light-template .mf-challenge-card.before h3,
+body.light-template .mb-challenge-card.before h3 {
+  color: #B91C1C !important;
+}
+body.light-template .tm-challenge-card.after,
+body.light-template .om-challenge-card.after,
+body.light-template .mf-challenge-card.after,
+body.light-template .mb-challenge-card.after {
+  background: #EFF6FF !important;
+  border: 1px solid #BFDBFE !important;
+}
+body.light-template .tm-challenge-card.after h3,
+body.light-template .om-challenge-card.after h3,
+body.light-template .mf-challenge-card.after h3,
+body.light-template .mb-challenge-card.after h3 {
+  color: var(--logo-blue) !important;
+}
+
+/* Final CTA Band -> Signature Wee Info Tech Logo Blue Gradient + White Form */
+body.light-template .tm-final-cta,
+body.light-template .om-final-cta,
+body.light-template .mf-final-cta,
+body.light-template .mb-final-cta {
+  background: var(--logo-grad) !important;
+  border: none !important;
+  color: #FFFFFF !important;
+}
+body.light-template .tm-final-cta h2,
+body.light-template .om-final-cta h2,
+body.light-template .mf-final-cta h2,
+body.light-template .mb-final-cta h2,
+body.light-template .tm-final-cta .tm-section-tag,
+body.light-template .om-final-cta .om-section-tag,
+body.light-template .mf-final-cta .mf-section-tag,
+body.light-template .mb-final-cta .mb-section-tag {
+  color: #FFFFFF !important;
+}
+body.light-template .tm-final-cta > div > p,
+body.light-template .om-final-cta > div > p,
+body.light-template .mf-final-cta > div > p,
+body.light-template .mb-final-cta > div > p,
+body.light-template .tm-final-cta > div a,
+body.light-template .om-final-cta > div a,
+body.light-template .mf-final-cta > div a,
+body.light-template .mb-final-cta > div a {
+  color: #EFF6FF !important;
+}
+body.light-template .tm-lead-form,
+body.light-template .om-lead-form,
+body.light-template .mf-lead-form,
+body.light-template .mb-lead-form {
+  background: #FFFFFF !important;
+  border: none !important;
+  box-shadow: 0 22px 50px rgba(15, 23, 42, 0.18);
+  color: var(--ink-body) !important;
+}
+body.light-template .tm-lead-form label,
+body.light-template .om-lead-form label,
+body.light-template .mf-lead-form label,
+body.light-template .mb-lead-form label {
+  color: var(--ink-dark) !important;
+}
+
+/* Fix inline color:#FFF inside light inner pages (excluding dark footer & blue CTA banner) */
+body.light-template main h1,
+body.light-template main h2,
+body.light-template main h3,
+body.light-template main strong,
+body.light-template .tm-list li,
+body.light-template .om-list li,
+body.light-template .mf-list li,
+body.light-template .mb-list li,
+body.light-template .tm-faq-trigger,
+body.light-template .om-faq-trigger,
+body.light-template .mf-faq-trigger,
+body.light-template .mb-faq-trigger,
+body.light-template .blog-content-body,
+body.light-template .service-body,
+body.light-template .news-body {
+  color: var(--ink-dark) !important;
+}
+body.light-template .tm-final-cta > div h2,
+body.light-template .om-final-cta > div h2,
+body.light-template .mf-final-cta > div h2,
+body.light-template .mb-final-cta > div h2,
+body.light-template .tm-final-cta > div strong,
+body.light-template .om-final-cta > div strong,
+body.light-template .mf-final-cta > div strong,
+body.light-template .mb-final-cta > div strong {
+  color: #FFFFFF !important;
+}
+body.light-template main p,
+body.light-template .tm-faq-body,
+body.light-template .om-faq-body,
+body.light-template .mf-faq-body,
+body.light-template .mb-faq-body {
+  color: var(--ink-body) !important;
+}
+body.light-template .tm-final-cta > div p,
+body.light-template .om-final-cta > div p,
+body.light-template .mf-final-cta > div p,
+body.light-template .mb-final-cta > div p {
+  color: #E0F2FE !important;
+}
+
+/* Blog & Legal Page Links */
+body.light-template main a[href^="mailto:"],
+body.light-template main a[href^="tel:"] {
+  color: var(--logo-blue) !important;
+}
+body.light-template .tm-final-cta > div a[href^="mailto:"],
+body.light-template .tm-final-cta > div a[href^="tel:"],
+body.light-template .om-final-cta > div a[href^="mailto:"],
+body.light-template .om-final-cta > div a[href^="tel:"],
+body.light-template .mf-final-cta > div a[href^="mailto:"],
+body.light-template .mf-final-cta > div a[href^="tel:"],
+body.light-template .mb-final-cta > div a[href^="mailto:"],
+body.light-template .mb-final-cta > div a[href^="tel:"] {
+  color: #FFFFFF !important;
+}
+body.light-template .cta-banner {
+  background: var(--logo-grad) !important;
+  border: none !important;
+}
+body.light-template .cta-banner h3,
+body.light-template .cta-banner p {
+  color: #FFFFFF !important;
+}
