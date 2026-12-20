@@ -1185,8 +1185,14 @@ body.light-template .om-final-cta > div a[href^="tel:"],
 body.light-template .mf-final-cta > div a[href^="mailto:"],
 body.light-template .mf-final-cta > div a[href^="tel:"],
 body.light-template .mb-final-cta > div a[href^="mailto:"],
-body.light-template .mb-final-cta > div a[href^="tel:"] {
+body.light-template .mb-final-cta > div a[href^="tel:"],
+body.light-template .tpl-plans-band a[href^="mailto:"],
+body.light-template .tpl-plans-band a[href^="tel:"],
+body.light-template .tpl-plans-band strong {
   color: #FFFFFF !important;
+}
+body.light-template .tpl-plans-band .tpl-plan-card strong {
+  color: var(--ink-dark) !important;
 }
 body.light-template .cta-banner {
   background: var(--logo-grad) !important;
