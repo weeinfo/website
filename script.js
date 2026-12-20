@@ -476,7 +476,7 @@ document.addEventListener('DOMContentLoaded', () => {
           if (!successBox) {
             successBox = document.createElement('div');
             successBox.id = 'contactSuccessMsg';
-            successBox.style.cssText = 'margin-top:1rem; padding:1rem; background:rgba(0,230,118,0.15); border:1px solid #00E676; border-radius:8px; color:#FFF; font-size:0.95rem; text-align:center;';
+            successBox.style.cssText = 'margin-top:1rem; padding:1rem; background:rgba(16,185,129,0.14); border:1px solid #10B981; border-radius:8px; color:#065F46; font-size:0.95rem; text-align:center;';
             contactForm.appendChild(successBox);
           }
           successBox.innerHTML = `<strong><i class="fa-solid fa-circle-check" style="color:#00E676;"></i> Thank you, ${name}!</strong><br>Your discovery request has been received. Our solutions architect will contact you shortly.`;
