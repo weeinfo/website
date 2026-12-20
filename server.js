@@ -672,6 +672,7 @@ app.get('/sitemap.xml', async (req, res) => {
     // Static Pages
     const staticPages = [
       { url: '/', priority: '1.0', changefreq: 'daily' },
+      { url: '/portfolio.html', priority: '0.9', changefreq: 'weekly' },
       { url: '/turfmate.html', priority: '0.9', changefreq: 'weekly' },
       { url: '/ominigo.html', priority: '0.9', changefreq: 'weekly' },
       { url: '/modern-flowers.html', priority: '0.9', changefreq: 'weekly' },
@@ -965,7 +966,10 @@ app.get('/news', async (req, res) => {
   }
 });
 
-// Product Landing Page Routes
+// Product & Portfolio Landing Page Routes
+app.get('/portfolio', (req, res) => {
+  res.sendFile(path.join(__dirname, 'portfolio.html'));
+});
 app.get('/turfmate', (req, res) => {
   res.sendFile(path.join(__dirname, 'turfmate.html'));
 });

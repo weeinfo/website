@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) & Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQETMDN8E5"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P9V5XCDT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PQETMDN8E5');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Portfolio &amp; Case Studies | Wee Info Tech (weeinfo.in)</title>
+  <meta name="description" content="Explore Wee Info Tech's client portfolio: Ominigo™ AI Logistics & Customs ERP, TurfMate™ Sports Booking, Modern Flowers™ Florist Suite, MotoBazaar™ Used-Bike Showroom, MotoSaaS™, ConnectAI™ WhatsApp Automation, and more.">
+  <meta name="keywords" content="Wee Info Tech portfolio, software development case studies, Flutter app portfolio, .NET 8 ERP portfolio, Ominigo, TurfMate, Modern Flowers, MotoBazaar, MotoSaaS, ConnectAI">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://weeinfo.in/portfolio.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://weeinfo.in/portfolio.html">
+  <meta property="og:site_name" content="Wee Info Tech">
+  <meta property="og:title" content="Wee Info Tech – Client Portfolio &amp; Turnkey Digital Platforms">
+  <meta property="og:description" content="12+ production-ready digital platforms across Logistics & Customs ERP, Sports Bookings, Floral Commerce, Auto Retail, Conversational AI, and Cloud Microservices.">
+  <meta property="og:image" content="https://weeinfo.in/assets/wee_infotech_logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/logo/favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon-180.png">
+  <meta name="theme-color" content="#0066FA">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="light-theme.css">
+
+  <style>
+    .pf-hero {
+      padding: 8rem 0 4rem;
+      background:
+        radial-gradient(ellipse 65% 55% at 85% 25%, rgba(20, 212, 251, 0.14), transparent 70%),
+        linear-gradient(125deg, #F0F7FF 0%, #FFFFFF 55%, #EBF5FF 100%);
+      border-bottom: 1px solid var(--surface-border);
+    }
+    .pf-hero-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .pf-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      background: var(--surface-tint);
+      border: 1px solid rgba(0, 102, 250, 0.22);
+      color: var(--logo-blue);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 1.1rem;
+    }
+    .pf-hero h1 {
+      font-size: clamp(2.2rem, 4.2vw, 3.25rem);
+      font-weight: 900;
+      line-height: 1.14;
+      margin-bottom: 1rem;
+      letter-spacing: -0.025em;
+    }
+    .pf-hero p {
+      font-size: 1.05rem;
+      color: var(--ink-body);
+      max-width: 720px;
+      margin: 0 auto 1.75rem;
+      line-height: 1.7;
+    }
+    .pf-kpi-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-top: 2.5rem;
+    }
+    .pf-kpi-card {
+      background: #FFFFFF;
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+    .pf-kpi-card strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 1.65rem;
+      color: var(--logo-blue);
+      line-height: 1.15;
+    }
+    .pf-kpi-card span {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .pf-case-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.75rem;
+    }
+    .pf-case-card {
+      background: #FFFFFF;
+      border: 1px solid var(--surface-border);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 22px rgba(15, 23, 42, 0.04);
+      transition: all 0.25s ease;
+    }
+    .pf-case-card:hover {
+      border-color: var(--logo-blue);
+      transform: translateY(-4px);
+      box-shadow: 0 18px 40px rgba(0, 102, 250, 0.1);
+    }
+    .pf-case-media {
+      height: 215px;
+      position: relative;
+      background: var(--surface-tint);
+      border-bottom: 1px solid var(--surface-border);
+      overflow: hidden;
+    }
+    .pf-case-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .pf-case-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .pf-case-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .pf-cat {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--logo-blue);
+    }
+    .pf-deliverable {
+      font-size: 0.72rem;
+      font-family: var(--font-mono);
+      background: var(--surface-tint);
+      color: var(--logo-royal);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .pf-case-body h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.6rem;
+    }
+    .pf-case-body p {
+      font-size: 0.9rem;
+      color: var(--ink-body);
+      line-height: 1.65;
+      margin-bottom: 1rem;
+    }
+    .pf-highlights {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .pf-highlights li {
+      font-size: 0.85rem;
+      color: #334155;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    .pf-highlights li i {
+      color: var(--logo-blue);
+      margin-top: 0.22rem;
+    }
+    .pf-actions {
+      margin-top: auto;
+      padding-top: 1rem;
+      border-top: 1px solid var(--surface-border);
+      display: flex;
+      gap: 0.65rem;
+    }
+    .pf-actions a {
+      flex: 1;
+    }
+
+    .pf-stack-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+    .pf-stack-box {
+      background: #FFFFFF;
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.4rem;
+    }
+    .pf-stack-box h3 {
+      font-size: 1.02rem;
+      margin-bottom: 0.75rem;
+      color: var(--logo-blue) !important;
+    }
+    .pf-process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem;
+    }
+    .pf-process-step {
+      background: #FFFFFF;
+      border: 1px solid var(--surface-border);
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+    .pf-step-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--logo-blue);
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.9rem;
+    }
+
+    @media (max-width: 960px) {
+      .pf-kpi-bar, .pf-case-grid, .pf-stack-grid, .pf-process-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .pf-hero { padding-top: 6.2rem; }
+      .pf-kpi-bar, .pf-case-grid, .pf-stack-grid, .pf-process-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Print / Save as Client PDF Brochure */
+    @media print {
+      .site-header, .no-print, .products-filter-bar, .pf-actions {
+        display: none !important;
+      }
+      body.light-template {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .pf-hero {
+        padding: 1.5rem 0 !important;
+      }
+      .tpl-section {
+        padding: 1.75rem 0 !important;
+      }
+      .pf-case-card, .pf-stack-box, .pf-process-step {
+        break-inside: avoid;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="light-template">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9V5XCDT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- Sticky White Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="nav-brand" aria-label="Wee Info Tech Homepage">
+        <img src="assets/logo/wee-info-tech-mark-reversed.svg" alt="Wee Info Tech Logo" width="66" height="40">
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">WEE<span>INFO</span></span>
+          <span class="nav-brand-tagline">Digital Transformation</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#solutions" class="nav-link">Products</a></li>
+          <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+          <li><a href="index.html#services" class="nav-link">Services</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" onclick="window.print()" class="btn-outline-dark btn-sm-tpl">
+          <i class="fa-solid fa-file-pdf"></i> Download PDF
+        </button>
+        <a href="https://wa.me/919003610835?text=Hello%20WeeInfo,%20I%20reviewed%20your%20client%20portfolio%20and%20would%20like%20to%20discuss%20a%20project" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">
+          <i class="fa-brands fa-whatsapp"></i> Let's Talk
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Executive Portfolio Hero -->
+    <section class="pf-hero">
+      <div class="container">
+        <div class="pf-hero-inner">
+          <span class="pf-badge"><i class="fa-solid fa-briefcase"></i> Client Portfolio &amp; Capability Deck • 2026</span>
+          <h1>Wee Info Tech — Digital Product Portfolio</h1>
+          <p>
+            A curated showcase of our production turnkey platforms, enterprise ERPs, AI &amp; WhatsApp automation engines, and custom Flutter / .NET 8 / Next.js applications delivered for clients across India, UAE, Singapore, and global markets.
+          </p>
+
+          <div class="no-print" style="display:flex; justify-content:center; flex-wrap:wrap; gap:0.85rem;">
+            <button type="button" onclick="window.print()" class="btn-brand">
+              <i class="fa-solid fa-file-arrow-down"></i> Save / Print as Client PDF
+            </button>
+            <button type="button" onclick="sharePortfolio()" class="btn-outline-dark">
+              <i class="fa-solid fa-share-nodes"></i> Copy / Share Portfolio Link
+            </button>
+            <a href="https://wa.me/?text=Explore%20Wee%20Info%20Tech's%20Client%20Portfolio%20%E2%80%93%20https%3A%2F%2Fweeinfo.in%2Fportfolio.html" target="_blank" rel="noopener noreferrer" class="btn-outline-dark">
+              <i class="fa-brands fa-whatsapp" style="color:#16A34A;"></i> Share on WhatsApp
+            </a>
+          </div>
+          <div id="shareFeedback" class="no-print" style="margin-top:0.75rem; font-size:0.84rem; color:#0066FA; font-weight:600; display:none;"></div>
+
+          <div class="pf-kpi-bar">
+            <div class="pf-kpi-card">
+              <strong>12+</strong>
+              <span>Turnkey SaaS Platforms</span>
+            </div>
+            <div class="pf-kpi-card">
+              <strong>5+ Live</strong>
+              <span>Client Websites Delivered</span>
+            </div>
+            <div class="pf-kpi-card">
+              <strong>100%</strong>
+              <span>Source Code &amp; IP Ownership</span>
+            </div>
+            <div class="pf-kpi-card">
+              <strong>Global</strong>
+              <span>India • UAE • SG • US • UK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Live Client Websites Delivered -->
+    <section class="tpl-section tpl-section-soft" id="client-websites">
+      <div class="container">
+        <div class="tpl-split-head">
+          <h2>Live Client Websites Delivered</h2>
+          <div class="tpl-split-head-right">
+            <h4>Production Web Launches</h4>
+            <p>Explore live client websites designed, engineered, and launched by Wee Info Tech across EdTech, Healthcare, Aesthetics, Agency, and Non-Profit sectors.</p>
+          </div>
+        </div>
+
+        <div class="tpl-grid-3">
+          <!-- 1. Akumen by Q -->
+          <article class="pf-case-card">
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">EdTech • AI &amp; Cloud</span>
+                <span class="pf-deliverable" style="background:rgba(16,185,129,0.12); color:#059669;"><i class="fa-solid fa-circle-check"></i> Delivered • Live</span>
+              </div>
+              <h3>Akumen by Q</h3>
+              <p>AI, Cloud, and Data Engineering training platform featuring real-world project tracks, expert mentorship programs, and career support funnels.</p>
+              <div class="pf-actions">
+                <a href="https://www.akumenbyq.com/" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">
+                  Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Big Brand Solutions -->
+          <article class="pf-case-card">
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Creative &amp; Marketing Agency</span>
+                <span class="pf-deliverable" style="background:rgba(16,185,129,0.12); color:#059669;"><i class="fa-solid fa-circle-check"></i> Delivered • Live</span>
+              </div>
+              <h3>Big Brand Solutions</h3>
+              <p>High-conversion digital marketing and creative agency showcase built on Framer for branding, website development, SEO, and social growth services.</p>
+              <div class="pf-actions">
+                <a href="https://bigbrandsolutions.framer.website/" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">
+                  Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Aaroku Care -->
+          <article class="pf-case-card">
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Healthcare • Tamil Nadu</span>
+                <span class="pf-deliverable" style="background:rgba(16,185,129,0.12); color:#059669;"><i class="fa-solid fa-circle-check"></i> Delivered • Live</span>
+              </div>
+              <h3>Aaroku Care</h3>
+              <p>Doctor consultation and specialty treatment portal across Tamil Nadu with free consultation booking, insurance assistance, and No-Cost EMI support.</p>
+              <div class="pf-actions">
+                <a href="https://www.aarokucare.com/" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">
+                  Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. 3(H)REE Trust -->
+          <article class="pf-case-card">
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Environmental Non-Profit</span>
+                <span class="pf-deliverable" style="background:rgba(16,185,129,0.12); color:#059669;"><i class="fa-solid fa-circle-check"></i> Delivered • Live</span>
+              </div>
+              <h3>3(H)REE Trust</h3>
+              <p>Impact-driven sustainability and environmental restoration foundation website dedicated to protecting and healing Air, Water, and Land ecosystems.</p>
+              <div class="pf-actions">
+                <a href="https://3hreetrust.com/" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">
+                  Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Luxur Cosmed -->
+          <article class="pf-case-card">
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Skin &amp; Aesthetic Clinic • Chennai</span>
+                <span class="pf-deliverable" style="background:rgba(16,185,129,0.12); color:#059669;"><i class="fa-solid fa-circle-check"></i> Delivered • Live</span>
+              </div>
+              <h3>Luxur Cosmed</h3>
+              <p>Doctor-led dermatology, laser, hair restoration, and aesthetic cosmetology clinic website in Anna Nagar, Chennai with streamlined consultation booking.</p>
+              <div class="pf-actions">
+                <a href="https://www.luxurcosmed.com/" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">
+                  Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Portfolio Showcase -->
+    <section class="tpl-section">
+      <div class="container">
+        <div class="tpl-split-head">
+          <h2>Featured Platforms &amp; Client Case Studies</h2>
+          <div class="tpl-split-head-right">
+            <h4>Proven Architectures</h4>
+            <p>Every platform below is production-engineered and available for white-label deployment or custom extension.</p>
+          </div>
+        </div>
+
+        <div class="products-filter-bar no-print">
+          <button class="filter-pill active" data-pf="all" type="button">All Projects (12)</button>
+          <button class="filter-pill" data-pf="logistics" type="button">Logistics &amp; Mobility</button>
+          <button class="filter-pill" data-pf="saas" type="button">SaaS &amp; Bookings</button>
+          <button class="filter-pill" data-pf="ecommerce" type="button">Commerce &amp; Retail</button>
+          <button class="filter-pill" data-pf="ai" type="button">AI &amp; WhatsApp</button>
+          <button class="filter-pill" data-pf="enterprise" type="button">Enterprise &amp; Cloud</button>
+        </div>
+
+        <div class="pf-case-grid" id="portfolioGrid">
+          <!-- 1. Ominigo -->
+          <article class="pf-case-card" data-pf-cat="logistics enterprise ai">
+            <div class="pf-case-media">
+              <img src="assets/ominigo_logo.png" alt="Ominigo AI Logistics, Customs Clearance & Fleet ERP" style="object-fit:contain; background:#0A1324; padding:1.5rem;">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Logistics, Customs AI &amp; Fleet ERP</span>
+                <span class="pf-deliverable">.NET 8 + Flutter + K8s</span>
+              </div>
+              <h3>Ominigo™ – AI Logistics &amp; Customs ERP Suite</h3>
+              <p>Enterprise freight forwarding, customs clearance, and real-time fleet dispatch ERP with 60+ API modules, WhatsApp/Email AI booking extraction, Zoho Books sync, VAT billing, and HR payroll.</p>
+              <ul class="pf-highlights">
+                <li><i class="fa-solid fa-check"></i> AI/RAG document &amp; WhatsApp booking extraction with diagnostics</li>
+                <li><i class="fa-solid fa-check"></i> SignalR + Redis real-time GIS vehicle tracking &amp; digital POD</li>
+                <li><i class="fa-solid fa-check"></i> Multi-currency VAT invoices, purchase payables &amp; Zoho sync</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="ominigo.html" class="btn-outline-dark btn-sm-tpl">View Product Page</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20Ominigo" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. TurfMate -->
+          <article class="pf-case-card" data-pf-cat="saas">
+            <div class="pf-case-media">
+              <img src="assets/turfmate_product_logo.png" alt="TurfMate Sports Arena & Turf Booking Platform" style="object-fit:contain; background:#081810; padding:1.5rem;">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Sports Venue SaaS</span>
+                <span class="pf-deliverable">Flutter + Node.js + UPI</span>
+              </div>
+              <h3>TurfMate™ – Sports Arena &amp; Turf Booking Software</h3>
+              <p>Complete sports venue booking ecosystem uniting a player mobile app and turf partner dashboard with conflict-free slot locking, dynamic floodlight tariffs, and QR gate check-in.</p>
+              <ul class="pf-highlights">
+                <li><i class="fa-solid fa-check"></i> Real-time slot engine preventing simultaneous double bookings</li>
+                <li><i class="fa-solid fa-check"></i> UPI / Razorpay advance deposits, WhatsApp alerts &amp; QR tickets</li>
+                <li><i class="fa-solid fa-check"></i> Walk-in cash logging, maintenance blocks &amp; earnings reports</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="turfmate.html" class="btn-outline-dark btn-sm-tpl">View Product Page</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20TurfMate" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Modern Flowers -->
+          <article class="pf-case-card" data-pf-cat="ecommerce saas">
+            <div class="pf-case-media">
+              <img src="assets/modern_flowers_banner.jpg" alt="Modern Flowers Florist E-Commerce & Custom Garland Platform">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Floral E-Commerce &amp; Gifting</span>
+                <span class="pf-deliverable">Flutter + React + Multi-Flavor</span>
+              </div>
+              <h3>Modern Flowers™ – Florist &amp; Custom Garland Platform</h3>
+              <p>Multi-flavor white-label floral commerce suite with Android/iOS/Web apps, React + Vite storefront, interactive Custom Wedding Garland Designer, and florist vendor dashboard.</p>
+              <ul class="pf-highlights">
+                <li><i class="fa-solid fa-check"></i> Interactive Custom Garland Designer for weddings &amp; pooja</li>
+                <li><i class="fa-solid fa-check"></i> Scheduled delivery slots, wishlists &amp; real-time order tracking</li>
+                <li><i class="fa-solid fa-check"></i> JSON flavor configs supporting multiple distinct floral brands</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="modern-flowers.html" class="btn-outline-dark btn-sm-tpl">View Product Page</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20Modern%20Flowers" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. MotoBazaar -->
+          <article class="pf-case-card" data-pf-cat="logistics saas">
+            <div class="pf-case-media">
+              <img src="assets/motobazaar_showroom.jpg" alt="MotoBazaar Pre-Owned Bike Showroom & Live Video Platform">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Pre-Owned Auto Retail</span>
+                <span class="pf-deliverable">Flutter + Riverpod + Lottie</span>
+              </div>
+              <h3>MotoBazaar™ – Pre-Owned Bike Showroom &amp; Live App</h3>
+              <p>White-label pre-owned two-wheeler showroom platform featuring verified bike listings, live host video showcases &amp; 24/7 replays, and toggleable monthly group savings schemes.</p>
+              <ul class="pf-highlights">
+                <li><i class="fa-solid fa-check"></i> Verified used-bike inventory with smart budget &amp; model filters</li>
+                <li><i class="fa-solid fa-check"></i> Live showroom video broadcasts &amp; on-demand replay library</li>
+                <li><i class="fa-solid fa-check"></i> Modular BrandConfig engine &amp; optional Group Schemes tab</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="motobazaar.html" class="btn-outline-dark btn-sm-tpl">View Product Page</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20MotoBazaar" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. MotoSaaS -->
+          <article class="pf-case-card" data-pf-cat="enterprise saas">
+            <div class="pf-case-media">
+              <img src="assets/wee_info_automotive.png" alt="MotoSaaS Two-Wheeler Dealership 3D Showroom & ERP">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Automotive Dealership ERP</span>
+                <span class="pf-deliverable">Next.js 14 + .NET 8 + 3D GLB</span>
+              </div>
+              <h3>MotoSaaS™ – 3D Dealership &amp; Workshop Management</h3>
+              <p>Multi-tenant automotive dealership cloud platform with interactive 3D GLB vehicle showroom, dynamic RTO/EMI on-road quotation engine, sales CRM, and digital workshop job cards.</p>
+              <ul class="pf-highlights">
+                <li><i class="fa-solid fa-check"></i> Interactive 360° 3D GLB bike visualizer &amp; color switcher</li>
+                <li><i class="fa-solid fa-check"></i> Digital job cards, spare-parts inventory &amp; cashier billing</li>
+                <li><i class="fa-solid fa-check"></i> Multi-branch dealership hierarchy with Azure cloud hosting</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="index.html#solutions" class="btn-outline-dark btn-sm-tpl">View Overview</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20MotoSaaS" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. ConnectAI -->
+          <article class="pf-case-card" data-pf-cat="ai enterprise">
+            <div class="pf-case-media">
+              <img src="assets/avatar.png" alt="ConnectAI WhatsApp Business Automation Suite">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Conversational AI &amp; Meta API</span>
+                <span class="pf-deliverable">Next.js 15 + pgvector + RAG</span>
+              </div>
+              <h3>ConnectAI™ – WhatsApp Conversational Commerce</h3>
+              <p>Enterprise WhatsApp automation platform featuring visual React Flow bot builder, pgvector RAG knowledge agents, 3-pane multi-agent team inbox, and in-chat UPI checkouts.</p>
+              <ul class="pf-highlights">
+                <li><i class="fa-solid fa-check"></i> Official Meta Cloud API v21.0 with drag-and-drop flow canvas</li>
+                <li><i class="fa-solid fa-check"></i> AI agents grounded on company PDFs, catalogs &amp; FAQs</li>
+                <li><i class="fa-solid fa-check"></i> Automated drip campaigns &amp; in-chat Razorpay UPI payments</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="index.html#solutions" class="btn-outline-dark btn-sm-tpl">View Overview</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20ConnectAI" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. UrbanAssure -->
+          <article class="pf-case-card" data-pf-cat="logistics saas">
+            <div class="pf-case-media">
+              <img src="assets/urbanassure_app_logo.png" alt="UrbanAssure On-Demand Field Services & Roadside Towing" style="object-fit:contain; background:#0A1220; padding:1.5rem;">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Field Services &amp; Roadside SOS</span>
+                <span class="pf-deliverable">Flutter + Node.js + WebSockets</span>
+              </div>
+              <h3>UrbanAssure™ – Doorstep Trades &amp; Emergency Towing</h3>
+              <p>Two-sided on-demand marketplace connecting customers and motorists with verified technicians and 24/7 roadside breakdown tow trucks with live GPS ETA tracking.</p>
+              <ul class="pf-highlights">
+                <li><i class="fa-solid fa-check"></i> Live GPS technician dispatch, KYC onboarding &amp; digital billing</li>
+                <li><i class="fa-solid fa-check"></i> 24/7 emergency roadside assistance &amp; flatbed towing flow</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="index.html#solutions" class="btn-outline-dark btn-sm-tpl">View Overview</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20UrbanAssure" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. FreshGo -->
+          <article class="pf-case-card" data-pf-cat="ecommerce logistics">
+            <div class="pf-case-media">
+              <img src="assets/employee_delivery_management.jpeg" alt="FreshGo Hyperlocal Quick-Commerce & POS">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Hyperlocal Quick-Commerce</span>
+                <span class="pf-deliverable">Flutter + Node.js + Redis POS</span>
+              </div>
+              <h3>FreshGo™ / RetailSync – Quick-Commerce &amp; POS</h3>
+              <p>Multi-store grocery and specialty retail delivery platform uniting customer mobile apps, real-time branch SKU sync, automated rider routing, and multi-branch cashier POS.</p>
+              <ul class="pf-highlights">
+                <li><i class="fa-solid fa-check"></i> 15-minute hyperlocal checkout &amp; dark-store dispatch engine</li>
+                <li><i class="fa-solid fa-check"></i> Dedicated customer app, store POS &amp; delivery partner app</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="index.html#solutions" class="btn-outline-dark btn-sm-tpl">View Overview</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20FreshGo" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. ElectConnect -->
+          <article class="pf-case-card" data-pf-cat="enterprise saas">
+            <div class="pf-case-media">
+              <img src="assets/election_digital_platform.png" alt="ElectConnect Constituency Analytics & Field Cadre Platform">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Civic Tech &amp; GIS Analytics</span>
+                <span class="pf-deliverable">React GIS + Native Android</span>
+              </div>
+              <h3>ElectConnect™ – Election Campaign Intelligence</h3>
+              <p>Constituency GIS mapping, booth-level voter sentiment dashboards, offline-first Android GPS cadre surveys, and bulk regional WhatsApp &amp; IVR outreach.</p>
+              <div class="pf-actions">
+                <a href="index.html#solutions" class="btn-outline-dark btn-sm-tpl">View Overview</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20ElectConnect" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Enterprise ERP -->
+          <article class="pf-case-card" data-pf-cat="enterprise">
+            <div class="pf-case-media">
+              <img src="assets/admin_portal.jpeg" alt="Enterprise ERP & Operations Suite">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Enterprise Operations</span>
+                <span class="pf-deliverable">Next.js 15 + .NET Core + PG</span>
+              </div>
+              <h3>Enterprise ERP &amp; BI Operations Suite</h3>
+              <p>Multi-tenant operations platform with granular RBAC, multi-stage approval workflows, warehouse inventory, GST/VAT billing, executive BI charts, and field staff mobile app.</p>
+              <div class="pf-actions">
+                <a href="index.html#solutions" class="btn-outline-dark btn-sm-tpl">View Overview</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20Enterprise%20ERP" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Edge AI -->
+          <article class="pf-case-card" data-pf-cat="ai enterprise">
+            <div class="pf-case-media">
+              <img src="assets/roadaider-app.png" alt="Edge AI & Industrial Computer Vision Suite">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Applied AI &amp; Edge Vision</span>
+                <span class="pf-deliverable">YOLO ONNX + Gemini Nano + Dify</span>
+              </div>
+              <h3>Edge AI &amp; Industrial Computer Vision Suite</h3>
+              <p>On-device Gemini Nano offline mobile intelligence, real-time YOLO ONNX industrial visual defect inspection, and Dify RAG knowledge pipelines with WebSocket alerts.</p>
+              <div class="pf-actions">
+                <a href="index.html#solutions" class="btn-outline-dark btn-sm-tpl">View Overview</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20would%20like%20a%20demo%20of%20Edge%20AI" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. High-Throughput Microservices -->
+          <article class="pf-case-card" data-pf-cat="enterprise">
+            <div class="pf-case-media">
+              <img src="assets/fts-fleet-app.png" alt="High-Throughput .NET 8 Microservice Workers">
+            </div>
+            <div class="pf-case-body">
+              <div class="pf-case-meta">
+                <span class="pf-cat">Cloud Microservices</span>
+                <span class="pf-deliverable">.NET 8 + Docker + Redis</span>
+              </div>
+              <h3>High-Throughput Microservice Worker Pipelines</h3>
+              <p>Containerized .NET 8 background workers processing millions of daily transactional emails, IMAP/SMTP ingestion, webhooks, and message queues with Polly retries and Prometheus telemetry.</p>
+              <div class="pf-actions">
+                <a href="index.html#solutions" class="btn-outline-dark btn-sm-tpl">View Overview</a>
+                <a href="https://wa.me/919003610835?text=Hi%20WeeInfo,%20I%20want%20info%20on%20Microservices" target="_blank" rel="noopener noreferrer" class="btn-brand btn-sm-tpl">Request Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technology Stack Matrix -->
+    <section class="tpl-section tpl-section-soft">
+      <div class="container">
+        <div class="tpl-split-head">
+          <h2>Enterprise Technology Stack</h2>
+          <div class="tpl-split-head-right">
+            <h4>Modern, Maintainable &amp; Scalable</h4>
+            <p>We architect every product using industry-standard frameworks so your internal or partner teams can scale effortlessly.</p>
+          </div>
+        </div>
+
+        <div class="pf-stack-grid">
+          <div class="pf-stack-box">
+            <h3><i class="fa-solid fa-mobile-screen-button"></i> Mobile &amp; Web</h3>
+            <div class="product-tech-stack" style="margin-bottom:0;">
+              <span class="tech-tag">Flutter</span><span class="tech-tag">Kotlin Android</span><span class="tech-tag">Swift iOS</span><span class="tech-tag">Next.js 15</span><span class="tech-tag">React + Vite</span><span class="tech-tag">Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="pf-stack-box">
+            <h3><i class="fa-solid fa-server"></i> Backend &amp; APIs</h3>
+            <div class="product-tech-stack" style="margin-bottom:0;">
+              <span class="tech-tag">.NET 8 / C#</span><span class="tech-tag">Node.js / Express</span><span class="tech-tag">SignalR</span><span class="tech-tag">gRPC</span><span class="tech-tag">FastAPI</span><span class="tech-tag">WebSockets</span>
+            </div>
+          </div>
+          <div class="pf-stack-box">
+            <h3><i class="fa-solid fa-database"></i> Data &amp; Cloud</h3>
+            <div class="product-tech-stack" style="margin-bottom:0;">
+              <span class="tech-tag">PostgreSQL</span><span class="tech-tag">SQL Server</span><span class="tech-tag">Redis</span><span class="tech-tag">Elasticsearch</span><span class="tech-tag">Docker</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">Azure / Render</span>
+            </div>
+          </div>
+          <div class="pf-stack-box">
+            <h3><i class="fa-solid fa-brain"></i> AI &amp; Integrations</h3>
+            <div class="product-tech-stack" style="margin-bottom:0;">
+              <span class="tech-tag">RAG / pgvector</span><span class="tech-tag">Meta WhatsApp API</span><span class="tech-tag">YOLO ONNX</span><span class="tech-tag">Gemini Nano</span><span class="tech-tag">Zoho Books</span><span class="tech-tag">Razorpay UPI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Delivery Process -->
+    <section class="tpl-section">
+      <div class="container">
+        <div class="tpl-split-head">
+          <h2>How We Deliver Your Project</h2>
+          <div class="tpl-split-head-right">
+            <h4>Transparent 4-Stage Delivery</h4>
+            <p>Structured milestones, weekly live demos, and complete source code ownership on completion.</p>
+          </div>
+        </div>
+
+        <div class="pf-process-grid">
+          <div class="pf-process-step">
+            <div class="pf-step-badge">01</div>
+            <h3 style="font-size:1.05rem; margin-bottom:0.45rem;">Discovery &amp; Demo</h3>
+            <p style="font-size:0.88rem; margin:0;">Live walkthrough of matching turnkey products or scoping of custom workflows and APIs.</p>
+          </div>
+          <div class="pf-process-step">
+            <div class="pf-step-badge">02</div>
+            <h3 style="font-size:1.05rem; margin-bottom:0.45rem;">Branding &amp; Architecture</h3>
+            <p style="font-size:0.88rem; margin:0;">Tailor UI/UX, brand themes, database schema, payment gateways, and cloud setup.</p>
+          </div>
+          <div class="pf-process-step">
+            <div class="pf-step-badge">03</div>
+            <h3 style="font-size:1.05rem; margin-bottom:0.45rem;">Sprint Build &amp; QA</h3>
+            <p style="font-size:0.88rem; margin:0;">Iterative builds with staging previews, device testing, and security verification.</p>
+          </div>
+          <div class="pf-process-step">
+            <div class="pf-step-badge">04</div>
+            <h3 style="font-size:1.05rem; margin-bottom:0.45rem;">Launch &amp; 100% IP</h3>
+            <p style="font-size:0.88rem; margin:0;">Store publishing, cloud go-live, team training, full source code handover, and SLA support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Client CTA Banner -->
+    <section class="tpl-plans-band" style="padding:4rem 0;">
+      <div class="container" style="text-align:center; max-width:780px;">
+        <span style="font-size:0.82rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; opacity:0.9;">Start Your Project</span>
+        <h2 style="color:#FFFFFF !important; font-size:clamp(1.75rem, 3vw, 2.35rem); margin:0.5rem 0 1rem;">
+          Want a Live Walkthrough of Any Platform?
+        </h2>
+        <p style="color:#E0F2FE !important; font-size:1rem; margin-bottom:1.75rem; line-height:1.7;">
+          Contact Wee Info Tech directly to schedule a live product demo, request a customized RFP proposal, or discuss white-label licensing.
+        </p>
+        <div class="no-print" style="display:flex; justify-content:center; flex-wrap:wrap; gap:0.85rem; margin-bottom:1.75rem;">
+          <a href="https://wa.me/919003610835?text=Hello%20WeeInfo,%20I%20would%20like%20to%20schedule%20a%20live%20portfolio%20demo" target="_blank" rel="noopener noreferrer" class="btn-outline-dark" style="border-color:#FFF;">
+            <i class="fa-brands fa-whatsapp" style="color:#16A34A;"></i> Chat on WhatsApp
+          </a>
+          <a href="index.html#contact" class="btn-outline-dark" style="background:rgba(255,255,255,0.12); color:#FFF !important; border-color:rgba(255,255,255,0.4);">
+            <i class="fa-solid fa-paper-plane"></i> Request Technical Quote
+          </a>
+        </div>
+        <div style="font-size:0.92rem; color:#FFFFFF;">
+          <strong>Email:</strong> <a href="mailto:weeinfo2@gmail.com" style="color:#FFFFFF; text-decoration:underline;">weeinfo2@gmail.com</a> &nbsp;|&nbsp;
+          <strong>Phone:</strong> <a href="tel:+919003610835" style="color:#FFFFFF;">+91 90036 10835</a> / <a href="tel:+918015581405" style="color:#FFFFFF;">+91 80155 81405</a> &nbsp;|&nbsp;
+          <strong>Web:</strong> <a href="https://weeinfo.in/" style="color:#FFFFFF;">weeinfo.in</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="padding:2.5rem 0;">
+    <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; font-size:0.88rem; color:#94A3B8;">
+      <p>&copy; 2026 Wee Info Tech (weeinfo.in) • Madurai, Tamil Nadu, India. All rights reserved.</p>
+      <div class="no-print" style="display:flex; gap:1.5rem;">
+        <a href="index.html">Home</a>
+        <a href="ominigo.html">Ominigo™</a>
+        <a href="turfmate.html">TurfMate™</a>
+        <a href="modern-flowers.html">Modern Flowers™</a>
+        <a href="motobazaar.html">MotoBazaar™</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Portfolio Category Filter
+    document.querySelectorAll('[data-pf]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-pf]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-pf');
+        document.querySelectorAll('.pf-case-card').forEach(card => {
+          const cats = card.getAttribute('data-pf-cat') || '';
+          card.style.display = (filter === 'all' || cats.includes(filter)) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Share / Copy Portfolio Link
+    async function sharePortfolio() {
+      const shareUrl = 'https://weeinfo.in/portfolio.html';
+      const fb = document.getElementById('shareFeedback');
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: 'Wee Info Tech – Client Portfolio',
+            text: 'Explore Wee Info Tech’s turnkey platforms & software case studies.',
+            url: shareUrl
+          });
+          return;
+        } catch (e) {}
+      }
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+        fb.textContent = 'Portfolio link copied: ' + shareUrl;
+        fb.style.display = 'block';
+        setTimeout(() => { fb.style.display = 'none'; }, 3500);
+      } catch (e) {
+        prompt('Copy portfolio link:', shareUrl);
+      }
+    }
+  </script>
+</body>
+</html>
