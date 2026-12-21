@@ -37,6 +37,35 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // 2b. Products Dropdown Toggle & Deep-Link Filter Reset
+  document.querySelectorAll('.nav-dropdown-trigger').forEach(trigger => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const dd = trigger.closest('.nav-dropdown');
+      const isOpen = dd.classList.contains('open');
+      document.querySelectorAll('.nav-dropdown').forEach(el => el.classList.remove('open'));
+      if (!isOpen) dd.classList.add('open');
+    });
+  });
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.nav-dropdown').forEach(el => el.classList.remove('open'));
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.nav-dropdown').forEach(el => el.classList.remove('open'));
+    }
+  });
+  document.querySelectorAll('a[href*="#product-"]').forEach(link => {
+    link.addEventListener('click', () => {
+      document.querySelectorAll('.nav-dropdown').forEach(el => el.classList.remove('open'));
+      const allBtn = document.querySelector('.filter-pill[data-filter="all"]');
+      if (allBtn && !allBtn.classList.contains('active')) {
+        allBtn.click();
+      }
+    });
+  });
+
   // 3. Category Filter Tabs for Turnkey Products
   const filterPills = document.querySelectorAll('.filter-pill');
   const productCards = document.querySelectorAll('.product-card');

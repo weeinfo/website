@@ -110,7 +110,38 @@
       <nav aria-label="Main Navigation">
         <ul class="nav-menu">
           <li><a href="#" class="nav-link active">Home</a></li>
-          <li><a href="#solutions" class="nav-link">Products</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+              Products <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="nav-dropdown-panel" role="menu">
+              <div class="nav-dropdown-card">
+                <div class="nav-dropdown-head">
+                  <span>All 13 Turnkey Products</span>
+                  <a href="#solutions">View Grid &rarr;</a>
+                </div>
+                <div class="nav-dropdown-grid">
+                  <a href="ominigo.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-truck-fast"></i></span><span class="nav-dropdown-text"><strong>Ominigo™ <span class="nav-dropdown-badge">Page</span></strong><small>Logistics &amp; Customs ERP</small></span></a>
+                  <a href="turfmate.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-futbol"></i></span><span class="nav-dropdown-text"><strong>TurfMate™ <span class="nav-dropdown-badge">Page</span></strong><small>Turf &amp; Arena Booking</small></span></a>
+                  <a href="modern-flowers.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-spa"></i></span><span class="nav-dropdown-text"><strong>Modern Flowers™ <span class="nav-dropdown-badge">Page</span></strong><small>Florist &amp; Garland Suite</small></span></a>
+                  <a href="motobazaar.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-motorcycle"></i></span><span class="nav-dropdown-text"><strong>MotoBazaar™ <span class="nav-dropdown-badge">Page</span></strong><small>Pre-Owned Bike Showroom</small></span></a>
+                  <a href="#product-tnnow" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-newspaper"></i></span><span class="nav-dropdown-text"><strong>TN NOW™ <span class="nav-dropdown-badge apk">APK</span></strong><small>Local News &amp; Civic App</small></span></a>
+                  <a href="#product-motosaas" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-cube"></i></span><span class="nav-dropdown-text"><strong>MotoSaaS™</strong><small>3D Dealership ERP</small></span></a>
+                  <a href="#product-connectai" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-brands fa-whatsapp"></i></span><span class="nav-dropdown-text"><strong>ConnectAI™</strong><small>WhatsApp AI Automation</small></span></a>
+                  <a href="#product-urbanassure" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-wrench"></i></span><span class="nav-dropdown-text"><strong>UrbanAssure™</strong><small>Field Services &amp; Towing</small></span></a>
+                  <a href="#product-electconnect" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-landmark"></i></span><span class="nav-dropdown-text"><strong>ElectConnect™</strong><small>Civic Tech &amp; GIS</small></span></a>
+                  <a href="#product-freshgo" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-basket-shopping"></i></span><span class="nav-dropdown-text"><strong>FreshGo™</strong><small>Quick-Commerce &amp; POS</small></span></a>
+                  <a href="#product-erp" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-building"></i></span><span class="nav-dropdown-text"><strong>Enterprise ERP</strong><small>Operations &amp; CRM Suite</small></span></a>
+                  <a href="#product-edgeai" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-brain"></i></span><span class="nav-dropdown-text"><strong>Edge AI &amp; Vision</strong><small>YOLO ONNX &amp; Gemini Nano</small></span></a>
+                  <a href="#product-emailworkers" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-server"></i></span><span class="nav-dropdown-text"><strong>Microservice Workers</strong><small>High-Throughput Queues</small></span></a>
+                </div>
+                <div class="nav-dropdown-footer">
+                  <a href="#solutions"><i class="fa-solid fa-grip"></i> Browse All Products</a>
+                  <a href="portfolio.html"><i class="fa-solid fa-briefcase"></i> Client Portfolio &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </li>
           <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
           <li><a href="#services" class="nav-link">Services</a></li>
           <li><a href="#why-us" class="nav-link">About Us</a></li>
@@ -134,8 +165,25 @@
       <button class="modal-close-btn" id="closeDrawer" type="button" aria-label="Close Mobile Menu" style="color:#0F172A;">&times;</button>
       <div style="padding: 3rem 1.5rem 1.5rem;">
         <h3 style="margin-bottom: 1.5rem; font-size: 1.15rem; color:#0F172A;">Navigation</h3>
-        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
-          <li><a href="#solutions" class="mobile-nav-link" style="font-size: 1rem; color:#334155;">Turnkey Products</a></li>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem;">
+          <li>
+            <a href="#solutions" class="mobile-nav-link" style="font-size: 1rem; color:#0F172A; font-weight:700;">All Products (13)</a>
+            <ul class="mobile-products-list">
+              <li><a href="ominigo.html" class="mobile-nav-link"><i class="fa-solid fa-truck-fast"></i> Ominigo™ Logistics ERP</a></li>
+              <li><a href="turfmate.html" class="mobile-nav-link"><i class="fa-solid fa-futbol"></i> TurfMate™ Arena Booking</a></li>
+              <li><a href="modern-flowers.html" class="mobile-nav-link"><i class="fa-solid fa-spa"></i> Modern Flowers™</a></li>
+              <li><a href="motobazaar.html" class="mobile-nav-link"><i class="fa-solid fa-motorcycle"></i> MotoBazaar™ Showroom</a></li>
+              <li><a href="#product-tnnow" class="mobile-nav-link"><i class="fa-solid fa-newspaper"></i> TN NOW™ Local News</a></li>
+              <li><a href="#product-motosaas" class="mobile-nav-link"><i class="fa-solid fa-cube"></i> MotoSaaS™ Dealership</a></li>
+              <li><a href="#product-connectai" class="mobile-nav-link"><i class="fa-brands fa-whatsapp"></i> ConnectAI™ WhatsApp</a></li>
+              <li><a href="#product-urbanassure" class="mobile-nav-link"><i class="fa-solid fa-wrench"></i> UrbanAssure™ Field</a></li>
+              <li><a href="#product-electconnect" class="mobile-nav-link"><i class="fa-solid fa-landmark"></i> ElectConnect™ Civic</a></li>
+              <li><a href="#product-freshgo" class="mobile-nav-link"><i class="fa-solid fa-basket-shopping"></i> FreshGo™ Quick-Commerce</a></li>
+              <li><a href="#product-erp" class="mobile-nav-link"><i class="fa-solid fa-building"></i> Enterprise ERP &amp; CRM</a></li>
+              <li><a href="#product-edgeai" class="mobile-nav-link"><i class="fa-solid fa-brain"></i> Edge AI &amp; Vision</a></li>
+              <li><a href="#product-emailworkers" class="mobile-nav-link"><i class="fa-solid fa-server"></i> Microservice Workers</a></li>
+            </ul>
+          </li>
           <li><a href="portfolio.html" class="mobile-nav-link" style="font-size: 1rem; color:#334155;">Client Portfolio</a></li>
           <li><a href="#services" class="mobile-nav-link" style="font-size: 1rem; color:#334155;">Engineering Services</a></li>
           <li><a href="#why-us" class="mobile-nav-link" style="font-size: 1rem; color:#334155;">About Wee Info Tech</a></li>
@@ -216,7 +264,7 @@
 
         <div class="products-grid" id="productsGrid">
           <!-- 1. Ominigo -->
-          <article class="product-card" data-category="mobility enterprise ai">
+          <article id="product-ominigo" class="product-card" data-category="mobility enterprise ai">
             <div class="product-image-box">
               <img src="assets/ominigo_logo.png" alt="Ominigo AI Logistics, Customs Clearance and Fleet ERP Suite" loading="lazy" style="object-fit:contain; background:#0A1324; padding:1.25rem;">
               <span class="product-badge-overlay"><i class="fa-solid fa-truck-fast"></i> Logistics &amp; Customs ERP</span>
@@ -241,7 +289,7 @@
           </article>
 
           <!-- 2. TurfMate -->
-          <article class="product-card" data-category="saas">
+          <article id="product-turfmate" class="product-card" data-category="saas">
             <div class="product-image-box">
               <img src="assets/turfmate_product_logo.png" alt="TurfMate Sports Arena and Turf Booking Platform" loading="lazy" style="object-fit:contain; background:#081810; padding:1.2rem;">
               <span class="product-badge-overlay"><i class="fa-solid fa-futbol"></i> Sports Venue SaaS</span>
@@ -266,7 +314,7 @@
           </article>
 
           <!-- 3. Modern Flowers -->
-          <article class="product-card" data-category="ecommerce saas">
+          <article id="product-modernflowers" class="product-card" data-category="ecommerce saas">
             <div class="product-image-box">
               <img src="assets/modern_flowers_banner.jpg" alt="Modern Flowers Florist E-Commerce and Custom Garland Designer Platform" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-solid fa-spa"></i> Floral Commerce</span>
@@ -291,7 +339,7 @@
           </article>
 
           <!-- 4. TN NOW (Local News App) -->
-          <article class="product-card" data-category="news saas">
+          <article id="product-tnnow" class="product-card" data-category="news saas">
             <div class="product-image-box">
               <img src="assets/tn_now_logo.png" alt="TN NOW Local News and Hyperlocal Discovery App" loading="lazy" style="object-fit:contain; background:#050B16; padding:1rem;">
               <span class="product-badge-overlay"><i class="fa-solid fa-newspaper"></i> Local News App</span>
@@ -318,7 +366,7 @@
           </article>
 
           <!-- 5. MotoBazaar -->
-          <article class="product-card" data-category="mobility saas">
+          <article id="product-motobazaar" class="product-card" data-category="mobility saas">
             <div class="product-image-box">
               <img src="assets/motobazaar_showroom.jpg" alt="MotoBazaar Pre-Owned Two-Wheeler Showroom Platform" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-solid fa-motorcycle"></i> Used-Bike SaaS</span>
@@ -343,7 +391,7 @@
           </article>
 
           <!-- 5. MotoSaaS -->
-          <article class="product-card" data-category="enterprise saas">
+          <article id="product-motosaas" class="product-card" data-category="enterprise saas">
             <div class="product-image-box">
               <img src="assets/wee_info_automotive.png" alt="MotoSaaS Automotive Dealership Management System" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-solid fa-motorcycle"></i> Automotive SaaS</span>
@@ -368,7 +416,7 @@
           </article>
 
           <!-- 6. ConnectAI -->
-          <article class="product-card" data-category="ai enterprise">
+          <article id="product-connectai" class="product-card" data-category="ai enterprise">
             <div class="product-image-box">
               <img src="assets/avatar.png" alt="ConnectAI WhatsApp Business Automation" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-brands fa-whatsapp"></i> Conversational AI</span>
@@ -393,7 +441,7 @@
           </article>
 
           <!-- 7. UrbanAssure -->
-          <article class="product-card" data-category="saas mobility">
+          <article id="product-urbanassure" class="product-card" data-category="saas mobility">
             <div class="product-image-box">
               <img src="assets/urbanassure_app_logo.png" alt="UrbanAssure Field Services Platform" loading="lazy" style="object-fit:contain; background:#0A1220; padding:1.2rem;">
               <span class="product-badge-overlay"><i class="fa-solid fa-wrench"></i> Field Services</span>
@@ -418,7 +466,7 @@
           </article>
 
           <!-- 8. ElectConnect -->
-          <article class="product-card" data-category="enterprise saas">
+          <article id="product-electconnect" class="product-card" data-category="enterprise saas">
             <div class="product-image-box">
               <img src="assets/election_digital_platform.png" alt="ElectConnect Election Digital Platform" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-solid fa-landmark"></i> Civic Tech</span>
@@ -443,7 +491,7 @@
           </article>
 
           <!-- 9. FreshGo -->
-          <article class="product-card" data-category="ecommerce mobility">
+          <article id="product-freshgo" class="product-card" data-category="ecommerce mobility">
             <div class="product-image-box">
               <img src="assets/employee_delivery_management.jpeg" alt="FreshGo Hyperlocal Quick-Commerce Platform" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-solid fa-basket-shopping"></i> Quick-Commerce</span>
@@ -468,7 +516,7 @@
           </article>
 
           <!-- 10. Enterprise ERP -->
-          <article class="product-card" data-category="enterprise">
+          <article id="product-erp" class="product-card" data-category="enterprise">
             <div class="product-image-box">
               <img src="assets/admin_portal.jpeg" alt="Enterprise ERP & Operations Suite" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-solid fa-building"></i> Enterprise ERP</span>
@@ -493,7 +541,7 @@
           </article>
 
           <!-- 11. Edge AI -->
-          <article class="product-card" data-category="ai enterprise">
+          <article id="product-edgeai" class="product-card" data-category="ai enterprise">
             <div class="product-image-box">
               <img src="assets/roadaider-app.png" alt="Edge AI & Computer Vision Suite" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-solid fa-brain"></i> Applied AI</span>
@@ -518,7 +566,7 @@
           </article>
 
           <!-- 12. Microservice Workers -->
-          <article class="product-card" data-category="enterprise">
+          <article id="product-emailworkers" class="product-card" data-category="enterprise">
             <div class="product-image-box">
               <img src="assets/fts-fleet-app.png" alt="High-Throughput Microservice Workers" loading="lazy">
               <span class="product-badge-overlay"><i class="fa-solid fa-server"></i> Microservices</span>
@@ -954,7 +1002,7 @@
   <!-- 12. Deep Dark Footer (Template Footer Bar) -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-top">
+      <div class="footer-top footer-top-wide">
         <div class="footer-brand">
           <img src="assets/logo/wee-info-tech-horizontal-tagline-reversed.svg" alt="Wee Info Tech" style="height:48px; width:auto; margin-bottom:1rem;">
           <p style="font-size:0.88rem; line-height:1.7; color:#94A3B8;">
@@ -964,14 +1012,20 @@
 
         <div>
           <h4 class="footer-col-title">Products</h4>
-          <ul class="footer-links">
+          <ul class="footer-links footer-links-2col">
             <li><a href="ominigo.html">Ominigo™ Logistics ERP</a></li>
             <li><a href="turfmate.html">TurfMate™ Arena Booking</a></li>
-            <li><a href="modern-flowers.html">Modern Flowers™ Floral Suite</a></li>
-            <li><a href="motobazaar.html">MotoBazaar™ Bike Showroom</a></li>
-            <li><a href="#solutions" class="view-product-btn" data-product="tnnow">TN NOW™ Local News App</a></li>
-            <li><a href="#solutions" class="view-product-btn" data-product="motosaas">MotoSaaS™ Dealership</a></li>
-            <li><a href="#solutions" class="view-product-btn" data-product="connectai">ConnectAI™ WhatsApp</a></li>
+            <li><a href="modern-flowers.html">Modern Flowers™ Suite</a></li>
+            <li><a href="motobazaar.html">MotoBazaar™ Bike App</a></li>
+            <li><a href="#product-tnnow">TN NOW™ Local News</a></li>
+            <li><a href="#product-motosaas">MotoSaaS™ Dealership</a></li>
+            <li><a href="#product-connectai">ConnectAI™ WhatsApp</a></li>
+            <li><a href="#product-urbanassure">UrbanAssure™ Field</a></li>
+            <li><a href="#product-electconnect">ElectConnect™ Civic</a></li>
+            <li><a href="#product-freshgo">FreshGo™ Quick-Commerce</a></li>
+            <li><a href="#product-erp">Enterprise ERP &amp; CRM</a></li>
+            <li><a href="#product-edgeai">Edge AI &amp; Vision</a></li>
+            <li><a href="#product-emailworkers">Microservice Workers</a></li>
           </ul>
         </div>
 

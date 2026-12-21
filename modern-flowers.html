@@ -210,8 +210,33 @@
       <nav aria-label="Main Navigation">
         <ul class="nav-menu">
           <li><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link nav-dropdown-trigger active" aria-haspopup="true" aria-expanded="false">
+              Products <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="nav-dropdown-panel" role="menu">
+              <div class="nav-dropdown-card">
+                <div class="nav-dropdown-head"><span>All 13 Turnkey Products</span><a href="index.html#solutions">View Grid &rarr;</a></div>
+                <div class="nav-dropdown-grid">
+                  <a href="ominigo.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-truck-fast"></i></span><span class="nav-dropdown-text"><strong>Ominigo™ <span class="nav-dropdown-badge">Page</span></strong><small>Logistics &amp; Customs ERP</small></span></a>
+                  <a href="turfmate.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-futbol"></i></span><span class="nav-dropdown-text"><strong>TurfMate™ <span class="nav-dropdown-badge">Page</span></strong><small>Turf &amp; Arena Booking</small></span></a>
+                  <a href="modern-flowers.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-spa"></i></span><span class="nav-dropdown-text"><strong>Modern Flowers™ <span class="nav-dropdown-badge">Page</span></strong><small>Florist &amp; Garland Suite</small></span></a>
+                  <a href="motobazaar.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-motorcycle"></i></span><span class="nav-dropdown-text"><strong>MotoBazaar™ <span class="nav-dropdown-badge">Page</span></strong><small>Pre-Owned Bike Showroom</small></span></a>
+                  <a href="index.html#product-tnnow" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-newspaper"></i></span><span class="nav-dropdown-text"><strong>TN NOW™ <span class="nav-dropdown-badge apk">APK</span></strong><small>Local News &amp; Civic App</small></span></a>
+                  <a href="index.html#product-motosaas" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-cube"></i></span><span class="nav-dropdown-text"><strong>MotoSaaS™</strong><small>3D Dealership ERP</small></span></a>
+                  <a href="index.html#product-connectai" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-brands fa-whatsapp"></i></span><span class="nav-dropdown-text"><strong>ConnectAI™</strong><small>WhatsApp AI Automation</small></span></a>
+                  <a href="index.html#product-urbanassure" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-wrench"></i></span><span class="nav-dropdown-text"><strong>UrbanAssure™</strong><small>Field Services &amp; Towing</small></span></a>
+                  <a href="index.html#product-electconnect" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-landmark"></i></span><span class="nav-dropdown-text"><strong>ElectConnect™</strong><small>Civic Tech &amp; GIS</small></span></a>
+                  <a href="index.html#product-freshgo" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-basket-shopping"></i></span><span class="nav-dropdown-text"><strong>FreshGo™</strong><small>Quick-Commerce &amp; POS</small></span></a>
+                  <a href="index.html#product-erp" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-building"></i></span><span class="nav-dropdown-text"><strong>Enterprise ERP</strong><small>Operations &amp; CRM Suite</small></span></a>
+                  <a href="index.html#product-edgeai" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-brain"></i></span><span class="nav-dropdown-text"><strong>Edge AI &amp; Vision</strong><small>YOLO ONNX &amp; Gemini Nano</small></span></a>
+                  <a href="index.html#product-emailworkers" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-server"></i></span><span class="nav-dropdown-text"><strong>Microservice Workers</strong><small>High-Throughput Queues</small></span></a>
+                </div>
+                <div class="nav-dropdown-footer"><a href="index.html#solutions"><i class="fa-solid fa-grip"></i> Browse All Products</a><a href="portfolio.html"><i class="fa-solid fa-briefcase"></i> Client Portfolio &rarr;</a></div>
+              </div>
+            </div>
+          </li>
           <li><a href="#features" class="nav-link">Features</a></li>
-          <li><a href="#solutions" class="nav-link">Solutions</a></li>
           <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
           <li><a href="#faq" class="nav-link">FAQs</a></li>
         </ul>
@@ -755,6 +780,12 @@
         });
       }
     });
+  </script>
+  <script>
+    document.querySelectorAll('.nav-dropdown-trigger').forEach(btn => {
+      btn.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); const dd = btn.closest('.nav-dropdown'); const open = dd.classList.contains('open'); document.querySelectorAll('.nav-dropdown').forEach(el => el.classList.remove('open')); if (!open) dd.classList.add('open'); });
+    });
+    document.addEventListener('click', () => document.querySelectorAll('.nav-dropdown').forEach(el => el.classList.remove('open')));
   </script>
 </body>
 </html>
