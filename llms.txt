@@ -33,6 +33,12 @@
 - **Key Modules:** Verified pre-owned two-wheeler catalog, live host video showcases & 24/7 replays, optional modular monthly Group Savings Schemes with winner celebrations, customer profiles, and BrandConfig white-label theming.
 - **Tech Stack:** Flutter (Mobile & Web), Riverpod, Lottie Animations, BrandConfig.
 
+### 0d. TN NOW™ – Local News & Hyperlocal Discovery App
+- **Category:** Local News, Short News & Civic Discovery Mobile App
+- **Key Modules:** District-first Tamil Nadu news feeds, short news, video reel embeds (YouTube, Instagram, Facebook, X), citizen submissions, automated Tamil/English moderation, contributor trust scores, multilingual tsvector search, and IT Rules 2021 grievance redressal portal.
+- **Tech Stack:** Flutter (Riverpod, GoRouter, Dio), Go 1.22, PostgreSQL 16, Redis 7, Cloudflare R2, Docker.
+- **Direct APK Download:** https://weeinfo.in/assets/downloads/TN-NOW-Local-News.apk
+
 ### 1. MotoSaaS™ – Two-Wheeler Dealership & 3D Showroom Platform
 - **Category:** Automotive SaaS & Dealership ERP
 - **Key Modules:** 3D GLB vehicle visualizer (Draco compression, 360° orbital presets), dynamic on-road quotation engine (RTO, state taxes, insurance, EMI), sales CRM pipeline with test-ride license verification, digital workshop job cards (`JC-...`), chassis inventory allocation, cashier billing.

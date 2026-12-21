@@ -205,6 +205,25 @@ document.addEventListener('DOMContentLoaded', () => {
       techStack: ["Python", "YOLO ONNX", "Gemini Nano SDK", "Dify AI", "FastAPI", "Docker", "OpenCV"],
       deliverables: ["Edge Vision Pipeline", "Android Gemini Nano App", "Dify RAG Workflow Engine", "Inspection Console"]
     },
+    tnnow: {
+      title: "TN NOW™ – Local News & Hyperlocal Discovery App",
+      badge: "Local News & Civic Media",
+      client: "Tamil Nadu Regional News & Citizen Journalism",
+      image: "assets/tn_now_logo.png",
+      apkUrl: "assets/downloads/TN-NOW-Local-News.apk",
+      apkLabel: "Download Android APK (53 MB)",
+      tagline: "District-First Local News, Short News, Viral Video Reels, Citizen Submissions & IT Rules 2021 Compliance",
+      overview: "TN NOW™ is a real-time hyperlocal news and civic discovery app built with Flutter (Material 3, Riverpod, GoRouter, Dio) and a high-throughput Go backend with PostgreSQL 16 full-text search, Redis 7 sliding-window rate limiting, and Cloudflare R2 media storage. Designed for district-level updates starting with Madurai and scaling across all 38 districts of Tamil Nadu.",
+      highlights: [
+        "District-First News Feeds: Real-time local updates, short news cards, category feeds, and upcoming local events.",
+        "Video & Social Embeds: Unified embed resolver supporting YouTube, Instagram Reels, Facebook, and X (Twitter) links.",
+        "Citizen Journalism & Moderation: Multi-format submissions (Video Link, Photo, Text Story, Event) with automated Tamil/English toxicity screening and contributor trust scores.",
+        "Social Engagement & Search: Likes, bookmarks, follows, comments, and PostgreSQL tsvector multilingual full-text search.",
+        "Legal Compliance: Built-in Indian IT Rules 2021 grievance redressal portal (24h ACK & 15d resolution SLA) and JWT token rotation."
+      ],
+      techStack: ["Flutter (Android/iOS)", "Go 1.22", "PostgreSQL 16", "Redis 7", "Cloudflare R2", "Riverpod", "Docker"],
+      deliverables: ["Android Release APK", "Flutter Mobile Client", "Go REST API & Worker", "PostgreSQL Schema & Migrations", "Moderation & Grievance Engine"]
+    },
     modernflowers: {
       title: "Modern Flowers™ – Florist E-Commerce & Custom Garland Platform",
       badge: "Floral Commerce & Gifting",
@@ -324,10 +343,11 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
 
       <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,0.08);">
+        ${item.apkUrl ? `<a href="${item.apkUrl}" download class="btn btn-primary btn-sm"><i class="fa-solid fa-download"></i> ${item.apkLabel || 'Download APK'}</a>` : ''}
         <a href="https://wa.me/919003610835?text=Hello%20WeeInfo,%20I%20am%20interested%20in%20a%20live%20demo%20and%20pricing%20for%20${encodeURIComponent(item.title)}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
           <i class="fa-brands fa-whatsapp"></i> Request Live Demo &amp; Pricing
         </a>
-        <a href="#contact" class="btn btn-primary btn-sm" onclick="document.getElementById('projectModal').classList.remove('active');">
+        <a href="#contact" class="btn btn-secondary btn-sm" onclick="document.getElementById('projectModal').classList.remove('active');">
           <i class="fa-solid fa-paper-plane"></i> Request Technical RFP
         </a>
       </div>

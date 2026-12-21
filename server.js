@@ -992,6 +992,16 @@ app.get('/admin/login', (req, res) => {
 });
 app.use('/admin', express.static(path.join(__dirname, 'public', 'admin')));
 
+// Explicit APK Download Route (sets Android package MIME type)
+app.get(['/downloads/TN-NOW-Local-News.apk', '/downloads/tn-now.apk', '/assets/downloads/TN-NOW-Local-News.apk'], (req, res) => {
+  const apkPath = path.join(__dirname, 'assets', 'downloads', 'TN-NOW-Local-News.apk');
+  if (!fs.existsSync(apkPath)) {
+    return res.status(404).send('APK file not found.');
+  }
+  res.setHeader('Content-Type', 'application/vnd.android.package-archive');
+  res.download(apkPath, 'TN-NOW-Local-News.apk');
+});
+
 // Serve main website static files
 app.use(express.static(__dirname));
 
