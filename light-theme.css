@@ -1517,6 +1517,9 @@ body.light-template .product-card:target {
 .footer-social-tile.pinterest {
   background: #E60023;
 }
+.footer-social-tile.facebook {
+  background: #1877F2;
+}
 .footer-social-tile.x-twitter {
   background: #000000;
   border: 1px solid rgba(255, 255, 255, 0.28);
