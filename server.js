@@ -677,6 +677,7 @@ app.get('/sitemap.xml', async (req, res) => {
       { url: '/ominigo.html', priority: '0.9', changefreq: 'weekly' },
       { url: '/modern-flowers.html', priority: '0.9', changefreq: 'weekly' },
       { url: '/motobazaar.html', priority: '0.9', changefreq: 'weekly' },
+      { url: '/tn-now.html', priority: '0.9', changefreq: 'weekly' },
       { url: '/blog', priority: '0.8', changefreq: 'daily' },
       { url: '/service-blog', priority: '0.8', changefreq: 'daily' },
       { url: '/news', priority: '0.8', changefreq: 'daily' },
@@ -981,6 +982,9 @@ app.get(['/modern-flowers', '/modernflowers'], (req, res) => {
 });
 app.get(['/motobazaar', '/sasi-bikes'], (req, res) => {
   res.sendFile(path.join(__dirname, 'motobazaar.html'));
+});
+app.get(['/tn-now', '/tnnow', '/tn24'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'tn-now.html'));
 });
 
 // Admin Explicit Routes

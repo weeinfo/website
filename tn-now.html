@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) & Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQETMDN8E5"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P9V5XCDT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PQETMDN8E5');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TN NOW™ – Local News App &amp; Hyperlocal Discovery Platform | Wee Info Tech</title>
+  <meta name="description" content="TN NOW™ is a district-first Tamil Nadu local news and civic discovery app built with Flutter and Go. Features vertical-flip short news, viral video reels, Tamil/English search, citizen submissions, AI moderation, and IT Rules 2021 compliance. Download the Android APK.">
+  <meta name="keywords" content="TN NOW, TN24, Tamil Nadu local news app, hyperlocal news app development, short news flip app Flutter, Go news API, Madurai local news APK, citizen journalism platform, IT Rules 2021 grievance software, Wee Info Tech">
+  <meta name="author" content="Wee Info Tech">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://weeinfo.in/tn-now.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://weeinfo.in/tn-now.html">
+  <meta property="og:site_name" content="Wee Info Tech">
+  <meta property="og:title" content="TN NOW™ – Local News App &amp; Hyperlocal Discovery Platform">
+  <meta property="og:description" content="District-first local news, vertical-flip short news, video reels, citizen journalism, automated moderation, and direct Android APK download.">
+  <meta property="og:image" content="https://weeinfo.in/assets/tn_now_logo.png">
+  <meta property="og:image:alt" content="TN NOW Local News and Hyperlocal Discovery App by Wee Info Tech">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TN NOW™ – Local News App &amp; Hyperlocal Discovery | Wee Info Tech">
+  <meta name="twitter:description" content="Launch a district-first local news &amp; short-news app with Flutter, Go, PostgreSQL, and Redis. Download the TN NOW™ Android APK.">
+  <meta name="twitter:image" content="https://weeinfo.in/assets/tn_now_logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon-180.png">
+  <meta name="theme-color" content="#0066FA">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="light-theme.css">
+
+  <!-- Chart.js for Native Editable Industry Projection Chart -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "TN NOW™ – Local News & Hyperlocal Discovery App",
+        "applicationCategory": "NewsApplication",
+        "operatingSystem": "Android, iOS, Web",
+        "url": "https://weeinfo.in/tn-now.html",
+        "downloadUrl": "https://weeinfo.in/assets/downloads/TN-NOW-Local-News.apk",
+        "fileSize": "53 MB",
+        "image": "https://weeinfo.in/assets/tn_now_logo.png",
+        "description": "District-first Tamil Nadu local news and civic discovery app with vertical-flip short news, video reels, Tamil/English full-text search, citizen submissions, automated moderation, and IT Rules 2021 grievance redressal.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Wee Info Tech",
+          "url": "https://weeinfo.in/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://weeinfo.in/" },
+          { "@type": "ListItem", "position": 2, "name": "Turnkey Platforms", "item": "https://weeinfo.in/#solutions" },
+          { "@type": "ListItem", "position": 3, "name": "TN NOW™ Local News App", "item": "https://weeinfo.in/tn-now.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .tm-hero { padding: 8.5rem 0 4.5rem; position: relative; overflow: hidden; }
+    .tm-breadcrumb { display:inline-flex; align-items:center; gap:0.5rem; font-size:0.85rem; margin-bottom:1.5rem; }
+    .tm-hero-grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:3rem; align-items:center; }
+    .tm-badge { display:inline-flex; align-items:center; gap:0.5rem; padding:0.4rem 1rem; border-radius:999px; font-size:0.82rem; font-weight:700; letter-spacing:0.4px; text-transform:uppercase; margin-bottom:1.25rem; }
+    .tm-hero h1 { font-size:clamp(2.2rem, 4.1vw, 3.35rem); font-weight:900; line-height:1.12; margin-bottom:1rem; letter-spacing:-0.02em; }
+    .tm-hero-sub { font-size:1.18rem; font-weight:600; line-height:1.45; margin-bottom:1rem; }
+    .tm-hero-desc { font-size:1.02rem; line-height:1.7; margin-bottom:1.75rem; max-width:600px; }
+    .tm-cta-row { display:flex; flex-wrap:wrap; gap:0.9rem; margin-bottom:1.75rem; }
+    .btn-emerald { padding:0.85rem 1.7rem; border-radius:10px; font-weight:700; font-size:0.95rem; display:inline-flex; align-items:center; gap:0.6rem; transition:all 0.25s ease; }
+    .tm-feature-pills { display:flex; flex-wrap:wrap; gap:0.65rem; }
+    .tm-pill { display:inline-flex; align-items:center; gap:0.45rem; padding:0.45rem 0.9rem; border-radius:999px; font-size:0.82rem; font-weight:500; }
+
+    .tm-hero-visual { border-radius:22px; padding:1.5rem; }
+    .tm-visual-top { display:flex; align-items:center; justify-content:space-between; padding-bottom:1rem; margin-bottom:1.25rem; border-bottom:1px solid var(--surface-border); }
+    .tm-visual-brand { display:flex; align-items:center; gap:0.75rem; }
+    .tm-visual-brand img { width:48px; height:48px; border-radius:12px; background:#050B16; padding:3px; object-fit:contain; }
+    .tm-status-live { display:inline-flex; align-items:center; gap:0.4rem; font-size:0.74rem; font-weight:700; color:#059669; background:rgba(16,185,129,0.14); padding:0.3rem 0.7rem; border-radius:999px; }
+    .tm-status-live::before { content:""; width:7px; height:7px; border-radius:50%; background:#10B981; }
+    .tm-mockup-split { display:grid; grid-template-columns:1fr 1.1fr; gap:1rem; }
+    .tm-mini-card { border-radius:14px; padding:1rem; }
+    .tm-mini-title { font-size:0.74rem; text-transform:uppercase; letter-spacing:0.5px; color:var(--ink-muted); margin-bottom:0.75rem; display:flex; align-items:center; justify-content:space-between; font-weight:700; }
+    .tm-kpi-row { display:grid; grid-template-columns:repeat(2, 1fr); gap:0.55rem; margin-bottom:0.85rem; }
+    .tm-kpi { border-radius:10px; padding:0.65rem; }
+    .tm-kpi-val { font-family:var(--font-heading); font-size:1.15rem; font-weight:800; }
+    .tm-kpi-lbl { font-size:0.72rem; color:var(--ink-muted); }
+
+    .tn-news-item { padding:0.55rem 0.65rem; border-radius:8px; border:1px solid var(--surface-border); background:#FFFFFF; margin-bottom:0.45rem; font-size:0.77rem; display:flex; justify-content:space-between; align-items:center; gap:0.5rem; }
+    .tn-tag { font-family:var(--font-mono); font-size:0.66rem; padding:0.14rem 0.45rem; border-radius:5px; background:var(--surface-tint); color:var(--logo-blue); font-weight:700; white-space:nowrap; }
+    .tn-apk-note { display:inline-flex; align-items:center; gap:0.45rem; font-size:0.8rem; color:var(--ink-muted); margin-top:0.25rem; }
+
+    .tm-section { padding:4.5rem 0; }
+    .tm-section-head { max-width:780px; margin:0 auto 3rem; text-align:center; }
+    .tm-section-tag { display:inline-block; font-size:0.78rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; margin-bottom:0.65rem; }
+    .tm-section-head h2 { font-size:clamp(1.75rem, 3vw, 2.45rem); font-weight:800; margin-bottom:0.85rem; }
+    .tm-section-head p { font-size:1.02rem; }
+
+    .tm-grid-2 { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.5rem; }
+    .tm-grid-3 { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.5rem; }
+    .tm-grid-4 { display:grid; grid-template-columns:repeat(4, 1fr); gap:1.25rem; }
+    .tm-card { border-radius:16px; padding:1.75rem; transition:all 0.25s ease; display:flex; flex-direction:column; }
+    .tm-icon { width:48px; height:48px; border-radius:12px; border:1px solid transparent; display:flex; align-items:center; justify-content:center; font-size:1.25rem; margin-bottom:1.1rem; }
+    .tm-card h3 { font-size:1.18rem; margin-bottom:0.6rem; }
+    .tm-card p { font-size:0.93rem; line-height:1.65; }
+
+    .tm-tabs { display:flex; justify-content:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:2rem; }
+    .tm-tab-btn { padding:0.7rem 1.35rem; border-radius:999px; font-weight:600; font-size:0.9rem; transition:all 0.2s ease; }
+    .tm-showcase-panel { display:none; }
+    .tm-showcase-panel.active { display:block; }
+    .tm-screen-strip { display:grid; grid-template-columns:repeat(auto-fit, minmax(195px, 1fr)); gap:1rem; margin-top:1.25rem; }
+    .tm-screen-frame { border-radius:14px; padding:1.25rem; text-align:center; }
+    .tm-screen-badge { display:inline-block; font-size:0.72rem; font-family:var(--font-mono); padding:0.25rem 0.6rem; border-radius:6px; margin-bottom:0.85rem; }
+    .tm-screen-icon { font-size:2rem; margin-bottom:0.75rem; }
+
+    .tm-chart-grid { display:grid; grid-template-columns:1.35fr 0.65fr; gap:1.5rem; align-items:stretch; margin-bottom:2rem; }
+    .tm-chart-card { border-radius:16px; padding:1.75rem; }
+    .tm-chart-wrap { position:relative; height:310px; margin:1rem 0; }
+    .tm-source-note { font-size:0.78rem; color:var(--ink-muted); border-top:1px solid var(--surface-border); padding-top:0.75rem; line-height:1.5; }
+
+    .tm-list { list-style:none; margin:1rem 0 1.25rem; padding:0; }
+    .tm-list li { display:flex; align-items:flex-start; gap:0.6rem; font-size:0.9rem; margin-bottom:0.55rem; }
+    .tm-list li i { margin-top:0.25rem; font-size:0.85rem; }
+    .tm-scope-tags { display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:1.5rem; }
+    .tm-scope-tags span { font-size:0.76rem; padding:0.3rem 0.65rem; border-radius:6px; }
+
+    .tm-challenge-row { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; }
+    .tm-challenge-card { border-radius:16px; padding:1.75rem; }
+
+    .tm-step { display:flex; gap:1rem; padding:1rem; border-radius:12px; margin-bottom:0.85rem; }
+    .tm-step-num { width:34px; height:34px; border-radius:50%; border:1px solid transparent; font-family:var(--font-mono); font-weight:700; font-size:0.85rem; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+
+    .tm-tech-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:1.25rem; }
+    .tm-tech-card { border-radius:14px; padding:1.4rem; text-align:center; }
+    .tm-tech-card i { font-size:1.85rem; margin-bottom:0.75rem; }
+
+    .tm-faq-list { max-width:880px; margin:0 auto; display:flex; flex-direction:column; gap:0.85rem; }
+    .tm-faq-item { border-radius:14px; overflow:hidden; }
+    .tm-faq-trigger { width:100%; padding:1.2rem 1.5rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; text-align:left; }
+    .tm-faq-trigger h3 { font-size:1.02rem; font-weight:600; margin:0; }
+    .tm-faq-trigger i { transition:transform 0.25s ease; }
+    .tm-faq-item.open .tm-faq-trigger i { transform:rotate(180deg); }
+    .tm-faq-body { max-height:0; overflow:hidden; transition:max-height 0.3s ease; padding:0 1.5rem; font-size:0.95rem; line-height:1.7; }
+    .tm-faq-item.open .tm-faq-body { max-height:320px; padding:0 1.5rem 1.25rem; }
+
+    .tm-final-cta { border-radius:22px; padding:3rem; display:grid; grid-template-columns:1.05fr 0.95fr; gap:2.5rem; align-items:center; }
+    .tm-lead-form { border-radius:16px; padding:1.75rem; }
+    .tm-form-row { display:grid; grid-template-columns:1fr 1fr; gap:0.85rem; }
+    .tm-form-group { margin-bottom:0.9rem; }
+    .tm-form-group label { display:block; font-size:0.82rem; margin-bottom:0.35rem; font-weight:600; }
+
+    @media (max-width:960px) { .tm-hero-grid, .tm-chart-grid, .tm-grid-3, .tm-grid-4, .tm-final-cta, .tm-challenge-row, .tm-grid-2 { grid-template-columns:1fr; } }
+    @media (max-width:640px) { .tm-hero { padding-top:6.5rem; } .tm-mockup-split, .tm-form-row { grid-template-columns:1fr; } .tm-final-cta { padding:1.75rem; } }
+  </style>
+</head>
+<body class="light-template">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9V5XCDT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled">
+    <div class="container nav-wrap">
+      <a href="index.html" class="nav-brand" aria-label="Wee Info Tech Homepage">
+        <img src="assets/logo/wee-info-tech-mark-reversed.svg" alt="Wee Info Tech Logo" width="66" height="40">
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">WEE<span>INFO</span></span>
+          <span class="nav-brand-tagline">Digital Transformation</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link nav-dropdown-trigger active" aria-haspopup="true" aria-expanded="false">
+              Products <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="nav-dropdown-panel" role="menu">
+              <div class="nav-dropdown-card">
+                <div class="nav-dropdown-head"><span>All 13 Turnkey Products</span><a href="index.html#solutions">View Grid &rarr;</a></div>
+                <div class="nav-dropdown-grid">
+                  <a href="ominigo.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-truck-fast"></i></span><span class="nav-dropdown-text"><strong>Ominigo™ <span class="nav-dropdown-badge">Page</span></strong><small>Logistics &amp; Customs ERP</small></span></a>
+                  <a href="turfmate.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-futbol"></i></span><span class="nav-dropdown-text"><strong>TurfMate™ <span class="nav-dropdown-badge">Page</span></strong><small>Turf &amp; Arena Booking</small></span></a>
+                  <a href="modern-flowers.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-spa"></i></span><span class="nav-dropdown-text"><strong>Modern Flowers™ <span class="nav-dropdown-badge">Page</span></strong><small>Florist &amp; Garland Suite</small></span></a>
+                  <a href="motobazaar.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-motorcycle"></i></span><span class="nav-dropdown-text"><strong>MotoBazaar™ <span class="nav-dropdown-badge">Page</span></strong><small>Pre-Owned Bike Showroom</small></span></a>
+                  <a href="tn-now.html" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-newspaper"></i></span><span class="nav-dropdown-text"><strong>TN NOW™ <span class="nav-dropdown-badge apk">APK</span></strong><small>Local News &amp; Civic App</small></span></a>
+                  <a href="index.html#product-motosaas" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-cube"></i></span><span class="nav-dropdown-text"><strong>MotoSaaS™</strong><small>3D Dealership ERP</small></span></a>
+                  <a href="index.html#product-connectai" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-brands fa-whatsapp"></i></span><span class="nav-dropdown-text"><strong>ConnectAI™</strong><small>WhatsApp AI Automation</small></span></a>
+                  <a href="index.html#product-urbanassure" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-wrench"></i></span><span class="nav-dropdown-text"><strong>UrbanAssure™</strong><small>Field Services &amp; Towing</small></span></a>
+                  <a href="index.html#product-electconnect" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-landmark"></i></span><span class="nav-dropdown-text"><strong>ElectConnect™</strong><small>Civic Tech &amp; GIS</small></span></a>
+                  <a href="index.html#product-freshgo" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-basket-shopping"></i></span><span class="nav-dropdown-text"><strong>FreshGo™</strong><small>Quick-Commerce &amp; POS</small></span></a>
+                  <a href="index.html#product-erp" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-building"></i></span><span class="nav-dropdown-text"><strong>Enterprise ERP</strong><small>Operations &amp; CRM Suite</small></span></a>
+                  <a href="index.html#product-edgeai" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-brain"></i></span><span class="nav-dropdown-text"><strong>Edge AI &amp; Vision</strong><small>YOLO ONNX &amp; Gemini Nano</small></span></a>
+                  <a href="index.html#product-emailworkers" class="nav-dropdown-item" role="menuitem"><span class="nav-dropdown-icon"><i class="fa-solid fa-server"></i></span><span class="nav-dropdown-text"><strong>Microservice Workers</strong><small>High-Throughput Queues</small></span></a>
+                </div>
+                <div class="nav-dropdown-footer"><a href="index.html#solutions"><i class="fa-solid fa-grip"></i> Browse All Products</a><a href="portfolio.html"><i class="fa-solid fa-briefcase"></i> Client Portfolio &rarr;</a></div>
+              </div>
+            </div>
+          </li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#faq" class="nav-link">FAQs</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/downloads/TN-NOW-Local-News.apk" download="TN-NOW-Local-News.apk" class="btn-outline-dark btn-sm-tpl">
+          <i class="fa-solid fa-download"></i> Get APK
+        </a>
+        <a href="#demo-enquiry" class="btn-brand btn-sm-tpl">
+          <i class="fa-solid fa-paper-plane"></i> Request Demo
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 01 – HERO
+         ===================================================================== -->
+    <section class="tm-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="tm-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="index.html#solutions">Turnkey Platforms</a>
+          <span>/</span>
+          <span style="color:#FFF;">TN NOW™</span>
+        </nav>
+
+        <div class="tm-hero-grid">
+          <div>
+            <span class="tm-badge"><i class="fa-solid fa-newspaper"></i> Local News &amp; Civic Media App</span>
+            <h1>TN NOW™ – Local News &amp; Hyperlocal Discovery App</h1>
+            <p class="tm-hero-sub">
+              Everything Happening Around Tamil Nadu, Right Now — Built for District-First Short News, Viral Video Reels &amp; Citizen Journalism.
+            </p>
+            <p class="tm-hero-desc">
+              Launch a blazing-fast regional news platform powered by Flutter and Go. Delivers vertical-flip short news, Tamil/English full-text search, video reel embeds, citizen submissions, automated moderation, and Indian IT Rules 2021 grievance compliance.
+            </p>
+
+            <div class="tm-cta-row">
+              <a href="assets/downloads/TN-NOW-Local-News.apk" download="TN-NOW-Local-News.apk" class="btn-emerald">
+                <i class="fa-solid fa-download"></i> Download Android APK (53 MB)
+              </a>
+              <a href="#demo-enquiry" class="btn btn-secondary">
+                Request Live Demo <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+            <div class="tn-apk-note" style="margin-bottom:1.5rem;">
+              <i class="fa-brands fa-android" style="color:#059669;"></i>
+              <span>Direct Release Build: <code>TN-NOW-Local-News.apk</code> • Android 7.0+</span>
+            </div>
+
+            <div class="tm-feature-pills" aria-label="Key Platform Capabilities">
+              <span class="tm-pill"><i class="fa-solid fa-bolt"></i> Vertical-Flip Short News</span>
+              <span class="tm-pill"><i class="fa-solid fa-location-dot"></i> 38 District Feeds</span>
+              <span class="tm-pill"><i class="fa-solid fa-video"></i> Reels &amp; Video Embeds</span>
+              <span class="tm-pill"><i class="fa-solid fa-shield-halved"></i> IT Rules 2021 Ready</span>
+            </div>
+          </div>
+
+          <!-- Hero App & Backend Composition -->
+          <div class="tm-hero-visual" aria-label="TN NOW Local News App and Go Backend Preview">
+            <div class="tm-visual-top">
+              <div class="tm-visual-brand">
+                <img src="assets/tn_now_logo.png" alt="TN NOW Local News App Logo">
+                <div>
+                  <div style="font-family:'Outfit',sans-serif; font-weight:800; color:#0F172A; font-size:1.05rem;">TN NOW™ (TN24)</div>
+                  <div style="font-size:0.78rem; color:var(--ink-muted);">Flutter Client + Go 1.22 Engine</div>
+                </div>
+              </div>
+              <span class="tm-status-live">24/7 Live</span>
+            </div>
+
+            <div class="tm-mockup-split">
+              <div class="tm-mini-card">
+                <div class="tm-mini-title">
+                  <span><i class="fa-solid fa-mobile-screen" style="color:#0066FA;"></i> Short News Feed</span>
+                  <span style="color:#0066FA;">Madurai</span>
+                </div>
+                <div class="tn-news-item">
+                  <strong>District civic alert update</strong>
+                  <span class="tn-tag">LIVE</span>
+                </div>
+                <div class="tn-news-item">
+                  <strong>Traffic &amp; weather brief</strong>
+                  <span class="tn-tag">SHORT</span>
+                </div>
+                <div class="tn-news-item">
+                  <strong>Viral local reel embed</strong>
+                  <span class="tn-tag">VIDEO</span>
+                </div>
+                <div style="font-size:0.76rem; color:var(--ink-muted); margin-top:0.65rem; display:flex; justify-content:space-between;">
+                  <span><i class="fa-solid fa-language" style="color:#0066FA;"></i> Tamil / English</span>
+                  <span><i class="fa-solid fa-share-nodes" style="color:#0066FA;"></i> Share Sheet</span>
+                </div>
+              </div>
+
+              <div class="tm-mini-card">
+                <div class="tm-mini-title">
+                  <span><i class="fa-solid fa-server" style="color:#0066FA;"></i> Backend Engine</span>
+                  <span style="color:#059669;">Go + PG16</span>
+                </div>
+                <div class="tm-kpi-row">
+                  <div class="tm-kpi">
+                    <div class="tm-kpi-val">&lt;10ms</div>
+                    <div class="tm-kpi-lbl">API Latency</div>
+                  </div>
+                  <div class="tm-kpi">
+                    <div class="tm-kpi-val">38</div>
+                    <div class="tm-kpi-lbl">TN Districts</div>
+                  </div>
+                </div>
+                <div style="font-size:0.77rem; color:var(--ink-muted); display:flex; flex-direction:column; gap:0.4rem;">
+                  <div style="display:flex; justify-content:space-between;"><span>Full-Text Search</span><strong style="color:#0F172A;">tsvector GIN</strong></div>
+                  <div style="display:flex; justify-content:space-between;"><span>Rate Limiting</span><strong style="color:#0F172A;">Redis 7 Lua</strong></div>
+                  <div style="display:flex; justify-content:space-between;"><span>Media Storage</span><strong style="color:#0066FA;">Cloudflare R2</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02 – PRODUCT INTRODUCTION
+         ===================================================================== -->
+    <section class="tm-section tm-section-alt">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Product Overview</span>
+          <h2>An All-in-One Hyperlocal News &amp; Civic Discovery Platform</h2>
+          <p>
+            TN NOW™ connects local readers, citizen contributors, and newsroom moderators in one high-speed ecosystem — launching in Madurai and built to scale across all 38 districts of Tamil Nadu or any regional market worldwide.
+          </p>
+        </div>
+
+        <div class="tm-grid-2">
+          <div class="tm-card">
+            <div class="tm-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3>Flutter Reader &amp; Short News App</h3>
+            <p>Vertical-flip short news cards, district &amp; language selection (Tamil/English), video reels, likes/bookmarks/comments, citizen story submission, and direct APK delivery.</p>
+          </div>
+          <div class="tm-card">
+            <div class="tm-icon"><i class="fa-solid fa-server"></i></div>
+            <h3>Go 1.22 Newsroom, Moderation &amp; Compliance API</h3>
+            <p>Native <code>http.ServeMux</code> Go engine with <code>sqlc</code> queries, automated Tamil/English toxicity screening, scraper/cron pipelines, contributor trust scores, and IT Rules 2021 grievance workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 – PRODUCT SHOWCASE
+         ===================================================================== -->
+    <section class="tm-section" id="showcase">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Interactive Walkthrough</span>
+          <h2>Explore the TN NOW Reader App, Creator Flow &amp; Newsroom Portal</h2>
+          <p>Built from 15 completed engineering phases covering mobile reading, video embeds, moderation, reputation, and legal compliance.</p>
+        </div>
+
+        <div class="tm-tabs" role="tablist">
+          <button class="tm-tab-btn active" data-showcase="tn-reader" type="button"><i class="fa-solid fa-bolt"></i> Short News &amp; District App</button>
+          <button class="tm-tab-btn" data-showcase="tn-creator" type="button"><i class="fa-solid fa-video"></i> Submissions &amp; Video Reels</button>
+          <button class="tm-tab-btn" data-showcase="tn-admin" type="button"><i class="fa-solid fa-shield-halved"></i> Moderation &amp; Compliance</button>
+        </div>
+
+        <div id="tn-reader" class="tm-showcase-panel active">
+          <div class="tm-card">
+            <h3>Short News &amp; District Reader Experience</h3>
+            <p>Fast, swipeable local journalism tailored to every reader's district and preferred language.</p>
+            <div class="tm-screen-strip">
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Screen 01</span><div class="tm-screen-icon"><i class="fa-solid fa-layer-group"></i></div><strong style="display:block; margin-bottom:0.3rem;">Vertical Flip Feed</strong><span style="font-size:0.82rem; color:var(--ink-muted);">Swipe-to-read concise short news cards</span></div>
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Screen 02</span><div class="tm-screen-icon"><i class="fa-solid fa-location-dot"></i></div><strong style="display:block; margin-bottom:0.3rem;">Location Selector</strong><span style="font-size:0.82rem; color:var(--ink-muted);">Pick Madurai, Chennai, Coimbatore, Trichy, Salem &amp; more</span></div>
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Screen 03</span><div class="tm-screen-icon"><i class="fa-solid fa-language"></i></div><strong style="display:block; margin-bottom:0.3rem;">Tamil &amp; English</strong><span style="font-size:0.82rem; color:var(--ink-muted);">Localized strings &amp; multilingual full-text search</span></div>
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Screen 04</span><div class="tm-screen-icon"><i class="fa-solid fa-comments"></i></div><strong style="display:block; margin-bottom:0.3rem;">Social Engagement</strong><span style="font-size:0.82rem; color:var(--ink-muted);">Likes, bookmarks, comments &amp; share sheet</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="tn-creator" class="tm-showcase-panel">
+          <div class="tm-card">
+            <h3>Citizen Submissions &amp; Video Embed Engine</h3>
+            <p>Empower trusted local contributors to share updates across video links, photos, stories, and civic events.</p>
+            <div class="tm-screen-strip">
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Module 01</span><div class="tm-screen-icon"><i class="fa-solid fa-clapperboard"></i></div><strong style="display:block; margin-bottom:0.3rem;">Video Embed Resolver</strong><span style="font-size:0.82rem; color:var(--ink-muted);">YouTube, Instagram Reels, Facebook &amp; X embeds</span></div>
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Module 02</span><div class="tm-screen-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div><strong style="display:block; margin-bottom:0.3rem;">Multi-Format Posting</strong><span style="font-size:0.82rem; color:var(--ink-muted);">VIDEO_LINK, PHOTO, TEXT_STORY &amp; EVENT forms</span></div>
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Module 03</span><div class="tm-screen-icon"><i class="fa-solid fa-award"></i></div><strong style="display:block; margin-bottom:0.3rem;">Contributor Trust</strong><span style="font-size:0.82rem; color:var(--ink-muted);">New, Trusted, Verified, Core &amp; Founding 2026 badges</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="tn-admin" class="tm-showcase-panel">
+          <div class="tm-card">
+            <h3>Moderation Queue, Scraper &amp; IT Rules 2021 Compliance</h3>
+            <p>Keep feeds safe, verified, and legally compliant with automated screening and structured ticket SLAs.</p>
+            <div class="tm-screen-strip">
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Module 01</span><div class="tm-screen-icon"><i class="fa-solid fa-filter"></i></div><strong style="display:block; margin-bottom:0.3rem;">Auto Moderation</strong><span style="font-size:0.82rem; color:var(--ink-muted);">Tamil/English blacklist &amp; SAFE / QUARANTINE / REJECT</span></div>
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Module 02</span><div class="tm-screen-icon"><i class="fa-solid fa-robot"></i></div><strong style="display:block; margin-bottom:0.3rem;">Scraper &amp; Workers</strong><span style="font-size:0.82rem; color:var(--ink-muted);">Cron ingestion &amp; background dead-link checker</span></div>
+              <div class="tm-screen-frame"><span class="tm-screen-badge">Module 03</span><div class="tm-screen-icon"><i class="fa-solid fa-scale-balanced"></i></div><strong style="display:block; margin-bottom:0.3rem;">Grievance Redressal</strong><span style="font-size:0.82rem; color:var(--ink-muted);">GRV tickets with 24h ACK &amp; 15-day resolution SLA</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top:2.25rem; display:flex; justify-content:center; flex-wrap:wrap; gap:0.85rem;">
+          <a href="assets/downloads/TN-NOW-Local-News.apk" download="TN-NOW-Local-News.apk" class="btn-emerald">
+            <i class="fa-solid fa-download"></i> Download TN NOW™ APK
+          </a>
+          <a href="#demo-enquiry" class="btn btn-secondary">
+            <i class="fa-solid fa-desktop"></i> Request a Live Product Demo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 – INDUSTRY OPPORTUNITY
+         ===================================================================== -->
+    <section class="tm-section tm-section-alt" id="market">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Media Opportunity</span>
+          <h2>Explore the Rapid Growth of Vernacular &amp; Hyperlocal Digital News</h2>
+          <p>Mobile-first short news and regional-language civic feeds are capturing massive daily engagement across Tier 2 and Tier 3 cities in India.</p>
+        </div>
+
+        <div class="tm-chart-grid">
+          <div class="tm-chart-card">
+            <h3 style="margin-bottom:0.35rem;">Indian Vernacular Digital News Audience</h3>
+            <p style="font-size:0.85rem; color:var(--ink-muted);">Illustrative Active Reader Growth Trend (Million Users)</p>
+            <div class="tm-chart-wrap">
+              <canvas id="newsMarketChart" aria-label="Indian Vernacular Digital News Reader Growth Projection"></canvas>
+            </div>
+            <p class="tm-source-note">
+              <strong>Note:</strong> Illustrative growth curve reflecting surging mobile consumption of regional Tamil/vernacular short news and short-form video updates across India.
+            </p>
+          </div>
+
+          <div class="tm-card" style="justify-content:space-between;">
+            <div>
+              <div class="tm-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <h3>Built for Hyperlocal Scale</h3>
+              <div style="font-family:'Outfit',sans-serif; font-size:2.2rem; font-weight:800; color:var(--logo-blue); margin:0.75rem 0;">38 Districts</div>
+              <p>Architected to serve dense breaking-news spikes across Tamil Nadu with Go 1.22 concurrency, Redis rate limiting, and zero-egress Cloudflare R2 media delivery.</p>
+            </div>
+            <a href="#demo-enquiry" class="btn-brand" style="width:100%; margin-top:1.25rem;">Discuss Your Media Platform</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 – BUSINESS SOLUTIONS
+         ===================================================================== -->
+    <section class="tm-section" id="solutions">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Deployment Models</span>
+          <h2>Local News Platform Solutions for Different Media Goals</h2>
+          <p>Deploy TN NOW™ directly, white-label it for your own state or city network, or customize editorial workflows.</p>
+        </div>
+
+        <div class="tm-grid-3">
+          <article class="tm-card">
+            <div class="tm-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Ready-to-Deploy Local News App</h3>
+            <p>Launch a city or district news app with short news flip cards, video reels, search, and moderation ready on day one.</p>
+            <ul class="tm-list">
+              <li><i class="fa-solid fa-check"></i> Regional digital newspapers &amp; TV channels</li>
+              <li><i class="fa-solid fa-check"></i> District news portals &amp; YouTube creators</li>
+              <li><i class="fa-solid fa-check"></i> Community civic update networks</li>
+            </ul>
+            <div class="tm-scope-tags"><span>Flutter App</span><span>Go API</span><span>Moderation</span><span>R2 Media</span></div>
+            <a href="assets/downloads/TN-NOW-Local-News.apk" download="TN-NOW-Local-News.apk" class="btn-emerald" style="margin-top:auto; justify-content:center;"><i class="fa-solid fa-download"></i> Download APK</a>
+          </article>
+
+          <article class="tm-card" style="border-color:var(--logo-blue);">
+            <div class="tm-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>White-Label Multi-District News Network</h3>
+            <p>Rebrand the entire platform for any Indian state, language, or international regional community under your own identity.</p>
+            <ul class="tm-list">
+              <li><i class="fa-solid fa-check"></i> Media startups &amp; hyperlocal publishers</li>
+              <li><i class="fa-solid fa-check"></i> Multi-language vernacular news brands</li>
+              <li><i class="fa-solid fa-check"></i> Ad-supported civic media marketplaces</li>
+            </ul>
+            <div class="tm-scope-tags"><span>Custom Brand</span><span>Multi-Language</span><span>Trust Badges</span><span>IT Rules Portal</span></div>
+            <a href="#demo-enquiry" class="btn-brand" style="margin-top:auto;">Discuss White-Label</a>
+          </article>
+
+          <article class="tm-card">
+            <div class="tm-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Custom Newsroom &amp; AI Automation</h3>
+            <p>Extend with AI rewriting, push notification campaigns, AdMob/sponsor monetization, reporter apps, and web SEO feeds.</p>
+            <ul class="tm-list">
+              <li><i class="fa-solid fa-check"></i> High-traffic broadcasting networks</li>
+              <li><i class="fa-solid fa-check"></i> Automated newsroom aggregation pipelines</li>
+              <li><i class="fa-solid fa-check"></i> Monetized hyperlocal ad networks</li>
+            </ul>
+            <div class="tm-scope-tags"><span>AI Rewriting</span><span>Ad Placements</span><span>Push Alerts</span><span>Docker / Cloud</span></div>
+            <a href="#demo-enquiry" class="btn btn-secondary" style="margin-top:auto; justify-content:center;">Discuss Custom Build</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 – BUSINESS CHALLENGES
+         ===================================================================== -->
+    <section class="tm-section tm-section-alt">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Editorial Clarity</span>
+          <h2>Simplify Breaking Local News, Video Curation &amp; Compliance</h2>
+        </div>
+
+        <div class="tm-challenge-row">
+          <div class="tm-challenge-card before">
+            <h3 style="margin-bottom:1rem;"><i class="fa-solid fa-triangle-exclamation"></i> Slow Legacy News Websites</h3>
+            <ul class="tm-list" style="margin-bottom:0;">
+              <li><i class="fa-solid fa-xmark" style="color:#DC2626;"></i> Heavy pages crash during breaking-news traffic spikes</li>
+              <li><i class="fa-solid fa-xmark" style="color:#DC2626;"></i> Scattered WhatsApp forwards with no moderation or source check</li>
+              <li><i class="fa-solid fa-xmark" style="color:#DC2626;"></i> Expensive external search clusters &amp; high video egress bills</li>
+              <li><i class="fa-solid fa-xmark" style="color:#DC2626;"></i> Missing Indian IT Rules 2021 grievance ticket tracking</li>
+            </ul>
+          </div>
+          <div class="tm-challenge-card after">
+            <h3 style="margin-bottom:1rem;"><i class="fa-solid fa-circle-check"></i> With TN NOW™ Platform</h3>
+            <ul class="tm-list" style="margin-bottom:0;">
+              <li><i class="fa-solid fa-check"></i> Pure Go 1.22 API + Redis 7 handles surges with sub-10ms latency</li>
+              <li><i class="fa-solid fa-check"></i> Automated Tamil/English moderation queue &amp; contributor trust scores</li>
+              <li><i class="fa-solid fa-check"></i> Native PostgreSQL <code>tsvector</code> search &amp; zero-egress Cloudflare R2</li>
+              <li><i class="fa-solid fa-check"></i> Built-in grievance portal with <code>GRV-YYYYMMDD-XXXX</code> ticket SLAs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 – PLATFORM FEATURES
+         ===================================================================== -->
+    <section class="tm-section" id="features">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Core Capabilities</span>
+          <h2>Powerful Features of TN NOW Local News Software</h2>
+        </div>
+
+        <div class="tm-grid-4">
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-layer-group"></i></div><h3>Vertical-Flip Short News</h3><p>Swipeable card reader optimized for quick mobile news consumption.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-location-dot"></i></div><h3>District-First Feeds</h3><p>Geo-aware home feeds across Madurai and all 38 Tamil Nadu districts.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-video"></i></div><h3>Multi-Platform Video Embeds</h3><p>Unified resolver for YouTube, Instagram Reels, Facebook &amp; X links.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div><h3>Citizen Journalism</h3><p>Submit VIDEO_LINK, PHOTO, TEXT_STORY &amp; EVENT posts in seconds.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-filter"></i></div><h3>Automated Moderation</h3><p>Tamil/English toxicity checks with SAFE / QUARANTINE / REJECT queues.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-award"></i></div><h3>Trust &amp; Reputation</h3><p>Progression tiers (New, Trusted, Verified, Core) &amp; Founding badges.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-magnifying-glass"></i></div><h3>Multilingual Search</h3><p>PostgreSQL 16 <code>tsvector</code> full-text search with district filters.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-scale-balanced"></i></div><h3>IT Rules 2021 Compliance</h3><p>Grievance intake tickets with 24h ACK &amp; 15-day resolution tracking.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 – HOW IT WORKS
+         ===================================================================== -->
+    <section class="tm-section tm-section-alt" id="how-it-works">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">End-to-End Workflow</span>
+          <h2>How the TN NOW Local News Platform Works</h2>
+        </div>
+
+        <div class="tm-grid-2">
+          <div class="tm-card">
+            <h3 style="margin-bottom:1.25rem; color:var(--logo-blue);"><i class="fa-solid fa-user"></i> Reader &amp; Contributor Journey</h3>
+            <div class="tm-step"><div class="tm-step-num">01</div><div><strong>Select Language &amp; District</strong><p style="margin:0;">Choose Tamil or English and follow your local district feed.</p></div></div>
+            <div class="tm-step"><div class="tm-step-num">02</div><div><strong>Flip Short News &amp; Reels</strong><p style="margin:0;">Read concise cards, watch viral embeds, and explore events.</p></div></div>
+            <div class="tm-step"><div class="tm-step-num">03</div><div><strong>Engage &amp; Share</strong><p style="margin:0;">Like, bookmark, comment, and share stories straight to WhatsApp.</p></div></div>
+            <div class="tm-step" style="margin-bottom:0;"><div class="tm-step-num">04</div><div><strong>Submit Local Updates</strong><p style="margin:0;">Contribute stories and earn Verified Contributor badges.</p></div></div>
+          </div>
+
+          <div class="tm-card">
+            <h3 style="margin-bottom:1.25rem; color:var(--logo-blue);"><i class="fa-solid fa-shield-halved"></i> Editor &amp; Newsroom Journey</h3>
+            <div class="tm-step"><div class="tm-step-num">01</div><div><strong>Ingest &amp; Screen Content</strong><p style="margin:0;">Receive citizen posts and scheduled feeds via auto-moderation.</p></div></div>
+            <div class="tm-step"><div class="tm-step-num">02</div><div><strong>Review Quarantine Queue</strong><p style="margin:0;">Approve, edit, or reject flagged items with full audit logs.</p></div></div>
+            <div class="tm-step"><div class="tm-step-num">03</div><div><strong>Verify Video Links</strong><p style="margin:0;">Background Go worker detects dead embeds automatically.</p></div></div>
+            <div class="tm-step" style="margin-bottom:0;"><div class="tm-step-num">04</div><div><strong>Resolve Grievances</strong><p style="margin:0;">Track legal takedown tickets within 24h ACK / 15d SLA windows.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 – BUSINESS BENEFITS
+         ===================================================================== -->
+    <section class="tm-section">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Business Value</span>
+          <h2>Operate a Fast, Safe &amp; Compliant Digital News Network</h2>
+        </div>
+
+        <div class="tm-grid-3">
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-gauge-high"></i></div><h3>Sub-10ms API Speed</h3><p>Native Go concurrency handles breaking-news spikes effortlessly.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-piggy-bank"></i></div><h3>Lower Cloud Costs</h3><p>PostgreSQL search + Cloudflare R2 eliminate costly clusters and egress fees.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-shield"></i></div><h3>Abuse Protection</h3><p>Redis 7 sliding-window rate limiters block scrapers and click-farms.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-users"></i></div><h3>Higher Daily Retention</h3><p>Short-flip reading and district personalization drive repeat visits.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-language"></i></div><h3>Vernacular Reach</h3><p>Built from day one for Tamil and English local audiences.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-scale-balanced"></i></div><h3>Compliance Built-In</h3><p>Structured grievance redressal and audit trails ready for India.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10 – CUSTOMISATION
+         ===================================================================== -->
+    <section class="tm-section tm-section-alt">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Tailored to Your Region</span>
+          <h2>Customisable Local News Software for Any State or City</h2>
+        </div>
+
+        <div class="tm-grid-3">
+          <div class="tm-card"><h3>Regional Branding</h3><p>Custom app name, logo, splash screens, colors, and district lists for any state or country.</p></div>
+          <div class="tm-card"><h3>Languages &amp; Categories</h3><p>Add regional languages, news categories, weather, jobs, or classifieds modules.</p></div>
+          <div class="tm-card"><h3>Monetization &amp; Push</h3><p>Integrate sponsor cards, AdMob banners, local business ads, and breaking-news push alerts.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 11 – TECHNOLOGY STACK
+         ===================================================================== -->
+    <section class="tm-section">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Architecture</span>
+          <h2>Technology Stack Behind TN NOW</h2>
+        </div>
+
+        <div class="tm-tech-grid">
+          <div class="tm-tech-card"><i class="fa-solid fa-mobile-screen-button"></i><h3 style="font-size:1.05rem;">Flutter</h3><p style="font-size:0.85rem;">Material 3, Riverpod, GoRouter, Dio with JWT rotation</p></div>
+          <div class="tm-tech-card"><i class="fa-solid fa-bolt"></i><h3 style="font-size:1.05rem;">Go 1.22 API</h3><p style="font-size:0.85rem;">Native <code>http.ServeMux</code>, <code>sqlc</code> &amp; <code>pgx/v5</code></p></div>
+          <div class="tm-tech-card"><i class="fa-solid fa-database"></i><h3 style="font-size:1.05rem;">PostgreSQL 16</h3><p style="font-size:0.85rem;">District schemas &amp; GIN <code>tsvector</code> multilingual search</p></div>
+          <div class="tm-tech-card"><i class="fa-solid fa-gauge-high"></i><h3 style="font-size:1.05rem;">Redis 7</h3><p style="font-size:0.85rem;">Lua sliding-window rate limiter &amp; token blacklists</p></div>
+          <div class="tm-tech-card"><i class="fa-solid fa-cloud"></i><h3 style="font-size:1.05rem;">Cloudflare R2 &amp; Docker</h3><p style="font-size:0.85rem;">Zero-egress media storage &amp; one-click Compose deploy</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 12 – WHY WEE INFO TECH
+         ===================================================================== -->
+    <section class="tm-section tm-section-alt">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Engineering Partner</span>
+          <h2>Build Your Digital News Platform with Wee Info Tech</h2>
+          <p>Based in Madurai, Tamil Nadu, India — we engineer high-throughput mobile apps, backend APIs, and turnkey SaaS platforms.</p>
+        </div>
+
+        <div class="tm-grid-4">
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-layer-group"></i></div><h3>Full-Stack Speed</h3><p>Flutter client, Go API, worker services, and Docker setup included.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-bullseye"></i></div><h3>Regional Insight</h3><p>Purpose-built for Tamil &amp; English hyperlocal readers and creators.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h3>White-Label Ready</h3><p>Adapt branding, districts, and monetization models rapidly.</p></div>
+          <div class="tm-card"><div class="tm-icon"><i class="fa-solid fa-headset"></i></div><h3>Launch Support</h3><p>Play Store, App Store, cloud setup, and SLA maintenance.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 13 – FAQS
+         ===================================================================== -->
+    <section class="tm-section" id="faq">
+      <div class="container">
+        <div class="tm-section-head">
+          <span class="tm-section-tag">Common Questions</span>
+          <h2>Frequently Asked Questions About TN NOW</h2>
+        </div>
+
+        <div class="tm-faq-list">
+          <div class="tm-faq-item open"><button class="tm-faq-trigger" type="button"><h3>What is TN NOW™?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">TN NOW™ (TN24) is a district-first Tamil Nadu local news and civic discovery mobile app delivering vertical-flip short news, video reels, citizen submissions, and compliance workflows.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>How do I download and install the TN NOW™ APK?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">Click any <strong>Download Android APK (53 MB)</strong> button on this page to download <code>TN-NOW-Local-News.apk</code> directly. Open the file on your Android phone (Android 7.0+) and allow installation from your browser if prompted.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>What languages does the app support?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">TN NOW™ supports both Tamil and English interfaces, localized news feeds, and multilingual full-text search via PostgreSQL 16 <code>tsvector</code>.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>Can readers submit local news and videos?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">Yes. Users can submit Video Links, Photos, Text Stories, and Local Events. Posts pass through automated toxicity screening and a moderation queue before going live.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>Which video platforms can be embedded?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">The embed resolver supports YouTube, Instagram Reels, Facebook, and X (Twitter) links, paired with a background Go worker to monitor dead links.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>Is TN NOW™ compliant with Indian IT Rules 2021?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">Yes. It includes a dedicated grievance redressal intake generating <code>GRV-YYYYMMDD-XXXX</code> ticket IDs with 24-hour acknowledgement and 15-day resolution SLAs.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>How does the backend handle breaking-news traffic spikes?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">Built with native Go 1.22 <code>http.ServeMux</code>, <code>pgx/v5</code> pooling, Redis 7 Lua rate limiting, and Cloudflare R2 media delivery for sub-10ms API response times.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>Can I launch my own city or state news app using TN NOW™?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">Yes. Wee Info Tech offers white-label deployment and custom engineering to launch TN NOW™ under your own brand, districts, and languages.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>Can advertisements or local sponsorships be added?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">Yes. Native sponsored cards, AdMob placements, and district-targeted banners can be integrated during customization.</div></div>
+          <div class="tm-faq-item"><button class="tm-faq-trigger" type="button"><h3>How can I request a live demo or quote?</h3><i class="fa-solid fa-chevron-down"></i></button><div class="tm-faq-body">Submit the enquiry form below or message Wee Info Tech on WhatsApp to schedule a walkthrough of the mobile app and newsroom backend.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 14 – FINAL CTA & DEMO ENQUIRY
+         ===================================================================== -->
+    <section class="tm-section tm-section-alt" id="demo-enquiry">
+      <div class="container">
+        <div class="tm-final-cta">
+          <div>
+            <span class="tm-section-tag">Get Started</span>
+            <h2 style="font-size:clamp(1.8rem, 3vw, 2.4rem); margin-bottom:1rem;">Ready to Launch Your Local News Platform?</h2>
+            <p style="font-size:1.02rem; line-height:1.7; margin-bottom:1.75rem;">
+              Try the live Android APK today or contact Wee Info Tech to brand and deploy TN NOW™ for your district, state, or media network.
+            </p>
+            <div class="tm-cta-row" style="margin-bottom:1.75rem;">
+              <a href="assets/downloads/TN-NOW-Local-News.apk" download="TN-NOW-Local-News.apk" class="btn-outline-dark" style="border-color:#FFF;">
+                <i class="fa-solid fa-download" style="color:#0066FA;"></i> Download APK (53 MB)
+              </a>
+              <a href="https://wa.me/919003610835?text=Hello%20WeeInfo,%20I%20would%20like%20a%20live%20demo%20of%20TN%20NOW%20Local%20News%20App" target="_blank" rel="noopener noreferrer" class="btn-outline-dark" style="background:rgba(255,255,255,0.12); color:#FFF !important; border-color:rgba(255,255,255,0.45);">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp Demo
+              </a>
+            </div>
+            <div style="font-size:0.92rem; line-height:1.8;">
+              <div><i class="fa-solid fa-envelope" style="width:20px;"></i> <a href="mailto:weeinfo2@gmail.com">weeinfo2@gmail.com</a></div>
+              <div>
+                <i class="fa-solid fa-phone" style="width:20px;"></i>
+                <a href="tel:+919003610835">+91 90036 10835</a> /
+                <a href="tel:+918015581405">+91 80155 81405</a>
+              </div>
+            </div>
+          </div>
+
+          <form id="tnnowLeadForm" class="tm-lead-form">
+            <h3 style="margin-bottom:0.35rem;">Request a TN NOW™ Demo / Quote</h3>
+            <p style="font-size:0.85rem; color:var(--ink-muted); margin-bottom:1.25rem;">Share your target region or media goals and our team will respond promptly.</p>
+            <div class="tm-form-row">
+              <div class="tm-form-group"><label for="tnName">Your Name *</label><input type="text" id="tnName" class="form-input" placeholder="Full name" required></div>
+              <div class="tm-form-group"><label for="tnPhone">Phone / WhatsApp *</label><input type="tel" id="tnPhone" class="form-input" placeholder="+91 98765 43210" required></div>
+            </div>
+            <div class="tm-form-row">
+              <div class="tm-form-group"><label for="tnEmail">Email Address *</label><input type="email" id="tnEmail" class="form-input" placeholder="you@company.com" required></div>
+              <div class="tm-form-group">
+                <label for="tnModel">Solution Interest</label>
+                <select id="tnModel" class="form-input">
+                  <option value="TN NOW – Ready-to-Deploy Local News App">Ready-to-Deploy Local News App</option>
+                  <option value="TN NOW – White-Label Multi-District">White-Label Multi-District</option>
+                  <option value="TN NOW – Custom Newsroom & AI">Custom Newsroom &amp; AI</option>
+                </select>
+              </div>
+            </div>
+            <div class="tm-form-group"><label for="tnMessage">Project Details</label><textarea id="tnMessage" class="form-input" rows="3" placeholder="Tell us about your target city/state, languages, or monetization plans..."></textarea></div>
+            <button type="submit" id="tnSubmitBtn" class="btn-brand" style="width:100%;">
+              <i class="fa-solid fa-paper-plane"></i> Request a Live Demo
+            </button>
+            <div id="tnFormFeedback" style="display:none; margin-top:0.85rem; padding:0.75rem; border-radius:8px; font-size:0.88rem; text-align:center;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="padding:2.5rem 0;">
+    <div class="container">
+      <div class="site-footer-compact" style="font-size:0.88rem; color:#94A3B8;">
+        <p>&copy; 2026 Wee Info Tech (weeinfo.in). All rights reserved.</p>
+        <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+          <a href="index.html">Home</a>
+          <a href="ominigo.html">Ominigo™</a>
+          <a href="turfmate.html">TurfMate™</a>
+          <a href="modern-flowers.html">Modern Flowers™</a>
+          <a href="motobazaar.html">MotoBazaar™</a>
+          <a href="portfolio.html">Portfolio</a>
+        </div>
+      </div>
+      <div class="footer-follow-row" aria-label="Follow Wee Info Tech on Social Media">
+        <h4 class="footer-follow-title">Follow</h4>
+        <div class="footer-social-grid">
+          <a href="https://www.linkedin.com/in/wee-info-ab985a458/" target="_blank" rel="noopener noreferrer" class="footer-social-tile linkedin" aria-label="Follow Wee Info Tech on LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/weeinfotech/" target="_blank" rel="noopener noreferrer" class="footer-social-tile instagram" aria-label="Follow Wee Info Tech on Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.pinterest.com/weeinfo/" target="_blank" rel="noopener noreferrer" class="footer-social-tile pinterest" aria-label="Follow Wee Info Tech on Pinterest" title="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="https://x.com/weeinfo2" target="_blank" rel="noopener noreferrer" class="footer-social-tile x-twitter" aria-label="Follow Wee Info Tech on X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Showcase Tabs
+      document.querySelectorAll('.tm-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.tm-tab-btn').forEach(b => b.classList.remove('active'));
+          document.querySelectorAll('.tm-showcase-panel').forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          const el = document.getElementById(btn.dataset.showcase);
+          if (el) el.classList.add('active');
+        });
+      });
+
+      // 2. FAQ Accordion
+      document.querySelectorAll('.tm-faq-trigger').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.tm-faq-item');
+          const isOpen = item.classList.contains('open');
+          document.querySelectorAll('.tm-faq-item').forEach(i => i.classList.remove('open'));
+          if (!isOpen) item.classList.add('open');
+        });
+      });
+
+      // 3. Dropdown Click Toggle
+      document.querySelectorAll('.nav-dropdown-trigger').forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.preventDefault();
+          e.stopPropagation();
+          const dd = btn.closest('.nav-dropdown');
+          const open = dd.classList.contains('open');
+          document.querySelectorAll('.nav-dropdown').forEach(el => el.classList.remove('open'));
+          if (!open) dd.classList.add('open');
+        });
+      });
+      document.addEventListener('click', () => document.querySelectorAll('.nav-dropdown').forEach(el => el.classList.remove('open')));
+
+      // 4. Native Editable Chart.js Vernacular Digital News Growth
+      const chartCanvas = document.getElementById('newsMarketChart');
+      if (chartCanvas && typeof Chart !== 'undefined') {
+        new Chart(chartCanvas, {
+          type: 'bar',
+          data: {
+            labels: ['2026', '2027', '2028', '2029', '2030', '2031'],
+            datasets: [{
+              label: 'Vernacular Digital News Readers (Million)',
+              data: [385, 428, 476, 528, 585, 645],
+              backgroundColor: [
+                'rgba(0, 102, 250, 0.55)',
+                'rgba(0, 102, 250, 0.65)',
+                'rgba(7, 144, 250, 0.75)',
+                'rgba(7, 144, 250, 0.85)',
+                'rgba(20, 212, 251, 0.85)',
+                'rgba(0, 102, 250, 0.95)'
+              ],
+              borderColor: '#0066FA',
+              borderWidth: 1,
+              borderRadius: 8
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { labels: { color: '#334155', font: { family: 'Plus Jakarta Sans' } } },
+              tooltip: { callbacks: { label: ctx => ` ${ctx.parsed.y}M Readers` } }
+            },
+            scales: {
+              x: { ticks: { color: '#334155' }, grid: { color: 'rgba(15,23,42,0.06)' } },
+              y: { beginAtZero: true, ticks: { color: '#475569', callback: v => v + 'M' }, grid: { color: 'rgba(15,23,42,0.06)' } }
+            }
+          }
+        });
+      }
+
+      // 5. Demo Lead Form Submission (Live Render Backend)
+      const form = document.getElementById('tnnowLeadForm');
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const btn = document.getElementById('tnSubmitBtn');
+          const fb = document.getElementById('tnFormFeedback');
+          const payload = {
+            name: document.getElementById('tnName').value.trim(),
+            email: document.getElementById('tnEmail').value.trim(),
+            phone: document.getElementById('tnPhone').value.trim(),
+            service: document.getElementById('tnModel').value,
+            message: document.getElementById('tnMessage').value.trim() || 'TN NOW local news app demo enquiry'
+          };
+          btn.disabled = true;
+          btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Submitting...';
+          fb.style.display = 'none';
+          let endpoint = '/api/leads';
+          if (window.location.hostname.includes('weeinfo.in') || window.location.hostname.includes('github.io')) {
+            endpoint = 'https://website-dup1.onrender.com/api/leads';
+          }
+          try {
+            const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+            const data = await res.json();
+            if (data.success) {
+              fb.style.display = 'block';
+              fb.style.background = 'rgba(16,185,129,0.14)';
+              fb.style.border = '1px solid #10B981';
+              fb.style.color = '#065F46';
+              fb.innerHTML = `<strong>Thank you, ${payload.name}!</strong> Your TN NOW™ demo request has been received.`;
+              form.reset();
+            } else throw new Error(data.error || 'Submission failed');
+          } catch (err) {
+            fb.style.display = 'block';
+            fb.style.background = 'rgba(239,68,68,0.14)';
+            fb.style.border = '1px solid #EF4444';
+            fb.style.color = '#991B1B';
+            fb.textContent = 'Could not submit right now. Please try WhatsApp or call +91 90036 10835.';
+          } finally {
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Request a Live Demo';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -37,6 +37,7 @@
 - **Category:** Local News, Short News & Civic Discovery Mobile App
 - **Key Modules:** District-first Tamil Nadu news feeds, short news, video reel embeds (YouTube, Instagram, Facebook, X), citizen submissions, automated Tamil/English moderation, contributor trust scores, multilingual tsvector search, and IT Rules 2021 grievance redressal portal.
 - **Tech Stack:** Flutter (Riverpod, GoRouter, Dio), Go 1.22, PostgreSQL 16, Redis 7, Cloudflare R2, Docker.
+- **Product Page:** https://weeinfo.in/tn-now.html
 - **Direct APK Download:** https://weeinfo.in/assets/downloads/TN-NOW-Local-News.apk
 
 ### 1. MotoSaaS™ – Two-Wheeler Dealership & 3D Showroom Platform
